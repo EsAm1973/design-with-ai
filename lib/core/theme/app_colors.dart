@@ -28,6 +28,11 @@ abstract final class AppColors {
   static const Color buyGradientStart = Color(0xFF71F9A9);
   static const Color buyGradientEnd = Color(0xFF31B769);
 
+  // Full-bleed hero image overlay (from Figma Get Started screen)
+  static const Color heroOverlayScrim = Color(0xA1000000);
+  static const Color onHeroTitle = Color(0xFFFFFFFF);
+  static const Color onHeroSubtitle = Color(0xFFF2F2F2);
+
   // Light palette (from Figma)
   static const Color white = Color(0xFFFFFFFF);
   static const Color black = Color(0xFF000000);

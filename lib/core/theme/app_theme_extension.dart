@@ -37,6 +37,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     required this.success,
     required this.successContainer,
     required this.onSuccessContainer,
+    required this.heroOverlayScrim,
+    required this.onHeroTitle,
+    required this.onHeroSubtitle,
   });
 
   final Color scaffoldBackground;
@@ -70,6 +73,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
   final Color success;
   final Color successContainer;
   final Color onSuccessContainer;
+  final Color heroOverlayScrim;
+  final Color onHeroTitle;
+  final Color onHeroSubtitle;
 
   static const AppThemeExtension light = AppThemeExtension(
     scaffoldBackground: AppColors.scaffoldLight,
@@ -103,6 +109,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     success: AppColors.successLight,
     successContainer: AppColors.successContainerLight,
     onSuccessContainer: AppColors.onSuccessContainerLight,
+    heroOverlayScrim: AppColors.heroOverlayScrim,
+    onHeroTitle: AppColors.onHeroTitle,
+    onHeroSubtitle: AppColors.onHeroSubtitle,
   );
 
   static const AppThemeExtension dark = AppThemeExtension(
@@ -137,6 +146,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     success: AppColors.successDark,
     successContainer: AppColors.successContainerDark,
     onSuccessContainer: AppColors.onSuccessContainerDark,
+    heroOverlayScrim: AppColors.heroOverlayScrim,
+    onHeroTitle: AppColors.onHeroTitle,
+    onHeroSubtitle: AppColors.onHeroSubtitle,
   );
 
   @override
@@ -172,6 +184,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     Color? success,
     Color? successContainer,
     Color? onSuccessContainer,
+    Color? heroOverlayScrim,
+    Color? onHeroTitle,
+    Color? onHeroSubtitle,
   }) {
     return AppThemeExtension(
       scaffoldBackground: scaffoldBackground ?? this.scaffoldBackground,
@@ -206,6 +221,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
       success: success ?? this.success,
       successContainer: successContainer ?? this.successContainer,
       onSuccessContainer: onSuccessContainer ?? this.onSuccessContainer,
+      heroOverlayScrim: heroOverlayScrim ?? this.heroOverlayScrim,
+      onHeroTitle: onHeroTitle ?? this.onHeroTitle,
+      onHeroSubtitle: onHeroSubtitle ?? this.onHeroSubtitle,
     );
   }
 
@@ -275,6 +293,13 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
         other.onSuccessContainer,
         t,
       )!,
+      heroOverlayScrim: Color.lerp(
+        heroOverlayScrim,
+        other.heroOverlayScrim,
+        t,
+      )!,
+      onHeroTitle: Color.lerp(onHeroTitle, other.onHeroTitle, t)!,
+      onHeroSubtitle: Color.lerp(onHeroSubtitle, other.onHeroSubtitle, t)!,
     );
   }
 }

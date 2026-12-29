@@ -5,7 +5,6 @@ import 'package:material_ui/material_ui.dart';
 
 import 'package:design_with_ai/core/routing/app_router.dart';
 import 'package:design_with_ai/core/routing/app_routes.dart';
-import 'package:design_with_ai/core/routing/placeholder_details_view.dart';
 import 'package:design_with_ai/core/widgets/app_primary_button.dart';
 import 'package:design_with_ai/core/widgets/app_text_field.dart';
 import 'package:design_with_ai/core/widgets/auth_error_banner.dart';
@@ -19,6 +18,7 @@ import 'package:design_with_ai/features/authentication/data/repos/auth_repo_fake
 import 'package:design_with_ai/features/authentication/presentation/views/forgot_password_view.dart';
 import 'package:design_with_ai/features/authentication/presentation/views/login_view.dart';
 import 'package:design_with_ai/features/authentication/presentation/views/sign_up_view.dart';
+import 'package:design_with_ai/features/welcome/presentation/views/welcome_view.dart';
 import 'package:design_with_ai/main.dart';
 
 class _DelayedControllableAuthRepo implements AuthRepo {
@@ -155,7 +155,7 @@ void main() {
       await tester.pump();
       expect(repo.callCount, 1);
 
-      // Complete login -> navigates to main placeholder
+      // Complete login -> navigates to WelcomeView
       repo.completer.complete(
         const AuthUserModel(
           id: '1',
@@ -165,8 +165,8 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      expect(find.byType(PlaceholderDetailsView), findsOneWidget);
-      expect(find.text('Home'), findsOneWidget);
+      expect(find.byType(WelcomeView), findsOneWidget);
+      expect(find.text('You want Authentic, here you go!'), findsOneWidget);
     },
   );
 

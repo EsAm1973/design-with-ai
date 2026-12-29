@@ -26,7 +26,7 @@ class LoginViewBody extends StatelessWidget {
           previous.status != current.status &&
           current.status == LoginStatus.success,
       listener: (context, state) {
-        context.go(AppRoutes.main);
+        context.go(AppRoutes.welcome);
       },
       child: SingleChildScrollView(
         keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,

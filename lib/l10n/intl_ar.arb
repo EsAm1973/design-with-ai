@@ -70,5 +70,8 @@
   "passwordsDoNotMatchError": "كلمتا المرور غير متطابقتين",
   "accountAlreadyExistsError": "يوجد حساب مسجّل بهذا البريد الإلكتروني أو اسم المستخدم بالفعل.",
   "signUpGenericError": "تعذّر إنشاء الحساب. يرجى المحاولة مرة أخرى.",
+  "welcomeHeadline": "تبحث عن الأصالة؟ مكانك هنا!",
+  "welcomeSubtitle": "اعثر عليه هنا، واشترِه الآن!",
+  "welcomeGetStarted": "ابدأ الآن",
   "homeTitle": "الرئيسية"
 }

@@ -1,7 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-
 import 'intl/messages_all.dart';
 
 // **************************************************************************
@@ -525,6 +524,36 @@ class S {
     return Intl.message(
       'Unable to create your account. Please try again.',
       name: 'signUpGenericError',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `You want Authentic, here you go!`
+  String get welcomeHeadline {
+    return Intl.message(
+      'You want Authentic, here you go!',
+      name: 'welcomeHeadline',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Find it here, buy it now!`
+  String get welcomeSubtitle {
+    return Intl.message(
+      'Find it here, buy it now!',
+      name: 'welcomeSubtitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Get Started`
+  String get welcomeGetStarted {
+    return Intl.message(
+      'Get Started',
+      name: 'welcomeGetStarted',
       desc: '',
       args: [],
     );

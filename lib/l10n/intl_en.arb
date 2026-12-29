@@ -70,5 +70,8 @@
   "passwordsDoNotMatchError": "Passwords do not match",
   "accountAlreadyExistsError": "An account with this email or username already exists.",
   "signUpGenericError": "Unable to create your account. Please try again.",
+  "welcomeHeadline": "You want Authentic, here you go!",
+  "welcomeSubtitle": "Find it here, buy it now!",
+  "welcomeGetStarted": "Get Started",
   "homeTitle": "Home"
 }

@@ -148,5 +148,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "usernameOrEmailRequiredError": MessageLookupByLibrary.simpleMessage(
       "Username or email is required",
     ),
+    "welcomeGetStarted": MessageLookupByLibrary.simpleMessage("Get Started"),
+    "welcomeHeadline": MessageLookupByLibrary.simpleMessage(
+      "You want Authentic, here you go!",
+    ),
+    "welcomeSubtitle": MessageLookupByLibrary.simpleMessage(
+      "Find it here, buy it now!",
+    ),
   };
 }

@@ -142,5 +142,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "usernameOrEmailRequiredError": MessageLookupByLibrary.simpleMessage(
       "اسم المستخدم أو البريد الإلكتروني مطلوب",
     ),
+    "welcomeGetStarted": MessageLookupByLibrary.simpleMessage("ابدأ الآن"),
+    "welcomeHeadline": MessageLookupByLibrary.simpleMessage(
+      "تبحث عن الأصالة؟ مكانك هنا!",
+    ),
+    "welcomeSubtitle": MessageLookupByLibrary.simpleMessage(
+      "اعثر عليه هنا، واشترِه الآن!",
+    ),
   };
 }

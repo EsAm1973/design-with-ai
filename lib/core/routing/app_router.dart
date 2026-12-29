@@ -9,6 +9,7 @@ import '../../features/onboarding/data/repos/onboarding_repo.dart';
 import '../../features/onboarding/data/repos/onboarding_repo_fake.dart';
 import '../../features/onboarding/presentation/views/onboarding_view.dart';
 import '../../features/splash/presentation/views/splash_view.dart';
+import '../../features/welcome/presentation/views/welcome_view.dart';
 import '../../generated/l10n.dart';
 import 'app_routes.dart';
 import 'page_transitions.dart';
@@ -61,6 +62,13 @@ abstract final class AppRouter {
           pageBuilder: (context, state) => buildFadeSlidePage(
             state: state,
             child: SignUpView(authRepo: authRepo),
+          ),
+        ),
+        GoRoute(
+          path: AppRoutes.welcome,
+          pageBuilder: (context, state) => buildFadeSlidePage(
+            state: state,
+            child: WelcomeView(onGetStarted: () => context.go(AppRoutes.main)),
           ),
         ),
         GoRoute(
