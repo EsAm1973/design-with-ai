@@ -20,6 +20,16 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ar';
 
+  static String m0(id) => "المعرّف: ${id}";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
-  static Map<String, Function> _notInlinedMessages(_) => <String, Function>{};
+  static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
+    "appName": MessageLookupByLibrary.simpleMessage("Stylish"),
+    "backTooltip": MessageLookupByLibrary.simpleMessage("رجوع"),
+    "comingSoonMessage": MessageLookupByLibrary.simpleMessage(
+      "هذه الشاشة قيد التطوير حالياً.",
+    ),
+    "comingSoonTitle": MessageLookupByLibrary.simpleMessage("قريباً"),
+    "entityIdLabel": m0,
+  };
 }

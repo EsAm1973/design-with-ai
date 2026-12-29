@@ -1,1 +1,20 @@
-{"0": "Project Rules, MVVM & Skills", "1": "Flutter App Entry & Counter", "2": "Intl Message Loader Registry", "3": "Localization Delegate & S API", "4": "AR/EN Generated Message Lookups", "5": "iOS Scene Delegate & Tests", "6": "Pubspec, ScreenUtil & Previews", "7": "iOS AppDelegate & Engine Bridge", "8": "Responsive Layout & Fix Skills", "9": "App Icons & Launch Images", "10": "Android MainActivity Entrypoint", "11": "iOS Bridging Header", "12": "Android App Gradle Config", "13": "Android Root Gradle Config", "14": "Android Gradle Settings", "15": "iOS LaunchImage Assets README"}
+{
+  "0": "Figma to Flutter Skill",
+  "1": "placeholder_details_view.dart",
+  "2": "app_colors.dart",
+  "3": "app_theme_extension.dart",
+  "4": "app_text_styles.dart",
+  "5": ".application",
+  "6": "main.dart",
+  "7": "Project foundation",
+  "8": "app_router_test.dart",
+  "9": "Default Flutter Template Branding & Launch Assets",
+  "10": "MainActivity.kt",
+  "11": "Runner-Bridging-Header.h",
+  "12": "app/build.gradle.kts",
+  "13": "android/build.gradle.kts",
+  "14": "settings.gradle.kts",
+  "15": "iOS Launch Screen Assets README",
+  "16": "app_router.dart",
+  "17": "Routing with go_router"
+}

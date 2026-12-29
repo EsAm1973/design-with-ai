@@ -1,0 +1,230 @@
+import 'package:material_ui/material_ui.dart';
+
+import 'app_colors.dart';
+
+/// Brand and semantic colors not covered by [ColorScheme],
+/// supporting both light and dark modes via `Theme.of(context)`.
+class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
+  const AppThemeExtension({
+    required this.scaffoldBackground,
+    required this.inputFill,
+    required this.inputIcon,
+    required this.textPrimarySoft,
+    required this.textSecondary,
+    required this.textMuted,
+    required this.textSubtle,
+    required this.textPriceOld,
+    required this.textSummary,
+    required this.divider,
+    required this.cardBorder,
+    required this.chipBorder,
+    required this.accentPink,
+    required this.bannerPink,
+    required this.promoBlush,
+    required this.discountCoral,
+    required this.ratingStar,
+    required this.ratingCount,
+    required this.cartGradientStart,
+    required this.cartGradientEnd,
+    required this.buyGradientStart,
+    required this.buyGradientEnd,
+    required this.indicatorActive,
+    required this.indicatorInactive,
+    required this.navActive,
+  });
+
+  final Color scaffoldBackground;
+  final Color inputFill;
+  final Color inputIcon;
+  final Color textPrimarySoft;
+  final Color textSecondary;
+  final Color textMuted;
+  final Color textSubtle;
+  final Color textPriceOld;
+  final Color textSummary;
+  final Color divider;
+  final Color cardBorder;
+  final Color chipBorder;
+  final Color accentPink;
+  final Color bannerPink;
+  final Color promoBlush;
+  final Color discountCoral;
+  final Color ratingStar;
+  final Color ratingCount;
+  final Color cartGradientStart;
+  final Color cartGradientEnd;
+  final Color buyGradientStart;
+  final Color buyGradientEnd;
+  final Color indicatorActive;
+  final Color indicatorInactive;
+  final Color navActive;
+
+  static const AppThemeExtension light = AppThemeExtension(
+    scaffoldBackground: AppColors.scaffoldLight,
+    inputFill: AppColors.inputFillLight,
+    inputIcon: AppColors.inputIconLight,
+    textPrimarySoft: AppColors.textPrimarySoftLight,
+    textSecondary: AppColors.textSecondaryLight,
+    textMuted: AppColors.textMutedLight,
+    textSubtle: AppColors.textSubtleLight,
+    textPriceOld: AppColors.textPriceOldLight,
+    textSummary: AppColors.textSummaryLight,
+    divider: AppColors.dividerLight,
+    cardBorder: AppColors.cardBorderLight,
+    chipBorder: AppColors.chipBorderLight,
+    accentPink: AppColors.brandAccentPink,
+    bannerPink: AppColors.brandBannerPink,
+    promoBlush: AppColors.brandPromoBlush,
+    discountCoral: AppColors.brandDiscountCoral,
+    ratingStar: AppColors.brandRatingStar,
+    ratingCount: AppColors.brandRatingCount,
+    cartGradientStart: AppColors.cartGradientStart,
+    cartGradientEnd: AppColors.cartGradientEnd,
+    buyGradientStart: AppColors.buyGradientStart,
+    buyGradientEnd: AppColors.buyGradientEnd,
+    indicatorActive: AppColors.brandIndicatorActive,
+    indicatorInactive: AppColors.brandIndicatorInactive,
+    navActive: AppColors.brandNavActive,
+  );
+
+  static const AppThemeExtension dark = AppThemeExtension(
+    scaffoldBackground: AppColors.scaffoldDark,
+    inputFill: AppColors.inputFillDark,
+    inputIcon: AppColors.inputIconDark,
+    textPrimarySoft: AppColors.textPrimarySoftDark,
+    textSecondary: AppColors.textSecondaryDark,
+    textMuted: AppColors.textMutedDark,
+    textSubtle: AppColors.textSubtleDark,
+    textPriceOld: AppColors.textPriceOldDark,
+    textSummary: AppColors.textSummaryDark,
+    divider: AppColors.dividerDark,
+    cardBorder: AppColors.cardBorderDark,
+    chipBorder: AppColors.chipBorderDark,
+    accentPink: AppColors.accentPinkDark,
+    bannerPink: AppColors.bannerPinkDark,
+    promoBlush: AppColors.promoBlushDark,
+    discountCoral: AppColors.discountCoralDark,
+    ratingStar: AppColors.ratingStarDark,
+    ratingCount: AppColors.ratingCountDark,
+    cartGradientStart: AppColors.cartGradientStartDark,
+    cartGradientEnd: AppColors.cartGradientEndDark,
+    buyGradientStart: AppColors.buyGradientStartDark,
+    buyGradientEnd: AppColors.buyGradientEndDark,
+    indicatorActive: AppColors.indicatorActiveDark,
+    indicatorInactive: AppColors.indicatorInactiveDark,
+    navActive: AppColors.navActiveDark,
+  );
+
+  @override
+  AppThemeExtension copyWith({
+    Color? scaffoldBackground,
+    Color? inputFill,
+    Color? inputIcon,
+    Color? textPrimarySoft,
+    Color? textSecondary,
+    Color? textMuted,
+    Color? textSubtle,
+    Color? textPriceOld,
+    Color? textSummary,
+    Color? divider,
+    Color? cardBorder,
+    Color? chipBorder,
+    Color? accentPink,
+    Color? bannerPink,
+    Color? promoBlush,
+    Color? discountCoral,
+    Color? ratingStar,
+    Color? ratingCount,
+    Color? cartGradientStart,
+    Color? cartGradientEnd,
+    Color? buyGradientStart,
+    Color? buyGradientEnd,
+    Color? indicatorActive,
+    Color? indicatorInactive,
+    Color? navActive,
+  }) {
+    return AppThemeExtension(
+      scaffoldBackground: scaffoldBackground ?? this.scaffoldBackground,
+      inputFill: inputFill ?? this.inputFill,
+      inputIcon: inputIcon ?? this.inputIcon,
+      textPrimarySoft: textPrimarySoft ?? this.textPrimarySoft,
+      textSecondary: textSecondary ?? this.textSecondary,
+      textMuted: textMuted ?? this.textMuted,
+      textSubtle: textSubtle ?? this.textSubtle,
+      textPriceOld: textPriceOld ?? this.textPriceOld,
+      textSummary: textSummary ?? this.textSummary,
+      divider: divider ?? this.divider,
+      cardBorder: cardBorder ?? this.cardBorder,
+      chipBorder: chipBorder ?? this.chipBorder,
+      accentPink: accentPink ?? this.accentPink,
+      bannerPink: bannerPink ?? this.bannerPink,
+      promoBlush: promoBlush ?? this.promoBlush,
+      discountCoral: discountCoral ?? this.discountCoral,
+      ratingStar: ratingStar ?? this.ratingStar,
+      ratingCount: ratingCount ?? this.ratingCount,
+      cartGradientStart: cartGradientStart ?? this.cartGradientStart,
+      cartGradientEnd: cartGradientEnd ?? this.cartGradientEnd,
+      buyGradientStart: buyGradientStart ?? this.buyGradientStart,
+      buyGradientEnd: buyGradientEnd ?? this.buyGradientEnd,
+      indicatorActive: indicatorActive ?? this.indicatorActive,
+      indicatorInactive: indicatorInactive ?? this.indicatorInactive,
+      navActive: navActive ?? this.navActive,
+    );
+  }
+
+  @override
+  AppThemeExtension lerp(
+    covariant ThemeExtension<AppThemeExtension>? other,
+    double t,
+  ) {
+    if (other is! AppThemeExtension) return this;
+    return AppThemeExtension(
+      scaffoldBackground: Color.lerp(
+        scaffoldBackground,
+        other.scaffoldBackground,
+        t,
+      )!,
+      inputFill: Color.lerp(inputFill, other.inputFill, t)!,
+      inputIcon: Color.lerp(inputIcon, other.inputIcon, t)!,
+      textPrimarySoft: Color.lerp(textPrimarySoft, other.textPrimarySoft, t)!,
+      textSecondary: Color.lerp(textSecondary, other.textSecondary, t)!,
+      textMuted: Color.lerp(textMuted, other.textMuted, t)!,
+      textSubtle: Color.lerp(textSubtle, other.textSubtle, t)!,
+      textPriceOld: Color.lerp(textPriceOld, other.textPriceOld, t)!,
+      textSummary: Color.lerp(textSummary, other.textSummary, t)!,
+      divider: Color.lerp(divider, other.divider, t)!,
+      cardBorder: Color.lerp(cardBorder, other.cardBorder, t)!,
+      chipBorder: Color.lerp(chipBorder, other.chipBorder, t)!,
+      accentPink: Color.lerp(accentPink, other.accentPink, t)!,
+      bannerPink: Color.lerp(bannerPink, other.bannerPink, t)!,
+      promoBlush: Color.lerp(promoBlush, other.promoBlush, t)!,
+      discountCoral: Color.lerp(discountCoral, other.discountCoral, t)!,
+      ratingStar: Color.lerp(ratingStar, other.ratingStar, t)!,
+      ratingCount: Color.lerp(ratingCount, other.ratingCount, t)!,
+      cartGradientStart: Color.lerp(
+        cartGradientStart,
+        other.cartGradientStart,
+        t,
+      )!,
+      cartGradientEnd: Color.lerp(cartGradientEnd, other.cartGradientEnd, t)!,
+      buyGradientStart: Color.lerp(
+        buyGradientStart,
+        other.buyGradientStart,
+        t,
+      )!,
+      buyGradientEnd: Color.lerp(buyGradientEnd, other.buyGradientEnd, t)!,
+      indicatorActive: Color.lerp(indicatorActive, other.indicatorActive, t)!,
+      indicatorInactive: Color.lerp(
+        indicatorInactive,
+        other.indicatorInactive,
+        t,
+      )!,
+      navActive: Color.lerp(navActive, other.navActive, t)!,
+    );
+  }
+}
+
+extension AppThemeExtensionContext on BuildContext {
+  AppThemeExtension get appColors =>
+      Theme.of(this).extension<AppThemeExtension>()!;
+}

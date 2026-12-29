@@ -1,1 +1,15 @@
-{}
+{
+  "@@locale": "en",
+  "appName": "Stylish",
+  "comingSoonTitle": "Coming Soon",
+  "comingSoonMessage": "This screen is under construction.",
+  "entityIdLabel": "ID: {id}",
+  "@entityIdLabel": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "backTooltip": "Back"
+}

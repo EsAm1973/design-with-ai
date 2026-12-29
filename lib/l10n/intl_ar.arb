@@ -1,1 +1,15 @@
-{}
+{
+  "@@locale": "ar",
+  "appName": "Stylish",
+  "comingSoonTitle": "قريباً",
+  "comingSoonMessage": "هذه الشاشة قيد التطوير حالياً.",
+  "entityIdLabel": "المعرّف: {id}",
+  "@entityIdLabel": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "backTooltip": "رجوع"
+}

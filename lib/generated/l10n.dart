@@ -53,6 +53,41 @@ class S {
   static S? maybeOf(BuildContext context) {
     return Localizations.of<S>(context, S);
   }
+
+  /// `Stylish`
+  String get appName {
+    return Intl.message('Stylish', name: 'appName', desc: '', args: []);
+  }
+
+  /// `Coming Soon`
+  String get comingSoonTitle {
+    return Intl.message(
+      'Coming Soon',
+      name: 'comingSoonTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `This screen is under construction.`
+  String get comingSoonMessage {
+    return Intl.message(
+      'This screen is under construction.',
+      name: 'comingSoonMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `ID: {id}`
+  String entityIdLabel(String id) {
+    return Intl.message('ID: $id', name: 'entityIdLabel', desc: '', args: [id]);
+  }
+
+  /// `Back`
+  String get backTooltip {
+    return Intl.message('Back', name: 'backTooltip', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {
