@@ -44,4 +44,23 @@ abstract final class AuthValidators {
     }
     return null;
   }
+
+  /// Validates a confirm-password field against [password].
+  ///
+  /// Requires a non-empty value and an exact match with [password].
+  static String? validateConfirmPassword(
+    String? value, {
+    required String password,
+    required String emptyMessage,
+    required String mismatchMessage,
+  }) {
+    final raw = value ?? '';
+    if (!_nonEmptyRegex.hasMatch(raw)) {
+      return emptyMessage;
+    }
+    if (raw != password) {
+      return mismatchMessage;
+    }
+    return null;
+  }
 }

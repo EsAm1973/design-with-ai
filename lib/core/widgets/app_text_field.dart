@@ -7,6 +7,7 @@ import '../theme/app_text_styles.dart';
 class AppTextField extends StatelessWidget {
   const AppTextField({
     super.key,
+    this.fieldKey,
     required this.controller,
     required this.hintText,
     this.focusNode,
@@ -26,6 +27,7 @@ class AppTextField extends StatelessWidget {
     this.onFieldSubmitted,
   });
 
+  final GlobalKey<FormFieldState<String>>? fieldKey;
   final TextEditingController controller;
   final String hintText;
   final FocusNode? focusNode;
@@ -49,6 +51,7 @@ class AppTextField extends StatelessWidget {
     final colorScheme = Theme.of(context).colorScheme;
 
     return TextFormField(
+      key: fieldKey,
       controller: controller,
       focusNode: focusNode,
       validator: validator,

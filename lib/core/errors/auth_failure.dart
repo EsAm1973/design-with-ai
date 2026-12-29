@@ -1,4 +1,8 @@
-enum AuthErrorCode { genericLoginFailed }
+enum AuthErrorCode {
+  genericLoginFailed,
+  accountAlreadyExists,
+  genericSignUpFailed,
+}
 
 class AuthFailure implements Exception {
   const AuthFailure(this.code);

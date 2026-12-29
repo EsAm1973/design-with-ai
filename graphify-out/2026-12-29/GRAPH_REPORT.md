@@ -1,17 +1,17 @@
 # Graph Report - design-with-ai  (2026-12-29)
 
 ## Corpus Check
-- 52 files · ~111,549 words
+- 73 files · ~119,402 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 49 file(s) not represented in the graph (top: .xml 13, .ttf 12, (none) 5)
 
 ## Summary
-- 453 nodes · 525 edges · 27 communities (21 shown, 6 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 14 edges (avg confidence: 0.87)
+- 684 nodes · 856 edges · 43 communities (37 shown, 6 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 14 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `7df437ec`
+- Built from commit: `4cc4d5c3`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -31,27 +31,43 @@
 - iOS Launch Screen Assets README
 - app_router.dart
 - Routing with go_router
-- splash_view.dart
+- main.dart
 - onboarding_bottom_bar.dart
 - onboarding_slide_item.dart
-- onboarding_view.dart
+- VoidCallback?
 - package:material_ui/material_ui.dart
 - onboarding_item_model.dart
 - onboarding_repo_fake.dart
 - StatelessWidget
-- onboarding_top_bar.dart
+- login_state.dart
+- login_form.dart
+- app_text_field.dart
+- auth_repo_fake.dart
+- login_view_test.dart
+- onboarding_golden_test.dart
+- login_view_body.dart
+- social_auth_button.dart
+- app_primary_button.dart
+- package:flutter_screenutil/flutter_screenutil.dart
+- LoginCubit
+- auth_social_section.dart
+- login_cubit.dart
+- login_view.dart
+- auth_validators.dart
+- widget_test.dart
+- package:flutter_test/flutter_test.dart
 
 ## God Nodes (most connected - your core abstractions)
-1. `Figma to Flutter Skill` - 10 edges
-2. `Routing with go_router` - 8 edges
-3. `Project UI Rules (AGENTS.md)` - 7 edges
-4. `Project foundation` - 6 edges
-5. `AppDelegate` - 5 edges
-6. `design_with_ai pubspec.yaml` - 5 edges
-7. `AppThemeExtension` - 4 edges
-8. `Graphify Knowledge Graph (graphify-out/)` - 4 edges
-9. `Feature-First MVVM Architecture` - 4 edges
-10. `Flutter` - 3 edges
+1. `LoginCubit` - 11 edges
+2. `Figma to Flutter Skill` - 10 edges
+3. `Routing with go_router` - 8 edges
+4. `Project UI Rules (AGENTS.md)` - 7 edges
+5. `AuthRepo` - 6 edges
+6. `Project foundation` - 6 edges
+7. `AppDelegate` - 5 edges
+8. `design_with_ai pubspec.yaml` - 5 edges
+9. `AppThemeExtension` - 4 edges
+10. `AuthUserModel` - 4 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Direction-Aware Flutter APIs` --semantically_similar_to--> `Arabic/English RTL/LTR Verification Rules`  [INFERRED] [semantically similar]
@@ -60,10 +76,10 @@
   android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png → ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
 - `design_with_ai Project README` --conceptually_related_to--> `design_with_ai pubspec.yaml`  [INFERRED]
   README.md → pubspec.yaml
-- `Flutter Intl Localization (ar/en, S.of(context))` --references--> `flutter_intl (enabled: true)`  [INFERRED]
-  AGENTS.md → pubspec.yaml
-- `Forms and Validation Reference` --conceptually_related_to--> `Flutter Intl Localization (ar/en, S.of(context))`  [INFERRED]
-  .agents/skills/figma-to-flutter/references/forms.md → AGENTS.md
+- `_ControlledAuthRepo` --implements--> `AuthRepo`  [EXTRACTED]
+  test/features/authentication/login_cubit_test.dart → lib/features/authentication/data/repos/auth_repo.dart
+- `_DelayedControllableAuthRepo` --implements--> `AuthRepo`  [EXTRACTED]
+  test/features/authentication/login_view_test.dart → lib/features/authentication/data/repos/auth_repo.dart
 
 ## Import Cycles
 - None detected.
@@ -73,75 +89,76 @@
 - **Responsive Layout & UI Verification Pipeline** — agents_skills_figma_to_flutter_skill_viewport_matrix, agents_skills_flutter_build_responsive_layout_skill_adaptive_layout, agents_skills_flutter_fix_layout_issues_skill_constraint_diagnostics, agents_skills_flutter_add_widget_preview_skill_annotation, agents_skills_flutter_add_widget_test_skill_widget_tester [INFERRED 0.75]
 - **Arabic/English Bilingual RTL/LTR Support Stack** — agents_flutter_intl_localization, pubspec_flutter_intl_enabled, agents_direction_aware_apis, agents_skills_figma_to_flutter_skill_rtl_arabic_rules, agents_skills_figma_to_flutter_references_forms_arabic_digits [INFERRED 0.85]
 
-## Communities (27 total, 6 thin omitted)
+## Communities (43 total, 6 thin omitted)
 
 ### Community 0 - "Figma to Flutter Skill"
 Cohesion: 0.08
 Nodes (33): Direction-Aware Flutter APIs, Flutter Intl Localization (ar/en, S.of(context)), Project UI Rules (AGENTS.md), Graphify Knowledge Graph (graphify-out/), Graphify Project Rule, ScreenUtilInit 375x812 Figma Base Frame, Cubit ViewModel Layer, Abstract Repository & Fake Repo Pattern (+25 more)
 
 ### Community 1 - "app_page_indicator.dart"
-Cohesion: 0.09
-Nodes (21): app_colors.dart, app_text_styles.dart, app_theme_extension.dart, Color, double?, Duration, AppThemes, _buildTheme (+13 more)
+Cohesion: 0.17
+Nodes (11): activeColor, activeHeight, activeWidth, build, count, currentIndex, duration, inactiveColor (+3 more)
 
 ### Community 2 - "app_colors.dart"
 Cohesion: 0.02
-Nodes (87): accentPinkDark, AppColors, bannerPinkDark, black, brandAccentPink, brandBannerPink, brandDiscountCoral, brandIndicatorActive (+79 more)
+Nodes (91): accentPinkDark, AppColors, bannerPinkDark, black, brandAccentPink, brandBannerPink, brandDiscountCoral, brandIndicatorActive (+83 more)
 
 ### Community 3 - "app_theme_extension.dart"
-Cohesion: 0.05
-Nodes (38): AppThemeExtension get, BuildContext, accentPink, appColors, AppThemeExtension, AppThemeExtensionContext, bannerPink, buyGradientEnd (+30 more)
+Cohesion: 0.04
+Nodes (46): app_colors.dart, app_text_styles.dart, app_theme_extension.dart, AppThemeExtension get, BuildContext, Color, accentPink, appColors (+38 more)
 
 ### Community 4 - "app_text_styles.dart"
-Cohesion: 0.05
-Nodes (39): AppRoutes, onboarding, splash, AppTextStyles, bold16, bold20, bold22, bold36 (+31 more)
+Cohesion: 0.06
+Nodes (35): AppTextStyles, bold16, bold20, bold22, bold36, brandLogo18, brandLogo40, extraBold24 (+27 more)
 
 ### Community 5 - ".application"
 Cohesion: 0.12
 Nodes (13): Any, Bool, Flutter, FlutterAppDelegate, FlutterImplicitEngineBridge, FlutterImplicitEngineDelegate, FlutterSceneDelegate, AppDelegate (+5 more)
 
 ### Community 6 - "onboarding_view_body.dart"
-Cohesion: 0.05
-Nodes (44): core/routing/app_router.dart, core/theme/app_themes.dart, GoRouter?, _animateToPage, build, createState, _currentIndex, dispose (+36 more)
+Cohesion: 0.06
+Nodes (30): ../../data/models/onboarding_item_model.dart, build, items, OnboardingView, onGetStarted, onSkip, _animateToPage, build (+22 more)
 
 ### Community 7 - "Project foundation"
 Cohesion: 0.29
 Nodes (6): Phase 1: Collect (no edits), Phase 2: Native identity, Phase 3: Fonts, Phase 4: Theme, in `lib/core/theme/`, Phase 5: Verify and finish, Project foundation
 
 ### Community 8 - "app_router_test.dart"
-Cohesion: 0.10
-Nodes (25): dart:io, package:design_with_ai/core/routing/app_router.dart, package:design_with_ai/core/routing/app_routes.dart, package:design_with_ai/core/routing/page_transitions.dart, package:design_with_ai/core/routing/placeholder_details_view.dart, package:design_with_ai/core/theme/app_colors.dart, package:design_with_ai/core/theme/app_text_styles.dart, package:design_with_ai/core/theme/app_theme_extension.dart (+17 more)
+Cohesion: 0.16
+Nodes (13): package:design_with_ai/core/routing/app_routes.dart, package:design_with_ai/core/routing/page_transitions.dart, package:design_with_ai/core/routing/placeholder_details_view.dart, package:design_with_ai/core/widgets/app_page_indicator.dart, package:design_with_ai/features/onboarding/presentation/views/onboarding_view.dart, package:design_with_ai/features/splash/presentation/views/splash_view.dart, package:design_with_ai/features/splash/presentation/widgets/splash_view_body.dart, package:go_router/go_router.dart (+5 more)
 
 ### Community 9 - "Default Flutter Template Branding & Launch Assets"
 Cohesion: 0.67
 Nodes (4): Android App Launcher Icons (mipmap-mdpi to xxxhdpi, Default Flutter Logo), Default Flutter Template Branding & Launch Assets, iOS AppIcon Asset Set (15 sizes, 20x20 to 1024x1024, Default Flutter Logo), iOS LaunchImage Asset Set (1x/2x/3x, Default Blank Placeholder)
 
 ### Community 16 - "app_router.dart"
-Cohesion: 0.13
-Nodes (13): app_routes.dart, ../../features/onboarding/data/repos/onboarding_repo.dart, ../../features/onboarding/data/repos/onboarding_repo_fake.dart, ../../features/onboarding/presentation/views/onboarding_view.dart, ../../features/splash/presentation/views/splash_view.dart, AppRouter, createRouter, duration (+5 more)
+Cohesion: 0.09
+Nodes (20): app_routes.dart, ../../features/authentication/data/repos/auth_repo.dart, ../../features/authentication/data/repos/auth_repo_fake.dart, ../../features/authentication/presentation/views/login_view.dart, ../../features/onboarding/data/repos/onboarding_repo.dart, ../../features/onboarding/data/repos/onboarding_repo_fake.dart, ../../features/onboarding/presentation/views/onboarding_view.dart, ../../features/splash/presentation/views/splash_view.dart (+12 more)
 
 ### Community 17 - "Routing with go_router"
 Cohesion: 0.22
 Nodes (8): app_router.dart, app_routes.dart, Files, in `lib/core/routing/`, Finish, page_transitions.dart, placeholder_details_view.dart, Routing with go_router, Rules
 
-### Community 18 - "splash_view.dart"
-Cohesion: 0.13
-Nodes (15): ../../../../core/routing/app_routes.dart, dart:async, build, createState, dispose, _handleSplashFinished, initState, _navigationTimer (+7 more)
+### Community 18 - "main.dart"
+Cohesion: 0.06
+Nodes (35): core/routing/app_router.dart, core/theme/app_themes.dart, dart:async, GoRouter?, OnboardingViewBody, _OnboardingViewBodyState, build, createState (+27 more)
 
 ### Community 19 - "onboarding_bottom_bar.dart"
 Cohesion: 0.13
 Nodes (14): AlignmentGeometry, ../../../../core/widgets/app_page_indicator.dart, EdgeInsetsGeometry, alignment, build, color, currentIndex, label (+6 more)
 
 ### Community 20 - "onboarding_slide_item.dart"
-Cohesion: 0.22
-Nodes (9): ../../../../core/theme/app_text_styles.dart, generated/l10n.dart, build, item, OnboardingSlideItem, _resolveTitle, build, SplashViewBody (+1 more)
+Cohesion: 0.17
+Nodes (11): ../../../../core/theme/app_theme_extension.dart, generated/l10n.dart, build, item, OnboardingSlideItem, _resolveTitle, build, currentIndex (+3 more)
 
-### Community 21 - "onboarding_view.dart"
-Cohesion: 0.22
-Nodes (8): ../../data/models/onboarding_item_model.dart, build, items, onGetStarted, onSkip, List, VoidCallback?, ../widgets/onboarding_view_body.dart
+### Community 21 - "VoidCallback?"
+Cohesion: 0.29
+Nodes (6): actionText, AuthFooterLink, build, onActionPressed, promptText, VoidCallback?
 
 ### Community 22 - "package:material_ui/material_ui.dart"
-Cohesion: 0.22
-Nodes (8): build, entityId, _handleBack, title, package:material_ui/material_ui.dart, AppRoutes.splash, String?, ../theme/app_text_styles.dart
+Cohesion: 0.33
+Nodes (5): duration, Offset, package:material_ui/material_ui.dart, required Widget child,
+  Duration, T
 
 ### Community 23 - "onboarding_item_model.dart"
 Cohesion: 0.22
@@ -153,31 +170,95 @@ Nodes (7): getOnboardingItems, OnboardingRepoFake, getOnboardingItems, Onboardin
 
 ### Community 25 - "StatelessWidget"
 Cohesion: 0.29
-Nodes (7): PlaceholderDetailsView, AppPageIndicator, OnboardingView, OnboardingBottomBar, _OnboardingNavActionButton, OnboardingTopBar, StatelessWidget
+Nodes (7): AppPageIndicator, AppPrimaryButton, AppTextField, _IdentifierTextField, OnboardingBottomBar, _OnboardingNavActionButton, StatelessWidget
 
-### Community 26 - "onboarding_top_bar.dart"
+### Community 26 - "login_state.dart"
+Cohesion: 0.06
+Nodes (29): bool get, ../../../data/models/auth_user_model.dart, Exception, int get, AuthErrorCode, AuthFailure, code, hashCode (+21 more)
+
+### Community 27 - "login_form.dart"
+Cohesion: 0.07
+Nodes (26): auth_error_banner.dart, AutovalidateMode, ../../../../core/utils/validators/auth_validators.dart, ../../../../core/widgets/app_primary_button.dart, ../../../../core/widgets/app_text_field.dart, FormState, GlobalKey, _autovalidateMode (+18 more)
+
+### Community 28 - "app_text_field.dart"
+Cohesion: 0.07
+Nodes (26): FocusNode, FormFieldValidator, Iterable, autocorrect, autofillHints, build, controller, enabled (+18 more)
+
+### Community 29 - "auth_repo_fake.dart"
+Cohesion: 0.09
+Nodes (22): auth_repo.dart, ../../../../core/errors/auth_failure.dart, Duration, AppRoutes, forgotPassword, login, main, onboarding (+14 more)
+
+### Community 30 - "login_view_test.dart"
+Cohesion: 0.10
+Nodes (21): Completer, package:design_with_ai/core/errors/auth_failure.dart, package:design_with_ai/core/widgets/app_primary_button.dart, package:design_with_ai/core/widgets/app_text_field.dart, package:design_with_ai/features/authentication/data/models/auth_user_model.dart, package:design_with_ai/features/authentication/data/models/login_request_model.dart, package:design_with_ai/features/authentication/data/repos/auth_repo.dart, package:design_with_ai/features/authentication/data/repos/auth_repo_fake.dart (+13 more)
+
+### Community 31 - "onboarding_golden_test.dart"
+Cohesion: 0.18
+Nodes (11): dart:io, package:design_with_ai/core/routing/app_router.dart, package:design_with_ai/features/authentication/presentation/views/login_view.dart, package:design_with_ai/features/onboarding/data/repos/onboarding_repo_fake.dart, package:flutter/services.dart, loadFamily, _loadFonts, main (+3 more)
+
+### Community 32 - "login_view_body.dart"
+Cohesion: 0.17
+Nodes (11): auth_footer_link.dart, auth_social_section.dart, ../../../../core/routing/app_routes.dart, build, _maxContentWidth, login_form.dart, ../manager/login_cubit/login_state.dart, AppRoutes.forgotPassword (+3 more)
+
+### Community 33 - "social_auth_button.dart"
+Cohesion: 0.20
+Nodes (9): dart:math, double?, build, icon, onPressed, semanticLabel, size, SocialAuthButton (+1 more)
+
+### Community 34 - "app_primary_button.dart"
+Cohesion: 0.20
+Nodes (9): borderRadius, build, height, isEnabled, isLoading, label, onPressed, textStyle (+1 more)
+
+### Community 35 - "package:flutter_screenutil/flutter_screenutil.dart"
+Cohesion: 0.25
+Nodes (7): ../../../../core/theme/app_text_styles.dart, AuthErrorBanner, build, message, build, SplashViewBody, package:flutter_screenutil/flutter_screenutil.dart
+
+### Community 36 - "LoginCubit"
+Cohesion: 0.22
+Nodes (9): Cubit, LoginCubit, LoginState, build, _handleInputChanged, _handleSubmit, LoginForm, _LoginFormState (+1 more)
+
+### Community 37 - "auth_social_section.dart"
+Cohesion: 0.22
+Nodes (8): AuthSocialSection, build, _noop, onApplePressed, onFacebookPressed, onGooglePressed, package:flutter_svg/flutter_svg.dart, social_auth_button.dart
+
+### Community 38 - "login_cubit.dart"
+Cohesion: 0.25
+Nodes (7): ../../../data/models/login_request_model.dart, _authRepo, clearError, login, togglePasswordVisibility, login_state.dart, package:flutter_bloc/flutter_bloc.dart
+
+### Community 39 - "login_view.dart"
+Cohesion: 0.25
+Nodes (7): ../../data/repos/auth_repo.dart, ../../data/repos/auth_repo_fake.dart, authRepo, build, LoginView, ../manager/login_cubit/login_cubit.dart, ../widgets/login_view_body.dart
+
+### Community 40 - "auth_validators.dart"
+Cohesion: 0.25
+Nodes (7): AuthValidators, _emailRegex, _minPasswordLengthRegex, _nonEmptyRegex, validatePassword, validateUsernameOrEmail, static final RegExp
+
+### Community 41 - "widget_test.dart"
 Cohesion: 0.33
-Nodes (5): ../../../../core/theme/app_theme_extension.dart, build, currentIndex, onSkip, totalCount
+Nodes (5): package:design_with_ai/core/theme/app_colors.dart, package:design_with_ai/core/theme/app_text_styles.dart, package:design_with_ai/core/theme/app_theme_extension.dart, package:design_with_ai/main.dart, main
+
+### Community 42 - "package:flutter_test/flutter_test.dart"
+Cohesion: 0.33
+Nodes (5): package:design_with_ai/core/utils/validators/auth_validators.dart, package:design_with_ai/generated/l10n.dart, package:flutter_test/flutter_test.dart, package:flutter/widgets.dart, main
 
 ## Knowledge Gaps
-- **269 isolated node(s):** `Testing`, `AppRouter`, `createRouter`, `AppRoutes`, `splash` (+264 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 337 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **389 isolated node(s):** `Testing`, `code`, `operator`, `hashCode`, `AppRouter` (+384 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 495 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
+- **Why does `AuthUserModel` connect `login_state.dart` to `login_view_test.dart`?**
+  _High betweenness centrality (0.035) - this node is a cross-community bridge._
 - **Why does `OnboardingItemModel` connect `onboarding_item_model.dart` to `onboarding_slide_item.dart`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
+  _High betweenness centrality (0.020) - this node is a cross-community bridge._
 - **Why does `_EmptyOnboardingRepo` connect `onboarding_repo_fake.dart` to `app_router_test.dart`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
-- **Are the 2 inferred relationships involving `Figma to Flutter Skill` (e.g. with `WidgetTester, Finder & Matcher` and `Adaptive Layout (LayoutBuilder / MediaQuery.sizeOf)`) actually correct?**
-  _`Figma to Flutter Skill` has 2 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `Testing`, `AppRouter`, `createRouter` to the rest of the system?**
-  _269 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _High betweenness centrality (0.020) - this node is a cross-community bridge._
+- **What connects `Testing`, `code`, `operator` to the rest of the system?**
+  _389 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Figma to Flutter Skill` be split into smaller, more focused modules?**
   _Cohesion score 0.07575757575757576 - nodes in this community are weakly interconnected._
-- **Should `app_page_indicator.dart` be split into smaller, more focused modules?**
-  _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
 - **Should `app_colors.dart` be split into smaller, more focused modules?**
-  _Cohesion score 0.022727272727272728 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.021739130434782608 - nodes in this community are weakly interconnected._
+- **Should `app_theme_extension.dart` be split into smaller, more focused modules?**
+  _Cohesion score 0.0425531914893617 - nodes in this community are weakly interconnected._

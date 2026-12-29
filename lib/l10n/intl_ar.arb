@@ -51,5 +51,16 @@
   "loginGenericError": "تعذّر تسجيل الدخول. يرجى التحقق من البيانات والمحاولة مرة أخرى.",
   "forgotPasswordTitle": "نسيت كلمة المرور",
   "signUpTitle": "إنشاء حساب",
+  "signUpHeading": "إنشاء\nحساب",
+  "confirmPasswordHint": "تأكيد كلمة المرور",
+  "signUpTermsPrefix": "بالنقر على زر ",
+  "signUpTermsHighlight": "التسجيل",
+  "signUpTermsSuffix": "، فإنك توافق على العرض العام",
+  "createAccountButton": "إنشاء حساب",
+  "alreadyHaveAccount": "لديك حساب بالفعل؟",
+  "confirmPasswordRequiredError": "يرجى تأكيد كلمة المرور",
+  "passwordsDoNotMatchError": "كلمتا المرور غير متطابقتين",
+  "accountAlreadyExistsError": "يوجد حساب مسجّل بهذا البريد الإلكتروني أو اسم المستخدم بالفعل.",
+  "signUpGenericError": "تعذّر إنشاء الحساب. يرجى المحاولة مرة أخرى.",
   "homeTitle": "الرئيسية"
 }

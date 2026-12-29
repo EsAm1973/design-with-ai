@@ -8,13 +8,15 @@ import 'package:design_with_ai/core/routing/app_routes.dart';
 import 'package:design_with_ai/core/routing/placeholder_details_view.dart';
 import 'package:design_with_ai/core/widgets/app_primary_button.dart';
 import 'package:design_with_ai/core/widgets/app_text_field.dart';
+import 'package:design_with_ai/core/widgets/auth_error_banner.dart';
+import 'package:design_with_ai/core/widgets/social_auth_button.dart';
 import 'package:design_with_ai/features/authentication/data/models/auth_user_model.dart';
 import 'package:design_with_ai/features/authentication/data/models/login_request_model.dart';
+import 'package:design_with_ai/features/authentication/data/models/sign_up_request_model.dart';
 import 'package:design_with_ai/features/authentication/data/repos/auth_repo.dart';
 import 'package:design_with_ai/features/authentication/data/repos/auth_repo_fake.dart';
 import 'package:design_with_ai/features/authentication/presentation/views/login_view.dart';
-import 'package:design_with_ai/features/authentication/presentation/widgets/auth_error_banner.dart';
-import 'package:design_with_ai/features/authentication/presentation/widgets/social_auth_button.dart';
+import 'package:design_with_ai/features/authentication/presentation/views/sign_up_view.dart';
 import 'package:design_with_ai/main.dart';
 
 class _DelayedControllableAuthRepo implements AuthRepo {
@@ -25,6 +27,11 @@ class _DelayedControllableAuthRepo implements AuthRepo {
   Future<AuthUserModel> login(LoginRequestModel request) {
     callCount++;
     return completer.future;
+  }
+
+  @override
+  Future<AuthUserModel> signUp(SignUpRequestModel request) {
+    throw UnimplementedError();
   }
 }
 
@@ -157,7 +164,7 @@ void main() {
   );
 
   testWidgets(
-    'Forgot Password and Sign Up navigate to PlaceholderDetailsView and pop back',
+    'Forgot Password navigates to placeholder and Sign Up links to SignUpView without stacking',
     (WidgetTester tester) async {
       tester.view.physicalSize = const Size(375, 812);
       tester.view.devicePixelRatio = 1.0;
@@ -181,15 +188,16 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byType(LoginView), findsOneWidget);
 
-      // Sign Up -> Placeholder -> Back
+      // Sign Up -> SignUpView without stacking -> Login returns to LoginView
       await tester.tap(find.text('Sign Up'));
       await tester.pumpAndSettle();
-      expect(find.byType(PlaceholderDetailsView), findsOneWidget);
-      expect(find.text('Sign Up'), findsOneWidget);
+      expect(find.byType(SignUpView), findsOneWidget);
+      expect(router.canPop(), isFalse);
 
-      await tester.tap(find.byIcon(Icons.arrow_back));
+      await tester.tap(find.text('Login'));
       await tester.pumpAndSettle();
       expect(find.byType(LoginView), findsOneWidget);
+      expect(router.canPop(), isFalse);
     },
   );
 

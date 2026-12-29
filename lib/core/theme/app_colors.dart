@@ -15,6 +15,7 @@ abstract final class AppColors {
   static const Color brandBannerPink = Color(0xFFFD6E87);
   static const Color brandPromoBlush = Color(0xFFFFCCD5);
   static const Color brandDiscountCoral = Color(0xFFFE735C);
+  static const Color termsHighlightLight = Color(0xFFFF4B26);
   static const Color brandRatingStar = Color(0xFFEDB310);
   static const Color brandRatingCount = Color(0xFFA4A9B3);
   static const Color brandNavActive = Color(0xFFEB3030);
@@ -102,6 +103,7 @@ abstract final class AppColors {
   static const Color bannerPinkDark = Color(0xFFD94D68);
   static const Color promoBlushDark = Color(0xFF3D1B24);
   static const Color discountCoralDark = Color(0xFFFF8873);
+  static const Color termsHighlightDark = Color(0xFFFF6E52);
   static const Color ratingStarDark = Color(0xFFF5C431);
   static const Color ratingCountDark = Color(0xFF9096A2);
   static const Color cartGradientStartDark = Color(0xFF4A9BFF);

@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:design_with_ai/core/errors/auth_failure.dart';
 import 'package:design_with_ai/features/authentication/data/models/auth_user_model.dart';
 import 'package:design_with_ai/features/authentication/data/models/login_request_model.dart';
+import 'package:design_with_ai/features/authentication/data/models/sign_up_request_model.dart';
 import 'package:design_with_ai/features/authentication/data/repos/auth_repo.dart';
 import 'package:design_with_ai/features/authentication/data/repos/auth_repo_fake.dart';
 import 'package:design_with_ai/features/authentication/presentation/manager/login_cubit/login_cubit.dart';
@@ -21,6 +22,11 @@ class _ControlledAuthRepo implements AuthRepo {
     lastRequest = request;
     pendingCompleter = Completer<AuthUserModel>();
     return pendingCompleter!.future;
+  }
+
+  @override
+  Future<AuthUserModel> signUp(SignUpRequestModel request) {
+    throw UnimplementedError();
   }
 }
 

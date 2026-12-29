@@ -26,12 +26,24 @@ class MessageLookup extends MessageLookupByLibrary {
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
+    "accountAlreadyExistsError": MessageLookupByLibrary.simpleMessage(
+      "يوجد حساب مسجّل بهذا البريد الإلكتروني أو اسم المستخدم بالفعل.",
+    ),
+    "alreadyHaveAccount": MessageLookupByLibrary.simpleMessage(
+      "لديك حساب بالفعل؟",
+    ),
     "appName": MessageLookupByLibrary.simpleMessage("Stylish"),
     "backTooltip": MessageLookupByLibrary.simpleMessage("رجوع"),
     "comingSoonMessage": MessageLookupByLibrary.simpleMessage(
       "هذه الشاشة قيد التطوير حالياً.",
     ),
     "comingSoonTitle": MessageLookupByLibrary.simpleMessage("قريباً"),
+    "confirmPasswordHint": MessageLookupByLibrary.simpleMessage(
+      "تأكيد كلمة المرور",
+    ),
+    "confirmPasswordRequiredError": MessageLookupByLibrary.simpleMessage(
+      "يرجى تأكيد كلمة المرور",
+    ),
     "continueWithApple": MessageLookupByLibrary.simpleMessage(
       "المتابعة عبر Apple",
     ),
@@ -41,6 +53,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "continueWithGoogle": MessageLookupByLibrary.simpleMessage(
       "المتابعة عبر Google",
     ),
+    "createAccountButton": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
     "createAnAccount": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
     "entityIdLabel": m0,
     "forgotPassword": MessageLookupByLibrary.simpleMessage("نسيت كلمة المرور؟"),
@@ -86,10 +99,22 @@ class MessageLookup extends MessageLookupByLibrary {
     "passwordRequiredError": MessageLookupByLibrary.simpleMessage(
       "كلمة المرور مطلوبة",
     ),
+    "passwordsDoNotMatchError": MessageLookupByLibrary.simpleMessage(
+      "كلمتا المرور غير متطابقتين",
+    ),
     "showPasswordTooltip": MessageLookupByLibrary.simpleMessage(
       "إظهار كلمة المرور",
     ),
     "signUp": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
+    "signUpGenericError": MessageLookupByLibrary.simpleMessage(
+      "تعذّر إنشاء الحساب. يرجى المحاولة مرة أخرى.",
+    ),
+    "signUpHeading": MessageLookupByLibrary.simpleMessage("إنشاء\nحساب"),
+    "signUpTermsHighlight": MessageLookupByLibrary.simpleMessage("التسجيل"),
+    "signUpTermsPrefix": MessageLookupByLibrary.simpleMessage("بالنقر على زر "),
+    "signUpTermsSuffix": MessageLookupByLibrary.simpleMessage(
+      "، فإنك توافق على العرض العام",
+    ),
     "signUpTitle": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
     "usernameOrEmailHint": MessageLookupByLibrary.simpleMessage(
       "اسم المستخدم أو البريد الإلكتروني",

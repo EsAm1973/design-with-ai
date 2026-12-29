@@ -2,8 +2,8 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../../../../core/theme/app_text_styles.dart';
-import '../../../../generated/l10n.dart';
+import '../../generated/l10n.dart';
+import '../theme/app_text_styles.dart';
 import 'social_auth_button.dart';
 
 class AuthSocialSection extends StatelessWidget {

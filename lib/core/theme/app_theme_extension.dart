@@ -24,6 +24,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     required this.bannerPink,
     required this.promoBlush,
     required this.discountCoral,
+    required this.termsHighlight,
     required this.ratingStar,
     required this.ratingCount,
     required this.cartGradientStart,
@@ -53,6 +54,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
   final Color bannerPink;
   final Color promoBlush;
   final Color discountCoral;
+  final Color termsHighlight;
   final Color ratingStar;
   final Color ratingCount;
   final Color cartGradientStart;
@@ -82,6 +84,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     bannerPink: AppColors.brandBannerPink,
     promoBlush: AppColors.brandPromoBlush,
     discountCoral: AppColors.brandDiscountCoral,
+    termsHighlight: AppColors.termsHighlightLight,
     ratingStar: AppColors.brandRatingStar,
     ratingCount: AppColors.brandRatingCount,
     cartGradientStart: AppColors.cartGradientStart,
@@ -112,6 +115,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     bannerPink: AppColors.bannerPinkDark,
     promoBlush: AppColors.promoBlushDark,
     discountCoral: AppColors.discountCoralDark,
+    termsHighlight: AppColors.termsHighlightDark,
     ratingStar: AppColors.ratingStarDark,
     ratingCount: AppColors.ratingCountDark,
     cartGradientStart: AppColors.cartGradientStartDark,
@@ -143,6 +147,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     Color? bannerPink,
     Color? promoBlush,
     Color? discountCoral,
+    Color? termsHighlight,
     Color? ratingStar,
     Color? ratingCount,
     Color? cartGradientStart,
@@ -173,6 +178,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
       bannerPink: bannerPink ?? this.bannerPink,
       promoBlush: promoBlush ?? this.promoBlush,
       discountCoral: discountCoral ?? this.discountCoral,
+      termsHighlight: termsHighlight ?? this.termsHighlight,
       ratingStar: ratingStar ?? this.ratingStar,
       ratingCount: ratingCount ?? this.ratingCount,
       cartGradientStart: cartGradientStart ?? this.cartGradientStart,
@@ -218,6 +224,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
       bannerPink: Color.lerp(bannerPink, other.bannerPink, t)!,
       promoBlush: Color.lerp(promoBlush, other.promoBlush, t)!,
       discountCoral: Color.lerp(discountCoral, other.discountCoral, t)!,
+      termsHighlight: Color.lerp(termsHighlight, other.termsHighlight, t)!,
       ratingStar: Color.lerp(ratingStar, other.ratingStar, t)!,
       ratingCount: Color.lerp(ratingCount, other.ratingCount, t)!,
       cartGradientStart: Color.lerp(

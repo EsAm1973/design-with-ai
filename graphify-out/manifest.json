@@ -156,9 +156,9 @@
     "semantic_hash": ""
   },
   "docs/ui_registry.md": {
-    "mtime": 1798543357.5677419,
-    "seen": 1798543375.48178,
-    "ast_hash": "ac8fda32e9b32eb076bd8cf917e9dcdf",
+    "mtime": 1798545714.7586884,
+    "seen": 1798545716.852864,
+    "ast_hash": "fc4a03630704f9403db5bc80951e0cd1",
     "semantic_hash": ""
   },
   "ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md": {
@@ -198,9 +198,9 @@
     "semantic_hash": ""
   },
   "lib/core/theme/app_colors.dart": {
-    "mtime": 1798543159.5504467,
-    "seen": 1798543375.481753,
-    "ast_hash": "abafb6399579678fb1acfd962b58f491",
+    "mtime": 1798545529.5934403,
+    "seen": 1798545716.85282,
+    "ast_hash": "812c6798772ba78ab2c27ceeafc414c3",
     "semantic_hash": ""
   },
   "lib/core/theme/app_text_styles.dart": {
@@ -210,9 +210,9 @@
     "semantic_hash": ""
   },
   "lib/core/theme/app_theme_extension.dart": {
-    "mtime": 1798541607.987626,
-    "seen": 1798541824.8836539,
-    "ast_hash": "82bb2f2c9d56bc99b02d4ed7762b75ed",
+    "mtime": 1798545529.5968435,
+    "seen": 1798545716.852822,
+    "ast_hash": "bf57719eed325b33c5c09358eac56098",
     "semantic_hash": ""
   },
   "lib/core/theme/app_themes.dart": {
@@ -642,9 +642,9 @@
     "semantic_hash": ""
   },
   "lib/core/routing/app_router.dart": {
-    "mtime": 1798543253.728885,
-    "seen": 1798543375.48175,
-    "ast_hash": "791fc43c8e1b73dd5ffff712681a97c1",
+    "mtime": 1798545622.034961,
+    "seen": 1798545716.8528168,
+    "ast_hash": "185423e224275da2b246bf5db0308e81",
     "semantic_hash": ""
   },
   "lib/core/routing/app_routes.dart": {
@@ -804,15 +804,15 @@
     "semantic_hash": ""
   },
   "lib/core/errors/auth_failure.dart": {
-    "mtime": 1798543159.5558207,
-    "seen": 1798543375.481749,
-    "ast_hash": "040acaf37b55442f12c979978bcc7cfc",
+    "mtime": 1798545529.5998726,
+    "seen": 1798545716.8528159,
+    "ast_hash": "6b063cb1f09b7b5b879ca4f0a4bf53cd",
     "semantic_hash": ""
   },
   "lib/core/utils/validators/auth_validators.dart": {
-    "mtime": 1798543366.3487134,
-    "seen": 1798543375.4817548,
-    "ast_hash": "ef2919e6167cd4317ad98e44f45e4c42",
+    "mtime": 1798545529.602469,
+    "seen": 1798545716.852823,
+    "ast_hash": "bb6e9c9aee2ca125f75e162cdd9e3628",
     "semantic_hash": ""
   },
   "lib/core/widgets/app_primary_button.dart": {
@@ -822,9 +822,9 @@
     "semantic_hash": ""
   },
   "lib/core/widgets/app_text_field.dart": {
-    "mtime": 1798543253.6943183,
-    "seen": 1798543375.481756,
-    "ast_hash": "5e6f55ea1dd525247fc5bc6ff16e03e4",
+    "mtime": 1798545581.974656,
+    "seen": 1798545716.8528268,
+    "ast_hash": "48928a5b0dc543d88eac66fc945e6754",
     "semantic_hash": ""
   },
   "lib/features/authentication/data/models/auth_user_model.dart": {
@@ -840,15 +840,15 @@
     "semantic_hash": ""
   },
   "lib/features/authentication/data/repos/auth_repo.dart": {
-    "mtime": 1798543179.2924447,
-    "seen": 1798543375.481757,
-    "ast_hash": "7fa71df3adc99a56e7a6a7c185aaefcf",
+    "mtime": 1798545548.2951303,
+    "seen": 1798545716.852832,
+    "ast_hash": "33eec9b1585af4cfe1bfbb6590000979",
     "semantic_hash": ""
   },
   "lib/features/authentication/data/repos/auth_repo_fake.dart": {
-    "mtime": 1798543179.2959433,
-    "seen": 1798543375.4817579,
-    "ast_hash": "e7cbbb4c7edc3b75204f1cf2711a0c7f",
+    "mtime": 1798545548.2975805,
+    "seen": 1798545716.852833,
+    "ast_hash": "7494b65f7eea2732fbee033cb14995c7",
     "semantic_hash": ""
   },
   "lib/features/authentication/presentation/manager/login_cubit/login_cubit.dart": {
@@ -869,52 +869,28 @@
     "ast_hash": "7ac95bd92b92b640bd9e3da8c8b8ef36",
     "semantic_hash": ""
   },
-  "lib/features/authentication/presentation/widgets/auth_error_banner.dart": {
-    "mtime": 1798543253.7040527,
-    "seen": 1798543375.481759,
-    "ast_hash": "94bc83d3865129e37eddffa0a598b4dd",
-    "semantic_hash": ""
-  },
-  "lib/features/authentication/presentation/widgets/auth_footer_link.dart": {
-    "mtime": 1798543253.7115262,
-    "seen": 1798543375.48176,
-    "ast_hash": "b7caa7692f17ff15005b89a6ec4b9d48",
-    "semantic_hash": ""
-  },
-  "lib/features/authentication/presentation/widgets/auth_social_section.dart": {
-    "mtime": 1798543268.5486739,
-    "seen": 1798543375.48176,
-    "ast_hash": "adb05e4ffdb7d75dda270ead2c538c6e",
-    "semantic_hash": ""
-  },
   "lib/features/authentication/presentation/widgets/login_form.dart": {
-    "mtime": 1798543253.713862,
-    "seen": 1798543375.48176,
-    "ast_hash": "6d601ff91d86f4f9122f57f998240a67",
+    "mtime": 1798545622.0322855,
+    "seen": 1798545716.8528378,
+    "ast_hash": "78e14af3447fe2188f742b5246de83bf",
     "semantic_hash": ""
   },
   "lib/features/authentication/presentation/widgets/login_view_body.dart": {
-    "mtime": 1798543268.5428963,
-    "seen": 1798543375.481761,
-    "ast_hash": "b185bc2a6b21abd2ab4fa4bd520d21c5",
-    "semantic_hash": ""
-  },
-  "lib/features/authentication/presentation/widgets/social_auth_button.dart": {
-    "mtime": 1798543357.5592787,
-    "seen": 1798543375.481761,
-    "ast_hash": "b3c491d8f2c469214373e9531ccfcc08",
+    "mtime": 1798545622.0290773,
+    "seen": 1798545716.852839,
+    "ast_hash": "e8cb921a0d9620d35c2abf6ed0e33780",
     "semantic_hash": ""
   },
   "test/core/utils/validators/auth_validators_test.dart": {
-    "mtime": 1798543366.3950675,
-    "seen": 1798543375.481768,
-    "ast_hash": "83e6bba1126e43ecc65502e1f5fa3c06",
+    "mtime": 1798545664.898391,
+    "seen": 1798545716.852848,
+    "ast_hash": "3cacace8a8c668ea345e2c82f64839dc",
     "semantic_hash": ""
   },
   "test/features/authentication/login_cubit_test.dart": {
-    "mtime": 1798543366.3970683,
-    "seen": 1798543375.481768,
-    "ast_hash": "b19512ab41f62b60f104b7e2d806a6b8",
+    "mtime": 1798545664.9017098,
+    "seen": 1798545716.852848,
+    "ast_hash": "2baceb8234a2da49d0716853db375794",
     "semantic_hash": ""
   },
   "test/features/authentication/login_golden_test.dart": {
@@ -924,9 +900,9 @@
     "semantic_hash": ""
   },
   "test/features/authentication/login_view_test.dart": {
-    "mtime": 1798543366.400565,
-    "seen": 1798543375.4817688,
-    "ast_hash": "ea44286ce3460c58196961baba7951ad",
+    "mtime": 1798545664.9066348,
+    "seen": 1798545716.852849,
+    "ast_hash": "4ae919bd8b42d6a8b9de8a60b06479e7",
     "semantic_hash": ""
   },
   "assets/icons/ic_apple.svg": {
@@ -987,6 +963,126 @@
     "mtime": 1798543329.2963169,
     "seen": 1798543375.4818199,
     "ast_hash": "87d9973935ab95b1be9b0724b68ed395",
+    "semantic_hash": ""
+  },
+  "lib/core/widgets/app_auth_header.dart": {
+    "mtime": 1798545581.9783947,
+    "seen": 1798545716.852824,
+    "ast_hash": "d42b0d11604e473ede7e3cdf75ff0c6a",
+    "semantic_hash": ""
+  },
+  "lib/core/widgets/auth_error_banner.dart": {
+    "mtime": 1798545581.9856138,
+    "seen": 1798545716.8528268,
+    "ast_hash": "589e00e92dd9cde7c78ea5389012e26b",
+    "semantic_hash": ""
+  },
+  "lib/core/widgets/auth_footer_link.dart": {
+    "mtime": 1798545581.9878,
+    "seen": 1798545716.8528278,
+    "ast_hash": "88de9443066846ed488fca01635d4be2",
+    "semantic_hash": ""
+  },
+  "lib/core/widgets/auth_identifier_field.dart": {
+    "mtime": 1798545581.981135,
+    "seen": 1798545716.852829,
+    "ast_hash": "fb2456d2eabe4e5a6be1eaf31c058e66",
+    "semantic_hash": ""
+  },
+  "lib/core/widgets/auth_password_field.dart": {
+    "mtime": 1798545669.8684034,
+    "seen": 1798545716.852829,
+    "ast_hash": "4a6d66520904c68fc461e67eb195ec96",
+    "semantic_hash": ""
+  },
+  "lib/core/widgets/auth_social_section.dart": {
+    "mtime": 1798545581.9918065,
+    "seen": 1798545716.85283,
+    "ast_hash": "5bc1ecfe2bbfc99abafe970ade0539e1",
+    "semantic_hash": ""
+  },
+  "lib/core/widgets/social_auth_button.dart": {
+    "mtime": 1798545581.9897904,
+    "seen": 1798545716.85283,
+    "ast_hash": "b3c491d8f2c469214373e9531ccfcc08",
+    "semantic_hash": ""
+  },
+  "lib/features/authentication/data/models/sign_up_request_model.dart": {
+    "mtime": 1798545548.2925303,
+    "seen": 1798545716.852832,
+    "ast_hash": "a698ddcdcc3a587d2676e223753680f4",
+    "semantic_hash": ""
+  },
+  "lib/features/authentication/presentation/manager/sign_up_cubit/sign_up_cubit.dart": {
+    "mtime": 1798545548.3044374,
+    "seen": 1798545716.8528352,
+    "ast_hash": "2d5e750b9a5b912ad4a405e414605caf",
+    "semantic_hash": ""
+  },
+  "lib/features/authentication/presentation/manager/sign_up_cubit/sign_up_state.dart": {
+    "mtime": 1798545548.3014657,
+    "seen": 1798545716.8528352,
+    "ast_hash": "fab25eb0981dac24b26aaf3cc8a13082",
+    "semantic_hash": ""
+  },
+  "lib/features/authentication/presentation/views/sign_up_view.dart": {
+    "mtime": 1798545622.0257235,
+    "seen": 1798545716.8528378,
+    "ast_hash": "0c01bf5c2e97707dee5cf7d6af4c6e45",
+    "semantic_hash": ""
+  },
+  "lib/features/authentication/presentation/widgets/sign_up_form.dart": {
+    "mtime": 1798545622.01844,
+    "seen": 1798545716.852839,
+    "ast_hash": "fa022eb72b8767956135d2c1f16119f6",
+    "semantic_hash": ""
+  },
+  "lib/features/authentication/presentation/widgets/sign_up_terms_notice.dart": {
+    "mtime": 1798545622.0143073,
+    "seen": 1798545716.852839,
+    "ast_hash": "c1204fdfae78049030ae886da6e9e165",
+    "semantic_hash": ""
+  },
+  "lib/features/authentication/presentation/widgets/sign_up_view_body.dart": {
+    "mtime": 1798545622.021914,
+    "seen": 1798545716.85284,
+    "ast_hash": "e6c91fd16a4c7c9337375df99ff2f2ec",
+    "semantic_hash": ""
+  },
+  "test/features/authentication/sign_up_cubit_test.dart": {
+    "mtime": 1798545669.9272873,
+    "seen": 1798545716.85285,
+    "ast_hash": "228e983596b2516e7f092ce0c3c7e28c",
+    "semantic_hash": ""
+  },
+  "test/features/authentication/sign_up_golden_test.dart": {
+    "mtime": 1798545664.9265723,
+    "seen": 1798545716.85285,
+    "ast_hash": "0ff84f9788123b91b20b097abd5d7862",
+    "semantic_hash": ""
+  },
+  "test/features/authentication/sign_up_view_test.dart": {
+    "mtime": 1798545669.930128,
+    "seen": 1798545716.852851,
+    "ast_hash": "dfd6b127b5a197c64cd2887575b63695",
+    "semantic_hash": ""
+  },
+  "test/features/authentication/goldens/sign_up_ar_light.png": {
+    "mtime": 1798545675.4197552,
+    "seen": 1798545716.852911,
+    "ast_hash": "0ba84658a4d68747d5bfd98d380bafb6",
+    "semantic_hash": ""
+  },
+  "test/features/authentication/goldens/sign_up_en_dark.png": {
+    "mtime": 1798545675.4637709,
+    "seen": 1798545716.8529122,
+    "ast_hash": "d372a304b4072a52ec2bf3e526ef9d9a",
+    "semantic_hash": ""
+  },
+  "test/features/authentication/goldens/sign_up_en_light.png": {
+    "mtime": 1798545675.3509767,
+    "seen": 1798545716.8529122,
+    "ast_hash": "664536dfa89ff621ac2a04ca45d0481b",
     "semantic_hash": ""
   }
 }

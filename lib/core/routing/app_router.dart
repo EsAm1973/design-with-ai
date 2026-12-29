@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import '../../features/authentication/data/repos/auth_repo.dart';
 import '../../features/authentication/data/repos/auth_repo_fake.dart';
 import '../../features/authentication/presentation/views/login_view.dart';
+import '../../features/authentication/presentation/views/sign_up_view.dart';
 import '../../features/onboarding/data/repos/onboarding_repo.dart';
 import '../../features/onboarding/data/repos/onboarding_repo_fake.dart';
 import '../../features/onboarding/presentation/views/onboarding_view.dart';
@@ -58,9 +59,9 @@ abstract final class AppRouter {
         ),
         GoRoute(
           path: AppRoutes.signUp,
-          pageBuilder: (context, state) => buildSlidePage(
+          pageBuilder: (context, state) => buildFadeSlidePage(
             state: state,
-            child: PlaceholderDetailsView(title: S.of(context).signUpTitle),
+            child: SignUpView(authRepo: authRepo),
           ),
         ),
         GoRoute(

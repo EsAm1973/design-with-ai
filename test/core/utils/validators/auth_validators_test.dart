@@ -126,5 +126,51 @@ void main() {
         }
       },
     );
+
+    test(
+      'validateConfirmPassword handles required and exact match in EN and AR',
+      () async {
+        for (final locale in const [Locale('en'), Locale('ar')]) {
+          final s = await S.load(locale);
+
+          expect(
+            AuthValidators.validateConfirmPassword(
+              null,
+              password: 'password123',
+              emptyMessage: s.confirmPasswordRequiredError,
+              mismatchMessage: s.passwordsDoNotMatchError,
+            ),
+            s.confirmPasswordRequiredError,
+          );
+          expect(
+            AuthValidators.validateConfirmPassword(
+              '   ',
+              password: 'password123',
+              emptyMessage: s.confirmPasswordRequiredError,
+              mismatchMessage: s.passwordsDoNotMatchError,
+            ),
+            s.confirmPasswordRequiredError,
+          );
+          expect(
+            AuthValidators.validateConfirmPassword(
+              'different123',
+              password: 'password123',
+              emptyMessage: s.confirmPasswordRequiredError,
+              mismatchMessage: s.passwordsDoNotMatchError,
+            ),
+            s.passwordsDoNotMatchError,
+          );
+          expect(
+            AuthValidators.validateConfirmPassword(
+              'password123',
+              password: 'password123',
+              emptyMessage: s.confirmPasswordRequiredError,
+              mismatchMessage: s.passwordsDoNotMatchError,
+            ),
+            isNull,
+          );
+        }
+      },
+    );
   });
 }

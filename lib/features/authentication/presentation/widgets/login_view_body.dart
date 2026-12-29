@@ -4,12 +4,12 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../core/routing/app_routes.dart';
-import '../../../../core/theme/app_text_styles.dart';
+import '../../../../core/widgets/app_auth_header.dart';
+import '../../../../core/widgets/auth_footer_link.dart';
+import '../../../../core/widgets/auth_social_section.dart';
 import '../../../../generated/l10n.dart';
 import '../manager/login_cubit/login_cubit.dart';
 import '../manager/login_cubit/login_state.dart';
-import 'auth_footer_link.dart';
-import 'auth_social_section.dart';
 import 'login_form.dart';
 
 class LoginViewBody extends StatelessWidget {
@@ -19,7 +19,6 @@ class LoginViewBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colorScheme = Theme.of(context).colorScheme;
     final s = S.of(context);
 
     return BlocListener<LoginCubit, LoginState>(
@@ -38,12 +37,7 @@ class LoginViewBody extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text(
-                  s.loginTitle,
-                  style: AppTextStyles.bold36.copyWith(
-                    color: colorScheme.onSurface,
-                  ),
-                ),
+                AppAuthHeader(title: s.loginTitle),
                 SizedBox(height: 33.h),
                 LoginForm(
                   onForgotPassword: () =>
@@ -55,7 +49,7 @@ class LoginViewBody extends StatelessWidget {
                 AuthFooterLink(
                   promptText: s.createAnAccount,
                   actionText: s.signUp,
-                  onActionPressed: () => context.push(AppRoutes.signUp),
+                  onActionPressed: () => context.go(AppRoutes.signUp),
                 ),
               ],
             ),

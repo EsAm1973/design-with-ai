@@ -1,6 +1,7 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+
 import 'intl/messages_all.dart';
 
 // **************************************************************************
@@ -342,6 +343,116 @@ class S {
   /// `Sign Up`
   String get signUpTitle {
     return Intl.message('Sign Up', name: 'signUpTitle', desc: '', args: []);
+  }
+
+  /// `Create an\naccount`
+  String get signUpHeading {
+    return Intl.message(
+      'Create an\naccount',
+      name: 'signUpHeading',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Confirm Password`
+  String get confirmPasswordHint {
+    return Intl.message(
+      'Confirm Password',
+      name: 'confirmPasswordHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `By clicking the `
+  String get signUpTermsPrefix {
+    return Intl.message(
+      'By clicking the ',
+      name: 'signUpTermsPrefix',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Register`
+  String get signUpTermsHighlight {
+    return Intl.message(
+      'Register',
+      name: 'signUpTermsHighlight',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// ` button, you agree to the public offer`
+  String get signUpTermsSuffix {
+    return Intl.message(
+      ' button, you agree to the public offer',
+      name: 'signUpTermsSuffix',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Create Account`
+  String get createAccountButton {
+    return Intl.message(
+      'Create Account',
+      name: 'createAccountButton',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `I Already Have an Account`
+  String get alreadyHaveAccount {
+    return Intl.message(
+      'I Already Have an Account',
+      name: 'alreadyHaveAccount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please confirm your password`
+  String get confirmPasswordRequiredError {
+    return Intl.message(
+      'Please confirm your password',
+      name: 'confirmPasswordRequiredError',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Passwords do not match`
+  String get passwordsDoNotMatchError {
+    return Intl.message(
+      'Passwords do not match',
+      name: 'passwordsDoNotMatchError',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `An account with this email or username already exists.`
+  String get accountAlreadyExistsError {
+    return Intl.message(
+      'An account with this email or username already exists.',
+      name: 'accountAlreadyExistsError',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Unable to create your account. Please try again.`
+  String get signUpGenericError {
+    return Intl.message(
+      'Unable to create your account. Please try again.',
+      name: 'signUpGenericError',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Home`

@@ -51,5 +51,16 @@
   "loginGenericError": "Unable to sign in. Please check your credentials and try again.",
   "forgotPasswordTitle": "Forgot Password",
   "signUpTitle": "Sign Up",
+  "signUpHeading": "Create an\naccount",
+  "confirmPasswordHint": "Confirm Password",
+  "signUpTermsPrefix": "By clicking the ",
+  "signUpTermsHighlight": "Register",
+  "signUpTermsSuffix": " button, you agree to the public offer",
+  "createAccountButton": "Create Account",
+  "alreadyHaveAccount": "I Already Have an Account",
+  "confirmPasswordRequiredError": "Please confirm your password",
+  "passwordsDoNotMatchError": "Passwords do not match",
+  "accountAlreadyExistsError": "An account with this email or username already exists.",
+  "signUpGenericError": "Unable to create your account. Please try again.",
   "homeTitle": "Home"
 }

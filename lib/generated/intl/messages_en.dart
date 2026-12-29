@@ -26,12 +26,24 @@ class MessageLookup extends MessageLookupByLibrary {
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
+    "accountAlreadyExistsError": MessageLookupByLibrary.simpleMessage(
+      "An account with this email or username already exists.",
+    ),
+    "alreadyHaveAccount": MessageLookupByLibrary.simpleMessage(
+      "I Already Have an Account",
+    ),
     "appName": MessageLookupByLibrary.simpleMessage("Stylish"),
     "backTooltip": MessageLookupByLibrary.simpleMessage("Back"),
     "comingSoonMessage": MessageLookupByLibrary.simpleMessage(
       "This screen is under construction.",
     ),
     "comingSoonTitle": MessageLookupByLibrary.simpleMessage("Coming Soon"),
+    "confirmPasswordHint": MessageLookupByLibrary.simpleMessage(
+      "Confirm Password",
+    ),
+    "confirmPasswordRequiredError": MessageLookupByLibrary.simpleMessage(
+      "Please confirm your password",
+    ),
     "continueWithApple": MessageLookupByLibrary.simpleMessage(
       "Continue with Apple",
     ),
@@ -40,6 +52,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "continueWithGoogle": MessageLookupByLibrary.simpleMessage(
       "Continue with Google",
+    ),
+    "createAccountButton": MessageLookupByLibrary.simpleMessage(
+      "Create Account",
     ),
     "createAnAccount": MessageLookupByLibrary.simpleMessage(
       "Create An Account",
@@ -88,10 +103,24 @@ class MessageLookup extends MessageLookupByLibrary {
     "passwordRequiredError": MessageLookupByLibrary.simpleMessage(
       "Password is required",
     ),
+    "passwordsDoNotMatchError": MessageLookupByLibrary.simpleMessage(
+      "Passwords do not match",
+    ),
     "showPasswordTooltip": MessageLookupByLibrary.simpleMessage(
       "Show password",
     ),
     "signUp": MessageLookupByLibrary.simpleMessage("Sign Up"),
+    "signUpGenericError": MessageLookupByLibrary.simpleMessage(
+      "Unable to create your account. Please try again.",
+    ),
+    "signUpHeading": MessageLookupByLibrary.simpleMessage("Create an\naccount"),
+    "signUpTermsHighlight": MessageLookupByLibrary.simpleMessage("Register"),
+    "signUpTermsPrefix": MessageLookupByLibrary.simpleMessage(
+      "By clicking the ",
+    ),
+    "signUpTermsSuffix": MessageLookupByLibrary.simpleMessage(
+      " button, you agree to the public offer",
+    ),
     "signUpTitle": MessageLookupByLibrary.simpleMessage("Sign Up"),
     "usernameOrEmailHint": MessageLookupByLibrary.simpleMessage(
       "Username or Email",
