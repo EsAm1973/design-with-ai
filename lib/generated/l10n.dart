@@ -163,6 +163,191 @@ class S {
       args: [current, total],
     );
   }
+
+  /// `Welcome\nBack!`
+  String get loginTitle {
+    return Intl.message(
+      'Welcome\nBack!',
+      name: 'loginTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Username or Email`
+  String get usernameOrEmailHint {
+    return Intl.message(
+      'Username or Email',
+      name: 'usernameOrEmailHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password`
+  String get passwordHint {
+    return Intl.message('Password', name: 'passwordHint', desc: '', args: []);
+  }
+
+  /// `Forgot Password?`
+  String get forgotPassword {
+    return Intl.message(
+      'Forgot Password?',
+      name: 'forgotPassword',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Login`
+  String get loginButton {
+    return Intl.message('Login', name: 'loginButton', desc: '', args: []);
+  }
+
+  /// `- OR Continue with -`
+  String get orContinueWith {
+    return Intl.message(
+      '- OR Continue with -',
+      name: 'orContinueWith',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Create An Account`
+  String get createAnAccount {
+    return Intl.message(
+      'Create An Account',
+      name: 'createAnAccount',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Sign Up`
+  String get signUp {
+    return Intl.message('Sign Up', name: 'signUp', desc: '', args: []);
+  }
+
+  /// `Show password`
+  String get showPasswordTooltip {
+    return Intl.message(
+      'Show password',
+      name: 'showPasswordTooltip',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Hide password`
+  String get hidePasswordTooltip {
+    return Intl.message(
+      'Hide password',
+      name: 'hidePasswordTooltip',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Continue with Google`
+  String get continueWithGoogle {
+    return Intl.message(
+      'Continue with Google',
+      name: 'continueWithGoogle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Continue with Apple`
+  String get continueWithApple {
+    return Intl.message(
+      'Continue with Apple',
+      name: 'continueWithApple',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Continue with Facebook`
+  String get continueWithFacebook {
+    return Intl.message(
+      'Continue with Facebook',
+      name: 'continueWithFacebook',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Username or email is required`
+  String get usernameOrEmailRequiredError {
+    return Intl.message(
+      'Username or email is required',
+      name: 'usernameOrEmailRequiredError',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Please enter a valid email address`
+  String get invalidEmailError {
+    return Intl.message(
+      'Please enter a valid email address',
+      name: 'invalidEmailError',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password is required`
+  String get passwordRequiredError {
+    return Intl.message(
+      'Password is required',
+      name: 'passwordRequiredError',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password must be at least 8 characters`
+  String get passwordMinLengthError {
+    return Intl.message(
+      'Password must be at least 8 characters',
+      name: 'passwordMinLengthError',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Unable to sign in. Please check your credentials and try again.`
+  String get loginGenericError {
+    return Intl.message(
+      'Unable to sign in. Please check your credentials and try again.',
+      name: 'loginGenericError',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Forgot Password`
+  String get forgotPasswordTitle {
+    return Intl.message(
+      'Forgot Password',
+      name: 'forgotPasswordTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Sign Up`
+  String get signUpTitle {
+    return Intl.message('Sign Up', name: 'signUpTitle', desc: '', args: []);
+  }
+
+  /// `Home`
+  String get homeTitle {
+    return Intl.message('Home', name: 'homeTitle', desc: '', args: []);
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

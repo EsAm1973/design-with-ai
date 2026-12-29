@@ -30,5 +30,26 @@
         "type": "int"
       }
     }
-  }
+  },
+  "loginTitle": "مرحباً\nبعودتك!",
+  "usernameOrEmailHint": "اسم المستخدم أو البريد الإلكتروني",
+  "passwordHint": "كلمة المرور",
+  "forgotPassword": "نسيت كلمة المرور؟",
+  "loginButton": "تسجيل الدخول",
+  "orContinueWith": "- أو المتابعة عبر -",
+  "createAnAccount": "ليس لديك حساب؟",
+  "signUp": "إنشاء حساب",
+  "showPasswordTooltip": "إظهار كلمة المرور",
+  "hidePasswordTooltip": "إخفاء كلمة المرور",
+  "continueWithGoogle": "المتابعة عبر Google",
+  "continueWithApple": "المتابعة عبر Apple",
+  "continueWithFacebook": "المتابعة عبر Facebook",
+  "usernameOrEmailRequiredError": "اسم المستخدم أو البريد الإلكتروني مطلوب",
+  "invalidEmailError": "يرجى إدخال بريد إلكتروني صحيح",
+  "passwordRequiredError": "كلمة المرور مطلوبة",
+  "passwordMinLengthError": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل",
+  "loginGenericError": "تعذّر تسجيل الدخول. يرجى التحقق من البيانات والمحاولة مرة أخرى.",
+  "forgotPasswordTitle": "نسيت كلمة المرور",
+  "signUpTitle": "إنشاء حساب",
+  "homeTitle": "الرئيسية"
 }

@@ -32,7 +32,35 @@ class MessageLookup extends MessageLookupByLibrary {
       "This screen is under construction.",
     ),
     "comingSoonTitle": MessageLookupByLibrary.simpleMessage("Coming Soon"),
+    "continueWithApple": MessageLookupByLibrary.simpleMessage(
+      "Continue with Apple",
+    ),
+    "continueWithFacebook": MessageLookupByLibrary.simpleMessage(
+      "Continue with Facebook",
+    ),
+    "continueWithGoogle": MessageLookupByLibrary.simpleMessage(
+      "Continue with Google",
+    ),
+    "createAnAccount": MessageLookupByLibrary.simpleMessage(
+      "Create An Account",
+    ),
     "entityIdLabel": m0,
+    "forgotPassword": MessageLookupByLibrary.simpleMessage("Forgot Password?"),
+    "forgotPasswordTitle": MessageLookupByLibrary.simpleMessage(
+      "Forgot Password",
+    ),
+    "hidePasswordTooltip": MessageLookupByLibrary.simpleMessage(
+      "Hide password",
+    ),
+    "homeTitle": MessageLookupByLibrary.simpleMessage("Home"),
+    "invalidEmailError": MessageLookupByLibrary.simpleMessage(
+      "Please enter a valid email address",
+    ),
+    "loginButton": MessageLookupByLibrary.simpleMessage("Login"),
+    "loginGenericError": MessageLookupByLibrary.simpleMessage(
+      "Unable to sign in. Please check your credentials and try again.",
+    ),
+    "loginTitle": MessageLookupByLibrary.simpleMessage("Welcome\nBack!"),
     "onboardingChooseProductsTitle": MessageLookupByLibrary.simpleMessage(
       "Choose Products",
     ),
@@ -50,5 +78,26 @@ class MessageLookup extends MessageLookupByLibrary {
     "onboardingPrev": MessageLookupByLibrary.simpleMessage("Prev"),
     "onboardingSkip": MessageLookupByLibrary.simpleMessage("Skip"),
     "onboardingStepSemantic": m1,
+    "orContinueWith": MessageLookupByLibrary.simpleMessage(
+      "- OR Continue with -",
+    ),
+    "passwordHint": MessageLookupByLibrary.simpleMessage("Password"),
+    "passwordMinLengthError": MessageLookupByLibrary.simpleMessage(
+      "Password must be at least 8 characters",
+    ),
+    "passwordRequiredError": MessageLookupByLibrary.simpleMessage(
+      "Password is required",
+    ),
+    "showPasswordTooltip": MessageLookupByLibrary.simpleMessage(
+      "Show password",
+    ),
+    "signUp": MessageLookupByLibrary.simpleMessage("Sign Up"),
+    "signUpTitle": MessageLookupByLibrary.simpleMessage("Sign Up"),
+    "usernameOrEmailHint": MessageLookupByLibrary.simpleMessage(
+      "Username or Email",
+    ),
+    "usernameOrEmailRequiredError": MessageLookupByLibrary.simpleMessage(
+      "Username or email is required",
+    ),
   };
 }

@@ -32,7 +32,33 @@ class MessageLookup extends MessageLookupByLibrary {
       "هذه الشاشة قيد التطوير حالياً.",
     ),
     "comingSoonTitle": MessageLookupByLibrary.simpleMessage("قريباً"),
+    "continueWithApple": MessageLookupByLibrary.simpleMessage(
+      "المتابعة عبر Apple",
+    ),
+    "continueWithFacebook": MessageLookupByLibrary.simpleMessage(
+      "المتابعة عبر Facebook",
+    ),
+    "continueWithGoogle": MessageLookupByLibrary.simpleMessage(
+      "المتابعة عبر Google",
+    ),
+    "createAnAccount": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
     "entityIdLabel": m0,
+    "forgotPassword": MessageLookupByLibrary.simpleMessage("نسيت كلمة المرور؟"),
+    "forgotPasswordTitle": MessageLookupByLibrary.simpleMessage(
+      "نسيت كلمة المرور",
+    ),
+    "hidePasswordTooltip": MessageLookupByLibrary.simpleMessage(
+      "إخفاء كلمة المرور",
+    ),
+    "homeTitle": MessageLookupByLibrary.simpleMessage("الرئيسية"),
+    "invalidEmailError": MessageLookupByLibrary.simpleMessage(
+      "يرجى إدخال بريد إلكتروني صحيح",
+    ),
+    "loginButton": MessageLookupByLibrary.simpleMessage("تسجيل الدخول"),
+    "loginGenericError": MessageLookupByLibrary.simpleMessage(
+      "تعذّر تسجيل الدخول. يرجى التحقق من البيانات والمحاولة مرة أخرى.",
+    ),
+    "loginTitle": MessageLookupByLibrary.simpleMessage("مرحباً\nبعودتك!"),
     "onboardingChooseProductsTitle": MessageLookupByLibrary.simpleMessage(
       "اختر منتجاتك",
     ),
@@ -50,5 +76,26 @@ class MessageLookup extends MessageLookupByLibrary {
     "onboardingPrev": MessageLookupByLibrary.simpleMessage("السابق"),
     "onboardingSkip": MessageLookupByLibrary.simpleMessage("تخطي"),
     "onboardingStepSemantic": m1,
+    "orContinueWith": MessageLookupByLibrary.simpleMessage(
+      "- أو المتابعة عبر -",
+    ),
+    "passwordHint": MessageLookupByLibrary.simpleMessage("كلمة المرور"),
+    "passwordMinLengthError": MessageLookupByLibrary.simpleMessage(
+      "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل",
+    ),
+    "passwordRequiredError": MessageLookupByLibrary.simpleMessage(
+      "كلمة المرور مطلوبة",
+    ),
+    "showPasswordTooltip": MessageLookupByLibrary.simpleMessage(
+      "إظهار كلمة المرور",
+    ),
+    "signUp": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
+    "signUpTitle": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
+    "usernameOrEmailHint": MessageLookupByLibrary.simpleMessage(
+      "اسم المستخدم أو البريد الإلكتروني",
+    ),
+    "usernameOrEmailRequiredError": MessageLookupByLibrary.simpleMessage(
+      "اسم المستخدم أو البريد الإلكتروني مطلوب",
+    ),
   };
 }

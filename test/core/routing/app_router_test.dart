@@ -8,6 +8,7 @@ import 'package:design_with_ai/core/routing/page_transitions.dart';
 import 'package:design_with_ai/core/routing/placeholder_details_view.dart';
 import 'package:design_with_ai/core/theme/app_colors.dart';
 import 'package:design_with_ai/core/theme/app_text_styles.dart';
+import 'package:design_with_ai/features/authentication/presentation/views/login_view.dart';
 import 'package:design_with_ai/features/onboarding/presentation/views/onboarding_view.dart';
 import 'package:design_with_ai/features/splash/presentation/views/splash_view.dart';
 import 'package:design_with_ai/features/splash/presentation/widgets/splash_view_body.dart';
@@ -176,5 +177,51 @@ void main() {
     await tester.tap(find.byIcon(Icons.arrow_back));
     await tester.pumpAndSettle();
     expect(find.byType(SplashView), findsOneWidget);
+  });
+
+  testWidgets('Onboarding Skip and Get Started navigate to LoginView', (
+    WidgetTester tester,
+  ) async {
+    tester.view.physicalSize = const Size(375, 812);
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.reset);
+
+    // Skip -> Login
+    final skipRouter = AppRouter.createRouter(
+      initialLocation: AppRoutes.onboarding,
+    );
+    addTearDown(skipRouter.dispose);
+
+    await tester.pumpWidget(
+      StylishApp(router: skipRouter, locale: const Locale('en')),
+    );
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Skip'));
+    await tester.pumpAndSettle();
+    expect(find.byType(LoginView), findsOneWidget);
+
+    // Get Started -> Login
+    final getStartedRouter = AppRouter.createRouter(
+      initialLocation: AppRoutes.onboarding,
+    );
+    addTearDown(getStartedRouter.dispose);
+
+    await tester.pumpWidget(
+      StylishApp(
+        key: const ValueKey('get-started-router'),
+        router: getStartedRouter,
+        locale: const Locale('en'),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Next'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Next'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Get Started'));
+    await tester.pumpAndSettle();
+    expect(find.byType(LoginView), findsOneWidget);
   });
 }

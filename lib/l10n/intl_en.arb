@@ -30,5 +30,26 @@
         "type": "int"
       }
     }
-  }
+  },
+  "loginTitle": "Welcome\nBack!",
+  "usernameOrEmailHint": "Username or Email",
+  "passwordHint": "Password",
+  "forgotPassword": "Forgot Password?",
+  "loginButton": "Login",
+  "orContinueWith": "- OR Continue with -",
+  "createAnAccount": "Create An Account",
+  "signUp": "Sign Up",
+  "showPasswordTooltip": "Show password",
+  "hidePasswordTooltip": "Hide password",
+  "continueWithGoogle": "Continue with Google",
+  "continueWithApple": "Continue with Apple",
+  "continueWithFacebook": "Continue with Facebook",
+  "usernameOrEmailRequiredError": "Username or email is required",
+  "invalidEmailError": "Please enter a valid email address",
+  "passwordRequiredError": "Password is required",
+  "passwordMinLengthError": "Password must be at least 8 characters",
+  "loginGenericError": "Unable to sign in. Please check your credentials and try again.",
+  "forgotPasswordTitle": "Forgot Password",
+  "signUpTitle": "Sign Up",
+  "homeTitle": "Home"
 }
