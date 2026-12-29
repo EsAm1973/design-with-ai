@@ -14,6 +14,9 @@ import '../../features/onboarding/data/repos/onboarding_repo_fake.dart';
 import '../../features/onboarding/presentation/views/onboarding_view.dart';
 import '../../features/splash/presentation/views/splash_view.dart';
 import '../../features/welcome/presentation/views/welcome_view.dart';
+import '../../features/wishlist/data/repos/wishlist_repo.dart';
+import '../../features/wishlist/data/repos/wishlist_repo_fake.dart';
+import '../../features/wishlist/presentation/views/wishlist_view.dart';
 import '../../generated/l10n.dart';
 import 'app_routes.dart';
 import 'page_transitions.dart';
@@ -25,6 +28,7 @@ abstract final class AppRouter {
     OnboardingRepo onboardingRepo = const OnboardingRepoFake(),
     AuthRepo authRepo = const AuthRepoFake(),
     HomeRepo homeRepo = const HomeRepoFake(),
+    WishlistRepo wishlistRepo = const WishlistRepoFake(),
     Duration splashDuration = const Duration(seconds: 2),
   }) {
     return GoRouter(
@@ -97,10 +101,7 @@ abstract final class AppRouter {
                   path: AppRoutes.wishlist,
                   pageBuilder: (context, state) => buildFadeSlidePage(
                     state: state,
-                    child: PlaceholderDetailsView(
-                      title: S.of(context).navWishlist,
-                      showBackButton: false,
-                    ),
+                    child: WishlistView(wishlistRepo: wishlistRepo),
                   ),
                 ),
               ],

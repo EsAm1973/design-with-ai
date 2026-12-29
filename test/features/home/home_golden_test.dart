@@ -6,9 +6,9 @@ import 'package:material_ui/material_ui.dart';
 
 import 'package:design_with_ai/core/routing/app_router.dart';
 import 'package:design_with_ai/core/routing/app_routes.dart';
+import 'package:design_with_ai/core/widgets/app_top_bar.dart';
 import 'package:design_with_ai/features/home/data/repos/home_repo_fake.dart';
 import 'package:design_with_ai/features/home/presentation/views/main_shell_view.dart';
-import 'package:design_with_ai/features/home/presentation/widgets/home_app_bar.dart';
 import 'package:design_with_ai/features/home/presentation/widgets/home_special_offers_card.dart';
 import 'package:design_with_ai/main.dart';
 
@@ -44,7 +44,7 @@ Future<void> _loadFonts() async {
 
 Future<void> _precacheHomeImages(BuildContext context) async {
   const providers = <ImageProvider>[
-    ResizeImage(AssetImage(HomeAppBar.logoMarkAsset), width: 117, height: 93),
+    ResizeImage(AssetImage(AppTopBar.logoMarkAsset), width: 117, height: 93),
     ResizeImage(AssetImage(HomeRepoFake.avatarAsset), width: 80, height: 80),
     ResizeImage(
       AssetImage(HomeRepoFake.categorySampleAsset),

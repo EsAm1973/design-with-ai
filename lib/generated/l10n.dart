@@ -1064,6 +1064,491 @@ class S {
       args: [],
     );
   }
+
+  /// `{count}+ Items`
+  String wishlistItemsCount(String count) {
+    return Intl.message(
+      '$count+ Items',
+      name: 'wishlistItemsCount',
+      desc: '',
+      args: [count],
+    );
+  }
+
+  /// `{count} Items`
+  String wishlistFilteredItemsCount(String count) {
+    return Intl.message(
+      '$count Items',
+      name: 'wishlistFilteredItemsCount',
+      desc: '',
+      args: [count],
+    );
+  }
+
+  /// `Loading trending products...`
+  String get wishlistLoadingLabel {
+    return Intl.message(
+      'Loading trending products...',
+      name: 'wishlistLoadingLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Could not load trending products. Please try again.`
+  String get wishlistErrorMessage {
+    return Intl.message(
+      'Could not load trending products. Please try again.',
+      name: 'wishlistErrorMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Your wishlist is empty right now.`
+  String get wishlistEmptyMessage {
+    return Intl.message(
+      'Your wishlist is empty right now.',
+      name: 'wishlistEmptyMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `No products match your current search or filters.`
+  String get wishlistSearchNoResults {
+    return Intl.message(
+      'No products match your current search or filters.',
+      name: 'wishlistSearchNoResults',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Reset filters`
+  String get wishlistResetFiltersAction {
+    return Intl.message(
+      'Reset filters',
+      name: 'wishlistResetFiltersAction',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Sort by`
+  String get sortByTitle {
+    return Intl.message('Sort by', name: 'sortByTitle', desc: '', args: []);
+  }
+
+  /// `Featured`
+  String get sortOptionFeatured {
+    return Intl.message(
+      'Featured',
+      name: 'sortOptionFeatured',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Price: Low to High`
+  String get sortOptionPriceLowToHigh {
+    return Intl.message(
+      'Price: Low to High',
+      name: 'sortOptionPriceLowToHigh',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Price: High to Low`
+  String get sortOptionPriceHighToLow {
+    return Intl.message(
+      'Price: High to Low',
+      name: 'sortOptionPriceHighToLow',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Highest Rated`
+  String get sortOptionHighestRated {
+    return Intl.message(
+      'Highest Rated',
+      name: 'sortOptionHighestRated',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Most Reviewed`
+  String get sortOptionMostReviewed {
+    return Intl.message(
+      'Most Reviewed',
+      name: 'sortOptionMostReviewed',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Filter`
+  String get filterTitle {
+    return Intl.message('Filter', name: 'filterTitle', desc: '', args: []);
+  }
+
+  /// `Minimum rating`
+  String get filterMinRatingLabel {
+    return Intl.message(
+      'Minimum rating',
+      name: 'filterMinRatingLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Price range`
+  String get filterPriceRangeLabel {
+    return Intl.message(
+      'Price range',
+      name: 'filterPriceRangeLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `All`
+  String get filterAllOption {
+    return Intl.message('All', name: 'filterAllOption', desc: '', args: []);
+  }
+
+  /// `{stars}+ Stars`
+  String filterRatingAndUp(int stars) {
+    return Intl.message(
+      '$stars+ Stars',
+      name: 'filterRatingAndUp',
+      desc: '',
+      args: [stars],
+    );
+  }
+
+  /// `Under ₹1,000`
+  String get filterPriceUnder1000 {
+    return Intl.message(
+      'Under ₹1,000',
+      name: 'filterPriceUnder1000',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `₹1,000 - ₹3,000`
+  String get filterPrice1000To3000 {
+    return Intl.message(
+      '₹1,000 - ₹3,000',
+      name: 'filterPrice1000To3000',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Over ₹3,000`
+  String get filterPriceOver3000 {
+    return Intl.message(
+      'Over ₹3,000',
+      name: 'filterPriceOver3000',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Apply`
+  String get filterApplyButton {
+    return Intl.message('Apply', name: 'filterApplyButton', desc: '', args: []);
+  }
+
+  /// `Reset`
+  String get filterResetButton {
+    return Intl.message('Reset', name: 'filterResetButton', desc: '', args: []);
+  }
+
+  /// `Black Winter Hoodie`
+  String get wishlistProduct1Title {
+    return Intl.message(
+      'Black Winter Hoodie',
+      name: 'wishlistProduct1Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Autumn And Winter Casual cotton-padded jacket...`
+  String get wishlistProduct1Desc {
+    return Intl.message(
+      'Autumn And Winter Casual cotton-padded jacket...',
+      name: 'wishlistProduct1Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Mens Starry`
+  String get wishlistProduct2Title {
+    return Intl.message(
+      'Mens Starry',
+      name: 'wishlistProduct2Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Mens Starry Sky Printed Shirt 100% Cotton Fabric`
+  String get wishlistProduct2Desc {
+    return Intl.message(
+      'Mens Starry Sky Printed Shirt 100% Cotton Fabric',
+      name: 'wishlistProduct2Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Black Dress`
+  String get wishlistProduct3Title {
+    return Intl.message(
+      'Black Dress',
+      name: 'wishlistProduct3Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Solid Black Dress for Women, Sexy Chain Shorts Ladi...`
+  String get wishlistProduct3Desc {
+    return Intl.message(
+      'Solid Black Dress for Women, Sexy Chain Shorts Ladi...',
+      name: 'wishlistProduct3Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Pink Embroidered Dress`
+  String get wishlistProduct4Title {
+    return Intl.message(
+      'Pink Embroidered Dress',
+      name: 'wishlistProduct4Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `EARTHEN Rose Pink Embroidered Tiered Max...`
+  String get wishlistProduct4Desc {
+    return Intl.message(
+      'EARTHEN Rose Pink Embroidered Tiered Max...',
+      name: 'wishlistProduct4Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Flare Dress`
+  String get wishlistProduct5Title {
+    return Intl.message(
+      'Flare Dress',
+      name: 'wishlistProduct5Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Antheaa Black & Rust Orange Floral Print Tiered Midi F...`
+  String get wishlistProduct5Desc {
+    return Intl.message(
+      'Antheaa Black & Rust Orange Floral Print Tiered Midi F...',
+      name: 'wishlistProduct5Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Denim Dress`
+  String get wishlistProduct6Title {
+    return Intl.message(
+      'Denim Dress',
+      name: 'wishlistProduct6Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Blue cotton denim dress Look 2 Printed cotton dr...`
+  String get wishlistProduct6Desc {
+    return Intl.message(
+      'Blue cotton denim dress Look 2 Printed cotton dr...',
+      name: 'wishlistProduct6Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Jordan Stay`
+  String get wishlistProduct7Title {
+    return Intl.message(
+      'Jordan Stay',
+      name: 'wishlistProduct7Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The classic Air Jordan 12 to create a shoe that's fres...`
+  String get wishlistProduct7Desc {
+    return Intl.message(
+      'The classic Air Jordan 12 to create a shoe that\'s fres...',
+      name: 'wishlistProduct7Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Realme 7`
+  String get wishlistProduct8Title {
+    return Intl.message(
+      'Realme 7',
+      name: 'wishlistProduct8Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `6 GB RAM | 64 GB ROM | Expandable Upto 256...`
+  String get wishlistProduct8Desc {
+    return Intl.message(
+      '6 GB RAM | 64 GB ROM | Expandable Upto 256...',
+      name: 'wishlistProduct8Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Sony PS4`
+  String get wishlistProduct9Title {
+    return Intl.message(
+      'Sony PS4',
+      name: 'wishlistProduct9Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Sony PS4 Console, 1TB Slim with 3 Games: Gran Turis...`
+  String get wishlistProduct9Desc {
+    return Intl.message(
+      'Sony PS4 Console, 1TB Slim with 3 Games: Gran Turis...',
+      name: 'wishlistProduct9Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Black Jacket 12`
+  String get wishlistProduct10Title {
+    return Intl.message(
+      'Black Jacket 12',
+      name: 'wishlistProduct10Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `This warm and comfortable jacket is great for learni...`
+  String get wishlistProduct10Desc {
+    return Intl.message(
+      'This warm and comfortable jacket is great for learni...',
+      name: 'wishlistProduct10Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `D7200 Digital Camera`
+  String get wishlistProduct11Title {
+    return Intl.message(
+      'D7200 Digital Camera',
+      name: 'wishlistProduct11Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `D7200 Digital Camera (Nikon) In New Area...`
+  String get wishlistProduct11Desc {
+    return Intl.message(
+      'D7200 Digital Camera (Nikon) In New Area...',
+      name: 'wishlistProduct11Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Men's & Boys Shoes`
+  String get wishlistProduct12Title {
+    return Intl.message(
+      'Men\'s & Boys Shoes',
+      name: 'wishlistProduct12Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `George Walker Derby Brown Formal Shoes`
+  String get wishlistProduct12Desc {
+    return Intl.message(
+      'George Walker Derby Brown Formal Shoes',
+      name: 'wishlistProduct12Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Muscle Blaze`
+  String get wishlistProduct13Title {
+    return Intl.message(
+      'Muscle Blaze',
+      name: 'wishlistProduct13Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `NUTRITIONAL POWERHOUSE: MuscleBl...`
+  String get wishlistProduct13Desc {
+    return Intl.message(
+      'NUTRITIONAL POWERHOUSE: MuscleBl...',
+      name: 'wishlistProduct13Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Hot Chocolate`
+  String get wishlistProduct14Title {
+    return Intl.message(
+      'Hot Chocolate',
+      name: 'wishlistProduct14Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Chocolate with ashwagandha and get a coconu...`
+  String get wishlistProduct14Desc {
+    return Intl.message(
+      'Chocolate with ashwagandha and get a coconu...',
+      name: 'wishlistProduct14Desc',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

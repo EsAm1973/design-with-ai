@@ -11,11 +11,13 @@ class AppActionChipButton extends StatelessWidget {
     required this.label,
     required this.iconAsset,
     required this.onPressed,
+    this.isActive = false,
   });
 
   final String label;
   final String iconAsset;
   final VoidCallback? onPressed;
+  final bool isActive;
 
   @override
   Widget build(BuildContext context) {
@@ -26,6 +28,7 @@ class AppActionChipButton extends StatelessWidget {
 
     return Semantics(
       button: true,
+      selected: isActive,
       label: label,
       child: Material(
         color: Colors.transparent,
@@ -39,9 +42,11 @@ class AppActionChipButton extends StatelessWidget {
                 decoration: BoxDecoration(
                   color: colorScheme.surface,
                   borderRadius: BorderRadius.circular(6.r),
-                  border: isDark
-                      ? Border.all(color: ext.cardBorder, width: 1)
-                      : null,
+                  border: isActive
+                      ? Border.all(color: colorScheme.primary, width: 1)
+                      : (isDark
+                            ? Border.all(color: ext.cardBorder, width: 1)
+                            : null),
                   boxShadow: isDark
                       ? null
                       : [
@@ -64,7 +69,9 @@ class AppActionChipButton extends StatelessWidget {
                       Text(
                         label,
                         style: AppTextStyles.regular12.copyWith(
-                          color: colorScheme.onSurface,
+                          color: isActive
+                              ? colorScheme.primary
+                              : colorScheme.onSurface,
                         ),
                       ),
                       SvgPicture.asset(
@@ -72,7 +79,7 @@ class AppActionChipButton extends StatelessWidget {
                         width: 16.r,
                         height: 16.r,
                         colorFilter: ColorFilter.mode(
-                          ext.textPrimarySoft,
+                          isActive ? colorScheme.primary : ext.textPrimarySoft,
                           BlendMode.srcIn,
                         ),
                       ),

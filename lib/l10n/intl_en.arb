@@ -164,5 +164,77 @@
       }
     }
   },
-  "homeClearSearchAction": "Clear search"
+  "homeClearSearchAction": "Clear search",
+  "wishlistItemsCount": "{count}+ Items",
+  "@wishlistItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "wishlistFilteredItemsCount": "{count} Items",
+  "@wishlistFilteredItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "wishlistLoadingLabel": "Loading trending products...",
+  "wishlistErrorMessage": "Could not load trending products. Please try again.",
+  "wishlistEmptyMessage": "Your wishlist is empty right now.",
+  "wishlistSearchNoResults": "No products match your current search or filters.",
+  "wishlistResetFiltersAction": "Reset filters",
+  "sortByTitle": "Sort by",
+  "sortOptionFeatured": "Featured",
+  "sortOptionPriceLowToHigh": "Price: Low to High",
+  "sortOptionPriceHighToLow": "Price: High to Low",
+  "sortOptionHighestRated": "Highest Rated",
+  "sortOptionMostReviewed": "Most Reviewed",
+  "filterTitle": "Filter",
+  "filterMinRatingLabel": "Minimum rating",
+  "filterPriceRangeLabel": "Price range",
+  "filterAllOption": "All",
+  "filterRatingAndUp": "{stars}+ Stars",
+  "@filterRatingAndUp": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "filterPriceUnder1000": "Under ₹1,000",
+  "filterPrice1000To3000": "₹1,000 - ₹3,000",
+  "filterPriceOver3000": "Over ₹3,000",
+  "filterApplyButton": "Apply",
+  "filterResetButton": "Reset",
+  "wishlistProduct1Title": "Black Winter Hoodie",
+  "wishlistProduct1Desc": "Autumn And Winter Casual cotton-padded jacket...",
+  "wishlistProduct2Title": "Mens Starry",
+  "wishlistProduct2Desc": "Mens Starry Sky Printed Shirt 100% Cotton Fabric",
+  "wishlistProduct3Title": "Black Dress",
+  "wishlistProduct3Desc": "Solid Black Dress for Women, Sexy Chain Shorts Ladi...",
+  "wishlistProduct4Title": "Pink Embroidered Dress",
+  "wishlistProduct4Desc": "EARTHEN Rose Pink Embroidered Tiered Max...",
+  "wishlistProduct5Title": "Flare Dress",
+  "wishlistProduct5Desc": "Antheaa Black & Rust Orange Floral Print Tiered Midi F...",
+  "wishlistProduct6Title": "Denim Dress",
+  "wishlistProduct6Desc": "Blue cotton denim dress Look 2 Printed cotton dr...",
+  "wishlistProduct7Title": "Jordan Stay",
+  "wishlistProduct7Desc": "The classic Air Jordan 12 to create a shoe that's fres...",
+  "wishlistProduct8Title": "Realme 7",
+  "wishlistProduct8Desc": "6 GB RAM | 64 GB ROM | Expandable Upto 256...",
+  "wishlistProduct9Title": "Sony PS4",
+  "wishlistProduct9Desc": "Sony PS4 Console, 1TB Slim with 3 Games: Gran Turis...",
+  "wishlistProduct10Title": "Black Jacket 12",
+  "wishlistProduct10Desc": "This warm and comfortable jacket is great for learni...",
+  "wishlistProduct11Title": "D7200 Digital Camera",
+  "wishlistProduct11Desc": "D7200 Digital Camera (Nikon) In New Area...",
+  "wishlistProduct12Title": "Men's & Boys Shoes",
+  "wishlistProduct12Desc": "George Walker Derby Brown Formal Shoes",
+  "wishlistProduct13Title": "Muscle Blaze",
+  "wishlistProduct13Desc": "NUTRITIONAL POWERHOUSE: MuscleBl...",
+  "wishlistProduct14Title": "Hot Chocolate",
+  "wishlistProduct14Desc": "Chocolate with ashwagandha and get a coconu..."
 }

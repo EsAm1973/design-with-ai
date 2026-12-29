@@ -164,5 +164,77 @@
       }
     }
   },
-  "homeClearSearchAction": "مسح البحث"
+  "homeClearSearchAction": "مسح البحث",
+  "wishlistItemsCount": "{count}+ منتج",
+  "@wishlistItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "wishlistFilteredItemsCount": "{count} منتج",
+  "@wishlistFilteredItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "wishlistLoadingLabel": "جاري تحميل المنتجات الرائجة...",
+  "wishlistErrorMessage": "تعذّر تحميل المنتجات الرائجة. يرجى المحاولة مرة أخرى.",
+  "wishlistEmptyMessage": "قائمة المفضلة فارغة حالياً.",
+  "wishlistSearchNoResults": "لا توجد منتجات تطابق البحث أو التصفية الحالية.",
+  "wishlistResetFiltersAction": "إعادة تعيين التصفية",
+  "sortByTitle": "ترتيب حسب",
+  "sortOptionFeatured": "المميزة",
+  "sortOptionPriceLowToHigh": "السعر: من الأقل للأعلى",
+  "sortOptionPriceHighToLow": "السعر: من الأعلى للأقل",
+  "sortOptionHighestRated": "الأعلى تقييماً",
+  "sortOptionMostReviewed": "الأكثر تقييماً",
+  "filterTitle": "تصفية",
+  "filterMinRatingLabel": "الحد الأدنى للتقييم",
+  "filterPriceRangeLabel": "نطاق السعر",
+  "filterAllOption": "الكل",
+  "filterRatingAndUp": "{stars}+ نجوم",
+  "@filterRatingAndUp": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "filterPriceUnder1000": "أقل من ₹1,000",
+  "filterPrice1000To3000": "₹1,000 - ₹3,000",
+  "filterPriceOver3000": "أكثر من ₹3,000",
+  "filterApplyButton": "تطبيق",
+  "filterResetButton": "إعادة تعيين",
+  "wishlistProduct1Title": "هودي شتوي أسود",
+  "wishlistProduct1Desc": "جاكيت كاجوال مبطن بالقطن للخريف والشتاء...",
+  "wishlistProduct2Title": "قميص رجالي بنقشة نجوم",
+  "wishlistProduct2Desc": "قميص رجالي مطبوع بنقشة النجوم قطن 100%",
+  "wishlistProduct3Title": "فستان أسود أنيق",
+  "wishlistProduct3Desc": "فستان أسود سادة للنساء بتصميم عصري أنيق...",
+  "wishlistProduct4Title": "فستان وردي مطرّز",
+  "wishlistProduct4Desc": "فستان ماكسي وردي بطبقات مطرزة أنيقة...",
+  "wishlistProduct5Title": "فستان فلير مشجّر",
+  "wishlistProduct5Desc": "فستان ميدي بطبقات ونقشة زهور أسود وبرتقالي...",
+  "wishlistProduct6Title": "طقم دينم أزرق",
+  "wishlistProduct6Desc": "تصميم دينم قطني أزرق عصري ومريح للاستخدام اليومي...",
+  "wishlistProduct7Title": "حذاء جوردن ستاي",
+  "wishlistProduct7Desc": "حذاء رياضي مستوحى من إير جوردن الكلاسيكي بتصميم عصري...",
+  "wishlistProduct8Title": "ريلمي 7",
+  "wishlistProduct8Desc": "ذاكرة 6 جيجابايت | سعة 64 جيجابايت قابلة للتوسيع...",
+  "wishlistProduct9Title": "سوني بلايستيشن 4",
+  "wishlistProduct9Desc": "جهاز سوني PS4 سليم 1 تيرابايت مع 3 ألعاب...",
+  "wishlistProduct10Title": "جاكيت أسود مبطّن",
+  "wishlistProduct10Desc": "جاكيت دافئ ومريح مثالي للأجواء الباردة واليومية...",
+  "wishlistProduct11Title": "كاميرا نيكون D7200",
+  "wishlistProduct11Desc": "كاميرا نيكون D7200 الرقمية الاحترافية...",
+  "wishlistProduct12Title": "حذاء رسمي بني رجالي",
+  "wishlistProduct12Desc": "حذاء ديربي رسمي بني أنيق من جورج ووكر",
+  "wishlistProduct13Title": "مصل بليز بروتين",
+  "wishlistProduct13Desc": "مكمل غذائي غني بالبروتين للطاقة والتمارين...",
+  "wishlistProduct14Title": "هوت شوكليت أشواغاندا",
+  "wishlistProduct14Desc": "مشروب شوكولاتة ساخنة بالأشواغاندا ونكهة جوز الهند..."
 }

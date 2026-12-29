@@ -26,11 +26,17 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m2(id) => "المعرّف: ${id}";
 
-  static String m3(query) => "لا توجد منتجات تطابق \"${query}\"";
+  static String m3(stars) => "${stars}+ نجوم";
 
-  static String m4(current, total) => "الخطوة ${current} من ${total}";
+  static String m4(query) => "لا توجد منتجات تطابق \"${query}\"";
 
-  static String m5(rating, count) => "${rating} من 5 نجوم، ${count} تقييم";
+  static String m5(current, total) => "الخطوة ${current} من ${total}";
+
+  static String m6(rating, count) => "${rating} من 5 نجوم، ${count} تقييم";
+
+  static String m7(count) => "${count} منتج";
+
+  static String m8(count) => "${count}+ منتج";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -106,7 +112,25 @@ class MessageLookup extends MessageLookupByLibrary {
       "أدخل بريدك الإلكتروني",
     ),
     "entityIdLabel": m2,
+    "filterAllOption": MessageLookupByLibrary.simpleMessage("الكل"),
+    "filterApplyButton": MessageLookupByLibrary.simpleMessage("تطبيق"),
     "filterLabel": MessageLookupByLibrary.simpleMessage("تصفية"),
+    "filterMinRatingLabel": MessageLookupByLibrary.simpleMessage(
+      "الحد الأدنى للتقييم",
+    ),
+    "filterPrice1000To3000": MessageLookupByLibrary.simpleMessage(
+      "₹1,000 - ₹3,000",
+    ),
+    "filterPriceOver3000": MessageLookupByLibrary.simpleMessage(
+      "أكثر من ₹3,000",
+    ),
+    "filterPriceRangeLabel": MessageLookupByLibrary.simpleMessage("نطاق السعر"),
+    "filterPriceUnder1000": MessageLookupByLibrary.simpleMessage(
+      "أقل من ₹1,000",
+    ),
+    "filterRatingAndUp": m3,
+    "filterResetButton": MessageLookupByLibrary.simpleMessage("إعادة تعيين"),
+    "filterTitle": MessageLookupByLibrary.simpleMessage("تصفية"),
     "flatAndHeelsSubtitle": MessageLookupByLibrary.simpleMessage(
       "اغتنم الفرصة للحصول على مكافآت",
     ),
@@ -144,7 +168,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "جاري تحميل المنتجات...",
     ),
     "homeRetryButton": MessageLookupByLibrary.simpleMessage("إعادة المحاولة"),
-    "homeSearchNoResults": m3,
+    "homeSearchNoResults": m4,
     "homeTitle": MessageLookupByLibrary.simpleMessage("الرئيسية"),
     "invalidEmailError": MessageLookupByLibrary.simpleMessage(
       "يرجى إدخال بريد إلكتروني صحيح",
@@ -177,7 +201,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "onboardingNext": MessageLookupByLibrary.simpleMessage("التالي"),
     "onboardingPrev": MessageLookupByLibrary.simpleMessage("السابق"),
     "onboardingSkip": MessageLookupByLibrary.simpleMessage("تخطي"),
-    "onboardingStepSemantic": m4,
+    "onboardingStepSemantic": m5,
     "orContinueWith": MessageLookupByLibrary.simpleMessage(
       "- أو المتابعة عبر -",
     ),
@@ -191,7 +215,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "passwordsDoNotMatchError": MessageLookupByLibrary.simpleMessage(
       "كلمتا المرور غير متطابقتين",
     ),
-    "productRatingSemantic": m5,
+    "productRatingSemantic": m6,
     "profileTitle": MessageLookupByLibrary.simpleMessage("الملف الشخصي"),
     "promoOfferLine1": MessageLookupByLibrary.simpleMessage(
       "الآن على المنتجات",
@@ -219,7 +243,21 @@ class MessageLookup extends MessageLookupByLibrary {
       "، فإنك توافق على العرض العام",
     ),
     "signUpTitle": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
+    "sortByTitle": MessageLookupByLibrary.simpleMessage("ترتيب حسب"),
     "sortLabel": MessageLookupByLibrary.simpleMessage("ترتيب"),
+    "sortOptionFeatured": MessageLookupByLibrary.simpleMessage("المميزة"),
+    "sortOptionHighestRated": MessageLookupByLibrary.simpleMessage(
+      "الأعلى تقييماً",
+    ),
+    "sortOptionMostReviewed": MessageLookupByLibrary.simpleMessage(
+      "الأكثر تقييماً",
+    ),
+    "sortOptionPriceHighToLow": MessageLookupByLibrary.simpleMessage(
+      "السعر: من الأعلى للأقل",
+    ),
+    "sortOptionPriceLowToHigh": MessageLookupByLibrary.simpleMessage(
+      "السعر: من الأقل للأعلى",
+    ),
     "specialOffersSubtitle": MessageLookupByLibrary.simpleMessage(
       "نحرص على أن تحصل على العرض الذي تحتاجه بأفضل الأسعار",
     ),
@@ -266,6 +304,105 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "welcomeSubtitle": MessageLookupByLibrary.simpleMessage(
       "اعثر عليه هنا، واشترِه الآن!",
+    ),
+    "wishlistEmptyMessage": MessageLookupByLibrary.simpleMessage(
+      "قائمة المفضلة فارغة حالياً.",
+    ),
+    "wishlistErrorMessage": MessageLookupByLibrary.simpleMessage(
+      "تعذّر تحميل المنتجات الرائجة. يرجى المحاولة مرة أخرى.",
+    ),
+    "wishlistFilteredItemsCount": m7,
+    "wishlistItemsCount": m8,
+    "wishlistLoadingLabel": MessageLookupByLibrary.simpleMessage(
+      "جاري تحميل المنتجات الرائجة...",
+    ),
+    "wishlistProduct10Desc": MessageLookupByLibrary.simpleMessage(
+      "جاكيت دافئ ومريح مثالي للأجواء الباردة واليومية...",
+    ),
+    "wishlistProduct10Title": MessageLookupByLibrary.simpleMessage(
+      "جاكيت أسود مبطّن",
+    ),
+    "wishlistProduct11Desc": MessageLookupByLibrary.simpleMessage(
+      "كاميرا نيكون D7200 الرقمية الاحترافية...",
+    ),
+    "wishlistProduct11Title": MessageLookupByLibrary.simpleMessage(
+      "كاميرا نيكون D7200",
+    ),
+    "wishlistProduct12Desc": MessageLookupByLibrary.simpleMessage(
+      "حذاء ديربي رسمي بني أنيق من جورج ووكر",
+    ),
+    "wishlistProduct12Title": MessageLookupByLibrary.simpleMessage(
+      "حذاء رسمي بني رجالي",
+    ),
+    "wishlistProduct13Desc": MessageLookupByLibrary.simpleMessage(
+      "مكمل غذائي غني بالبروتين للطاقة والتمارين...",
+    ),
+    "wishlistProduct13Title": MessageLookupByLibrary.simpleMessage(
+      "مصل بليز بروتين",
+    ),
+    "wishlistProduct14Desc": MessageLookupByLibrary.simpleMessage(
+      "مشروب شوكولاتة ساخنة بالأشواغاندا ونكهة جوز الهند...",
+    ),
+    "wishlistProduct14Title": MessageLookupByLibrary.simpleMessage(
+      "هوت شوكليت أشواغاندا",
+    ),
+    "wishlistProduct1Desc": MessageLookupByLibrary.simpleMessage(
+      "جاكيت كاجوال مبطن بالقطن للخريف والشتاء...",
+    ),
+    "wishlistProduct1Title": MessageLookupByLibrary.simpleMessage(
+      "هودي شتوي أسود",
+    ),
+    "wishlistProduct2Desc": MessageLookupByLibrary.simpleMessage(
+      "قميص رجالي مطبوع بنقشة النجوم قطن 100%",
+    ),
+    "wishlistProduct2Title": MessageLookupByLibrary.simpleMessage(
+      "قميص رجالي بنقشة نجوم",
+    ),
+    "wishlistProduct3Desc": MessageLookupByLibrary.simpleMessage(
+      "فستان أسود سادة للنساء بتصميم عصري أنيق...",
+    ),
+    "wishlistProduct3Title": MessageLookupByLibrary.simpleMessage(
+      "فستان أسود أنيق",
+    ),
+    "wishlistProduct4Desc": MessageLookupByLibrary.simpleMessage(
+      "فستان ماكسي وردي بطبقات مطرزة أنيقة...",
+    ),
+    "wishlistProduct4Title": MessageLookupByLibrary.simpleMessage(
+      "فستان وردي مطرّز",
+    ),
+    "wishlistProduct5Desc": MessageLookupByLibrary.simpleMessage(
+      "فستان ميدي بطبقات ونقشة زهور أسود وبرتقالي...",
+    ),
+    "wishlistProduct5Title": MessageLookupByLibrary.simpleMessage(
+      "فستان فلير مشجّر",
+    ),
+    "wishlistProduct6Desc": MessageLookupByLibrary.simpleMessage(
+      "تصميم دينم قطني أزرق عصري ومريح للاستخدام اليومي...",
+    ),
+    "wishlistProduct6Title": MessageLookupByLibrary.simpleMessage(
+      "طقم دينم أزرق",
+    ),
+    "wishlistProduct7Desc": MessageLookupByLibrary.simpleMessage(
+      "حذاء رياضي مستوحى من إير جوردن الكلاسيكي بتصميم عصري...",
+    ),
+    "wishlistProduct7Title": MessageLookupByLibrary.simpleMessage(
+      "حذاء جوردن ستاي",
+    ),
+    "wishlistProduct8Desc": MessageLookupByLibrary.simpleMessage(
+      "ذاكرة 6 جيجابايت | سعة 64 جيجابايت قابلة للتوسيع...",
+    ),
+    "wishlistProduct8Title": MessageLookupByLibrary.simpleMessage("ريلمي 7"),
+    "wishlistProduct9Desc": MessageLookupByLibrary.simpleMessage(
+      "جهاز سوني PS4 سليم 1 تيرابايت مع 3 ألعاب...",
+    ),
+    "wishlistProduct9Title": MessageLookupByLibrary.simpleMessage(
+      "سوني بلايستيشن 4",
+    ),
+    "wishlistResetFiltersAction": MessageLookupByLibrary.simpleMessage(
+      "إعادة تعيين التصفية",
+    ),
+    "wishlistSearchNoResults": MessageLookupByLibrary.simpleMessage(
+      "لا توجد منتجات تطابق البحث أو التصفية الحالية.",
     ),
   };
 }

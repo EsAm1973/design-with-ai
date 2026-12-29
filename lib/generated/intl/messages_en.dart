@@ -26,12 +26,18 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m2(id) => "ID: ${id}";
 
-  static String m3(query) => "No products match \"${query}\"";
+  static String m3(stars) => "${stars}+ Stars";
 
-  static String m4(current, total) => "Step ${current} of ${total}";
+  static String m4(query) => "No products match \"${query}\"";
 
-  static String m5(rating, count) =>
+  static String m5(current, total) => "Step ${current} of ${total}";
+
+  static String m6(rating, count) =>
       "${rating} out of 5 stars, ${count} reviews";
+
+  static String m7(count) => "${count} Items";
+
+  static String m8(count) => "${count}+ Items";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -113,7 +119,25 @@ class MessageLookup extends MessageLookupByLibrary {
       "Enter your email address",
     ),
     "entityIdLabel": m2,
+    "filterAllOption": MessageLookupByLibrary.simpleMessage("All"),
+    "filterApplyButton": MessageLookupByLibrary.simpleMessage("Apply"),
     "filterLabel": MessageLookupByLibrary.simpleMessage("Filter"),
+    "filterMinRatingLabel": MessageLookupByLibrary.simpleMessage(
+      "Minimum rating",
+    ),
+    "filterPrice1000To3000": MessageLookupByLibrary.simpleMessage(
+      "₹1,000 - ₹3,000",
+    ),
+    "filterPriceOver3000": MessageLookupByLibrary.simpleMessage("Over ₹3,000"),
+    "filterPriceRangeLabel": MessageLookupByLibrary.simpleMessage(
+      "Price range",
+    ),
+    "filterPriceUnder1000": MessageLookupByLibrary.simpleMessage(
+      "Under ₹1,000",
+    ),
+    "filterRatingAndUp": m3,
+    "filterResetButton": MessageLookupByLibrary.simpleMessage("Reset"),
+    "filterTitle": MessageLookupByLibrary.simpleMessage("Filter"),
     "flatAndHeelsSubtitle": MessageLookupByLibrary.simpleMessage(
       "Stand a chance to get rewarded",
     ),
@@ -151,7 +175,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Loading products...",
     ),
     "homeRetryButton": MessageLookupByLibrary.simpleMessage("Retry"),
-    "homeSearchNoResults": m3,
+    "homeSearchNoResults": m4,
     "homeTitle": MessageLookupByLibrary.simpleMessage("Home"),
     "invalidEmailError": MessageLookupByLibrary.simpleMessage(
       "Please enter a valid email address",
@@ -184,7 +208,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "onboardingNext": MessageLookupByLibrary.simpleMessage("Next"),
     "onboardingPrev": MessageLookupByLibrary.simpleMessage("Prev"),
     "onboardingSkip": MessageLookupByLibrary.simpleMessage("Skip"),
-    "onboardingStepSemantic": m4,
+    "onboardingStepSemantic": m5,
     "orContinueWith": MessageLookupByLibrary.simpleMessage(
       "- OR Continue with -",
     ),
@@ -198,7 +222,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "passwordsDoNotMatchError": MessageLookupByLibrary.simpleMessage(
       "Passwords do not match",
     ),
-    "productRatingSemantic": m5,
+    "productRatingSemantic": m6,
     "profileTitle": MessageLookupByLibrary.simpleMessage("Profile"),
     "promoOfferLine1": MessageLookupByLibrary.simpleMessage("Now in (product)"),
     "promoOfferLine2": MessageLookupByLibrary.simpleMessage("All colours"),
@@ -226,7 +250,21 @@ class MessageLookup extends MessageLookupByLibrary {
       " button, you agree to the public offer",
     ),
     "signUpTitle": MessageLookupByLibrary.simpleMessage("Sign Up"),
+    "sortByTitle": MessageLookupByLibrary.simpleMessage("Sort by"),
     "sortLabel": MessageLookupByLibrary.simpleMessage("Sort"),
+    "sortOptionFeatured": MessageLookupByLibrary.simpleMessage("Featured"),
+    "sortOptionHighestRated": MessageLookupByLibrary.simpleMessage(
+      "Highest Rated",
+    ),
+    "sortOptionMostReviewed": MessageLookupByLibrary.simpleMessage(
+      "Most Reviewed",
+    ),
+    "sortOptionPriceHighToLow": MessageLookupByLibrary.simpleMessage(
+      "Price: High to Low",
+    ),
+    "sortOptionPriceLowToHigh": MessageLookupByLibrary.simpleMessage(
+      "Price: Low to High",
+    ),
     "specialOffersSubtitle": MessageLookupByLibrary.simpleMessage(
       "We make sure you get the offer you need at best prices",
     ),
@@ -275,6 +313,103 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "welcomeSubtitle": MessageLookupByLibrary.simpleMessage(
       "Find it here, buy it now!",
+    ),
+    "wishlistEmptyMessage": MessageLookupByLibrary.simpleMessage(
+      "Your wishlist is empty right now.",
+    ),
+    "wishlistErrorMessage": MessageLookupByLibrary.simpleMessage(
+      "Could not load trending products. Please try again.",
+    ),
+    "wishlistFilteredItemsCount": m7,
+    "wishlistItemsCount": m8,
+    "wishlistLoadingLabel": MessageLookupByLibrary.simpleMessage(
+      "Loading trending products...",
+    ),
+    "wishlistProduct10Desc": MessageLookupByLibrary.simpleMessage(
+      "This warm and comfortable jacket is great for learni...",
+    ),
+    "wishlistProduct10Title": MessageLookupByLibrary.simpleMessage(
+      "Black Jacket 12",
+    ),
+    "wishlistProduct11Desc": MessageLookupByLibrary.simpleMessage(
+      "D7200 Digital Camera (Nikon) In New Area...",
+    ),
+    "wishlistProduct11Title": MessageLookupByLibrary.simpleMessage(
+      "D7200 Digital Camera",
+    ),
+    "wishlistProduct12Desc": MessageLookupByLibrary.simpleMessage(
+      "George Walker Derby Brown Formal Shoes",
+    ),
+    "wishlistProduct12Title": MessageLookupByLibrary.simpleMessage(
+      "Men\'s & Boys Shoes",
+    ),
+    "wishlistProduct13Desc": MessageLookupByLibrary.simpleMessage(
+      "NUTRITIONAL POWERHOUSE: MuscleBl...",
+    ),
+    "wishlistProduct13Title": MessageLookupByLibrary.simpleMessage(
+      "Muscle Blaze",
+    ),
+    "wishlistProduct14Desc": MessageLookupByLibrary.simpleMessage(
+      "Chocolate with ashwagandha and get a coconu...",
+    ),
+    "wishlistProduct14Title": MessageLookupByLibrary.simpleMessage(
+      "Hot Chocolate",
+    ),
+    "wishlistProduct1Desc": MessageLookupByLibrary.simpleMessage(
+      "Autumn And Winter Casual cotton-padded jacket...",
+    ),
+    "wishlistProduct1Title": MessageLookupByLibrary.simpleMessage(
+      "Black Winter Hoodie",
+    ),
+    "wishlistProduct2Desc": MessageLookupByLibrary.simpleMessage(
+      "Mens Starry Sky Printed Shirt 100% Cotton Fabric",
+    ),
+    "wishlistProduct2Title": MessageLookupByLibrary.simpleMessage(
+      "Mens Starry",
+    ),
+    "wishlistProduct3Desc": MessageLookupByLibrary.simpleMessage(
+      "Solid Black Dress for Women, Sexy Chain Shorts Ladi...",
+    ),
+    "wishlistProduct3Title": MessageLookupByLibrary.simpleMessage(
+      "Black Dress",
+    ),
+    "wishlistProduct4Desc": MessageLookupByLibrary.simpleMessage(
+      "EARTHEN Rose Pink Embroidered Tiered Max...",
+    ),
+    "wishlistProduct4Title": MessageLookupByLibrary.simpleMessage(
+      "Pink Embroidered Dress",
+    ),
+    "wishlistProduct5Desc": MessageLookupByLibrary.simpleMessage(
+      "Antheaa Black & Rust Orange Floral Print Tiered Midi F...",
+    ),
+    "wishlistProduct5Title": MessageLookupByLibrary.simpleMessage(
+      "Flare Dress",
+    ),
+    "wishlistProduct6Desc": MessageLookupByLibrary.simpleMessage(
+      "Blue cotton denim dress Look 2 Printed cotton dr...",
+    ),
+    "wishlistProduct6Title": MessageLookupByLibrary.simpleMessage(
+      "Denim Dress",
+    ),
+    "wishlistProduct7Desc": MessageLookupByLibrary.simpleMessage(
+      "The classic Air Jordan 12 to create a shoe that\'s fres...",
+    ),
+    "wishlistProduct7Title": MessageLookupByLibrary.simpleMessage(
+      "Jordan Stay",
+    ),
+    "wishlistProduct8Desc": MessageLookupByLibrary.simpleMessage(
+      "6 GB RAM | 64 GB ROM | Expandable Upto 256...",
+    ),
+    "wishlistProduct8Title": MessageLookupByLibrary.simpleMessage("Realme 7"),
+    "wishlistProduct9Desc": MessageLookupByLibrary.simpleMessage(
+      "Sony PS4 Console, 1TB Slim with 3 Games: Gran Turis...",
+    ),
+    "wishlistProduct9Title": MessageLookupByLibrary.simpleMessage("Sony PS4"),
+    "wishlistResetFiltersAction": MessageLookupByLibrary.simpleMessage(
+      "Reset filters",
+    ),
+    "wishlistSearchNoResults": MessageLookupByLibrary.simpleMessage(
+      "No products match your current search or filters.",
     ),
   };
 }

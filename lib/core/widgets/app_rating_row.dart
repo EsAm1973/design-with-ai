@@ -10,6 +10,7 @@ class AppRatingRow extends StatelessWidget {
     super.key,
     required this.rating,
     required this.reviewCount,
+    this.formattedReviewCount,
     this.semanticLabel,
     this.starCount = 5,
   });
@@ -19,6 +20,7 @@ class AppRatingRow extends StatelessWidget {
 
   final double rating;
   final int reviewCount;
+  final String? formattedReviewCount;
   final String? semanticLabel;
   final int starCount;
 
@@ -46,7 +48,7 @@ class AppRatingRow extends StatelessWidget {
           SizedBox(width: 4.w),
           Flexible(
             child: Text(
-              '$reviewCount',
+              formattedReviewCount ?? '$reviewCount',
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: AppTextStyles.regular10.copyWith(color: ext.ratingCount),

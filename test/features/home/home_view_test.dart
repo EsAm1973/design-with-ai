@@ -4,10 +4,11 @@ import 'package:material_ui/material_ui.dart';
 import 'package:design_with_ai/core/routing/app_router.dart';
 import 'package:design_with_ai/core/routing/app_routes.dart';
 import 'package:design_with_ai/core/routing/placeholder_details_view.dart';
+import 'package:design_with_ai/core/widgets/app_top_bar.dart';
 import 'package:design_with_ai/features/home/data/repos/home_repo_fake.dart';
 import 'package:design_with_ai/features/home/presentation/views/home_view.dart';
 import 'package:design_with_ai/features/home/presentation/views/main_shell_view.dart';
-import 'package:design_with_ai/features/home/presentation/widgets/home_app_bar.dart';
+import 'package:design_with_ai/features/wishlist/presentation/views/wishlist_view.dart';
 import 'package:design_with_ai/main.dart';
 
 void main() {
@@ -134,7 +135,7 @@ void main() {
       // Switch bottom navigation tabs
       await tester.tap(find.text('Wishlist'));
       await tester.pumpAndSettle();
-      expect(find.byType(PlaceholderDetailsView), findsOneWidget);
+      expect(find.byType(WishlistView), findsOneWidget);
       expect(find.byIcon(Icons.arrow_back), findsNothing);
 
       await tester.tap(find.bySemanticsLabel('Cart'));
@@ -189,7 +190,7 @@ void main() {
 
     final logoText = tester.element(
       find.descendant(
-        of: find.byType(HomeAppBar),
+        of: find.byType(AppTopBar),
         matching: find.text('Stylish'),
       ),
     );

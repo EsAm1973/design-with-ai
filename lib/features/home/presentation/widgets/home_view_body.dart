@@ -5,6 +5,9 @@ import 'package:material_ui/material_ui.dart';
 import '../../../../core/theme/app_theme_extension.dart';
 import '../../../../core/widgets/app_product_card.dart';
 import '../../../../core/widgets/app_search_bar.dart';
+import '../../../../core/widgets/app_section_filter_header.dart';
+import '../../../../core/widgets/app_status_views.dart';
+import '../../../../core/widgets/app_top_bar.dart';
 import '../../../../generated/l10n.dart';
 import '../../data/models/home_category_model.dart';
 import '../../data/models/home_data_model.dart';
@@ -12,9 +15,7 @@ import '../../data/models/home_product_model.dart';
 import '../../data/models/home_promo_banner_model.dart';
 import '../manager/home_cubit/home_cubit.dart';
 import '../manager/home_cubit/home_state.dart';
-import 'home_app_bar.dart';
 import 'home_categories_section.dart';
-import 'home_featured_header.dart';
 import 'home_flat_heels_banner.dart';
 import 'home_hero_carousel.dart';
 import 'home_localization_ext.dart';
@@ -23,7 +24,6 @@ import 'home_products_carousel.dart';
 import 'home_promo_section_header.dart';
 import 'home_special_offers_card.dart';
 import 'home_sponsored_card.dart';
-import 'home_status_views.dart';
 
 typedef HomeDetailsCallback = void Function(String title, {String? entityId});
 
@@ -31,6 +31,7 @@ class HomeViewBody extends StatefulWidget {
   const HomeViewBody({
     super.key,
     required this.onOpenDetails,
+    this.onOpenTrendingProducts,
     this.onSortPressed,
     this.onFilterPressed,
     this.onCategoryPressed,
@@ -38,6 +39,7 @@ class HomeViewBody extends StatefulWidget {
   });
 
   final HomeDetailsCallback onOpenDetails;
+  final VoidCallback? onOpenTrendingProducts;
   final VoidCallback? onSortPressed;
   final VoidCallback? onFilterPressed;
   final ValueChanged<HomeCategoryModel>? onCategoryPressed;
@@ -79,10 +81,10 @@ class _HomeViewBodyState extends State<HomeViewBody> {
       builder: (context, state) {
         if (state.status == HomeStatus.initial ||
             state.status == HomeStatus.loading) {
-          return const HomeLoadingView();
+          return AppLoadingView(label: s.homeLoadingLabel);
         }
         if (state.status == HomeStatus.error) {
-          return HomeFeedbackView(
+          return AppFeedbackView(
             icon: Icons.error_outline_rounded,
             message: s.homeErrorMessage,
             actionLabel: s.homeRetryButton,
@@ -91,7 +93,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
         }
         final data = state.data;
         if (state.status == HomeStatus.empty || data == null) {
-          return HomeFeedbackView(
+          return AppFeedbackView(
             icon: Icons.inventory_2_outlined,
             message: s.homeEmptyMessage,
             actionLabel: s.homeRetryButton,
@@ -111,6 +113,9 @@ class _HomeViewBodyState extends State<HomeViewBody> {
               calendarIconAsset: _calendarIconAsset,
               onClearSearch: _handleClearSearch,
               onOpenDetails: widget.onOpenDetails,
+              onOpenTrendingProducts:
+                  widget.onOpenTrendingProducts ??
+                  () => widget.onOpenDetails(s.trendingProducts),
               onSortPressed: widget.onSortPressed ?? () {},
               onFilterPressed: widget.onFilterPressed ?? () {},
               onCategoryPressed: widget.onCategoryPressed ?? (_) {},
@@ -132,6 +137,7 @@ class _HomeContentScrollView extends StatelessWidget {
     required this.calendarIconAsset,
     required this.onClearSearch,
     required this.onOpenDetails,
+    required this.onOpenTrendingProducts,
     required this.onSortPressed,
     required this.onFilterPressed,
     required this.onCategoryPressed,
@@ -145,6 +151,7 @@ class _HomeContentScrollView extends StatelessWidget {
   final String calendarIconAsset;
   final VoidCallback onClearSearch;
   final HomeDetailsCallback onOpenDetails;
+  final VoidCallback onOpenTrendingProducts;
   final VoidCallback onSortPressed;
   final VoidCallback onFilterPressed;
   final ValueChanged<HomeCategoryModel> onCategoryPressed;
@@ -171,8 +178,11 @@ class _HomeContentScrollView extends StatelessWidget {
       keyboardDismissBehavior: ScrollViewKeyboardDismissBehavior.onDrag,
       slivers: [
         SliverToBoxAdapter(
-          child: HomeAppBar(
+          child: AppTopBar(
             avatarAssetPath: data.avatarAssetPath,
+            brandName: s.appName,
+            menuSemanticLabel: s.menuTitle,
+            profileSemanticLabel: s.profileTitle,
             onMenuPressed: () => onOpenDetails(s.menuTitle),
             onAvatarPressed: () => onOpenDetails(s.profileTitle),
           ),
@@ -196,7 +206,7 @@ class _HomeContentScrollView extends StatelessWidget {
         if (isSearching && !state.hasSearchResults)
           SliverFillRemaining(
             hasScrollBody: false,
-            child: HomeFeedbackView(
+            child: AppFeedbackView(
               icon: Icons.search_off_rounded,
               message: s.homeSearchNoResults(state.searchQuery.trim()),
               actionLabel: s.homeClearSearchAction,
@@ -208,7 +218,10 @@ class _HomeContentScrollView extends StatelessWidget {
             SliverPadding(
               padding: EdgeInsetsDirectional.fromSTEB(16.w, 0, 16.w, 4.h),
               sliver: SliverToBoxAdapter(
-                child: HomeFeaturedHeader(
+                child: AppSectionFilterHeader(
+                  title: s.allFeatured,
+                  sortLabel: s.sortLabel,
+                  filterLabel: s.filterLabel,
                   onSortPressed: onSortPressed,
                   onFilterPressed: onFilterPressed,
                 ),
@@ -286,7 +299,7 @@ class _HomeContentScrollView extends StatelessWidget {
                   subtitle: s.trendingLastDate,
                   iconAsset: calendarIconAsset,
                   backgroundColor: ext.bannerPink,
-                  onViewAllPressed: () => onOpenDetails(s.trendingProducts),
+                  onViewAllPressed: onOpenTrendingProducts,
                 ),
               ),
             ),
