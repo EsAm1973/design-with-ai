@@ -20,20 +20,36 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ar';
 
-  static String m0(id) => "المعرّف: ${id}";
+  static String m0(percent) => "خصم ${percent}%";
 
-  static String m1(current, total) => "الخطوة ${current} من ${total}";
+  static String m1(percent) => "خصم ${percent}%";
+
+  static String m2(id) => "المعرّف: ${id}";
+
+  static String m3(query) => "لا توجد منتجات تطابق \"${query}\"";
+
+  static String m4(current, total) => "الخطوة ${current} من ${total}";
+
+  static String m5(rating, count) => "${rating} من 5 نجوم، ${count} تقييم";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "accountAlreadyExistsError": MessageLookupByLibrary.simpleMessage(
       "يوجد حساب مسجّل بهذا البريد الإلكتروني أو اسم المستخدم بالفعل.",
     ),
+    "allFeatured": MessageLookupByLibrary.simpleMessage("جميع المميزة"),
     "alreadyHaveAccount": MessageLookupByLibrary.simpleMessage(
       "لديك حساب بالفعل؟",
     ),
     "appName": MessageLookupByLibrary.simpleMessage("Stylish"),
     "backTooltip": MessageLookupByLibrary.simpleMessage("رجوع"),
+    "categoryBeauty": MessageLookupByLibrary.simpleMessage("تجميل"),
+    "categoryFashion": MessageLookupByLibrary.simpleMessage("أزياء"),
+    "categoryGifts": MessageLookupByLibrary.simpleMessage("هدايا"),
+    "categoryKids": MessageLookupByLibrary.simpleMessage("أطفال"),
+    "categoryMens": MessageLookupByLibrary.simpleMessage("رجالي"),
+    "categoryWomens": MessageLookupByLibrary.simpleMessage("نسائي"),
+    "clearSearchTooltip": MessageLookupByLibrary.simpleMessage("مسح البحث"),
     "comingSoonMessage": MessageLookupByLibrary.simpleMessage(
       "هذه الشاشة قيد التطوير حالياً.",
     ),
@@ -55,13 +71,48 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "createAccountButton": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
     "createAnAccount": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
+    "dealOfTheDay": MessageLookupByLibrary.simpleMessage("عرض اليوم"),
+    "dealProduct1Desc": MessageLookupByLibrary.simpleMessage(
+      "كورتا قطني مريح بنقشة زهور أنيقة للاستخدام اليومي.",
+    ),
+    "dealProduct1Title": MessageLookupByLibrary.simpleMessage(
+      "كورتا نسائي مطبوع",
+    ),
+    "dealProduct2Desc": MessageLookupByLibrary.simpleMessage(
+      "حذاء رياضي خفيف بوسادة مريحة للمشي والنشاط اليومي.",
+    ),
+    "dealProduct2Title": MessageLookupByLibrary.simpleMessage("حذاء رياضي HRX"),
+    "dealProduct3Desc": MessageLookupByLibrary.simpleMessage(
+      "فرشاة فرد الشعر بشعيرات غنية بالكيراتين باللون الأسود.",
+    ),
+    "dealProduct3Title": MessageLookupByLibrary.simpleMessage(
+      "فرشاة فرد الشعر فيليبس",
+    ),
+    "dealProduct4Desc": MessageLookupByLibrary.simpleMessage(
+      "ساعة كلاسيكية باللون الأسود المطفي لإطلالة أنيقة يومياً.",
+    ),
+    "dealProduct4Title": MessageLookupByLibrary.simpleMessage(
+      "ساعة رجالي تيتان 1806N",
+    ),
+    "dealRemainingTime": MessageLookupByLibrary.simpleMessage(
+      "متبقي 22 س 55 د 20 ث",
+    ),
+    "discountOffLabel": m0,
+    "discountOffSpacedLabel": m1,
     "emailRequiredError": MessageLookupByLibrary.simpleMessage(
       "البريد الإلكتروني مطلوب",
     ),
     "enterEmailHint": MessageLookupByLibrary.simpleMessage(
       "أدخل بريدك الإلكتروني",
     ),
-    "entityIdLabel": m0,
+    "entityIdLabel": m2,
+    "filterLabel": MessageLookupByLibrary.simpleMessage("تصفية"),
+    "flatAndHeelsSubtitle": MessageLookupByLibrary.simpleMessage(
+      "اغتنم الفرصة للحصول على مكافآت",
+    ),
+    "flatAndHeelsTitle": MessageLookupByLibrary.simpleMessage(
+      "أحذية مسطحة وكعب",
+    ),
     "forgotPassword": MessageLookupByLibrary.simpleMessage("نسيت كلمة المرور؟"),
     "forgotPasswordGenericError": MessageLookupByLibrary.simpleMessage(
       "تعذّر إرسال تعليمات إعادة التعيين. يرجى المحاولة مرة أخرى.",
@@ -82,6 +133,18 @@ class MessageLookup extends MessageLookupByLibrary {
     "hidePasswordTooltip": MessageLookupByLibrary.simpleMessage(
       "إخفاء كلمة المرور",
     ),
+    "homeClearSearchAction": MessageLookupByLibrary.simpleMessage("مسح البحث"),
+    "homeEmptyMessage": MessageLookupByLibrary.simpleMessage(
+      "لا توجد منتجات متاحة حالياً.",
+    ),
+    "homeErrorMessage": MessageLookupByLibrary.simpleMessage(
+      "تعذّر تحميل المنتجات. يرجى المحاولة مرة أخرى.",
+    ),
+    "homeLoadingLabel": MessageLookupByLibrary.simpleMessage(
+      "جاري تحميل المنتجات...",
+    ),
+    "homeRetryButton": MessageLookupByLibrary.simpleMessage("إعادة المحاولة"),
+    "homeSearchNoResults": m3,
     "homeTitle": MessageLookupByLibrary.simpleMessage("الرئيسية"),
     "invalidEmailError": MessageLookupByLibrary.simpleMessage(
       "يرجى إدخال بريد إلكتروني صحيح",
@@ -91,6 +154,13 @@ class MessageLookup extends MessageLookupByLibrary {
       "تعذّر تسجيل الدخول. يرجى التحقق من البيانات والمحاولة مرة أخرى.",
     ),
     "loginTitle": MessageLookupByLibrary.simpleMessage("مرحباً\nبعودتك!"),
+    "menuTitle": MessageLookupByLibrary.simpleMessage("القائمة"),
+    "navCart": MessageLookupByLibrary.simpleMessage("السلة"),
+    "navHome": MessageLookupByLibrary.simpleMessage("الرئيسية"),
+    "navSearch": MessageLookupByLibrary.simpleMessage("البحث"),
+    "navSetting": MessageLookupByLibrary.simpleMessage("الإعدادات"),
+    "navWishlist": MessageLookupByLibrary.simpleMessage("المفضلة"),
+    "newArrivalsTitle": MessageLookupByLibrary.simpleMessage("وصل حديثاً"),
     "onboardingChooseProductsTitle": MessageLookupByLibrary.simpleMessage(
       "اختر منتجاتك",
     ),
@@ -107,7 +177,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "onboardingNext": MessageLookupByLibrary.simpleMessage("التالي"),
     "onboardingPrev": MessageLookupByLibrary.simpleMessage("السابق"),
     "onboardingSkip": MessageLookupByLibrary.simpleMessage("تخطي"),
-    "onboardingStepSemantic": m1,
+    "onboardingStepSemantic": m4,
     "orContinueWith": MessageLookupByLibrary.simpleMessage(
       "- أو المتابعة عبر -",
     ),
@@ -121,6 +191,20 @@ class MessageLookup extends MessageLookupByLibrary {
     "passwordsDoNotMatchError": MessageLookupByLibrary.simpleMessage(
       "كلمتا المرور غير متطابقتين",
     ),
+    "productRatingSemantic": m5,
+    "profileTitle": MessageLookupByLibrary.simpleMessage("الملف الشخصي"),
+    "promoOfferLine1": MessageLookupByLibrary.simpleMessage(
+      "الآن على المنتجات",
+    ),
+    "promoOfferLine2": MessageLookupByLibrary.simpleMessage("جميع الألوان"),
+    "promoOfferTitle": MessageLookupByLibrary.simpleMessage("خصم 40-50%"),
+    "scrollNextTooltip": MessageLookupByLibrary.simpleMessage(
+      "عرض المزيد من المنتجات",
+    ),
+    "searchAnyProductHint": MessageLookupByLibrary.simpleMessage(
+      "ابحث عن أي منتج..",
+    ),
+    "shopNow": MessageLookupByLibrary.simpleMessage("تسوّق الآن"),
     "showPasswordTooltip": MessageLookupByLibrary.simpleMessage(
       "إظهار كلمة المرور",
     ),
@@ -135,13 +219,47 @@ class MessageLookup extends MessageLookupByLibrary {
       "، فإنك توافق على العرض العام",
     ),
     "signUpTitle": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
+    "sortLabel": MessageLookupByLibrary.simpleMessage("ترتيب"),
+    "specialOffersSubtitle": MessageLookupByLibrary.simpleMessage(
+      "نحرص على أن تحصل على العرض الذي تحتاجه بأفضل الأسعار",
+    ),
+    "specialOffersTitle": MessageLookupByLibrary.simpleMessage("عروض خاصة"),
+    "sponsoredTitle": MessageLookupByLibrary.simpleMessage("مُموَّل"),
     "submitButton": MessageLookupByLibrary.simpleMessage("إرسال"),
+    "summerCollectionsSubtitle": MessageLookupByLibrary.simpleMessage(
+      "تشكيلات صيف 25",
+    ),
+    "trendingLastDate": MessageLookupByLibrary.simpleMessage(
+      "آخر موعد 29/02/22",
+    ),
+    "trendingProduct1Title": MessageLookupByLibrary.simpleMessage(
+      "ساعة طيّار IWC شافهاوزن 44 مم",
+    ),
+    "trendingProduct2Title": MessageLookupByLibrary.simpleMessage(
+      "حذاء لابين أبيض للجنسين",
+    ),
+    "trendingProduct3Title": MessageLookupByLibrary.simpleMessage(
+      "حقيبة يد نسائية مامون (طقم 3 قطع، بيج)",
+    ),
+    "trendingProduct4Title": MessageLookupByLibrary.simpleMessage(
+      "صندل نسائي بكعب عريض بتصميم فراشة",
+    ),
+    "trendingProduct5Title": MessageLookupByLibrary.simpleMessage(
+      "أحمر شفاه لاكمي مطفي - درجة RM1",
+    ),
+    "trendingProducts": MessageLookupByLibrary.simpleMessage(
+      "المنتجات الرائجة",
+    ),
+    "upTo50Off": MessageLookupByLibrary.simpleMessage("خصم حتى 50%"),
     "usernameOrEmailHint": MessageLookupByLibrary.simpleMessage(
       "اسم المستخدم أو البريد الإلكتروني",
     ),
     "usernameOrEmailRequiredError": MessageLookupByLibrary.simpleMessage(
       "اسم المستخدم أو البريد الإلكتروني مطلوب",
     ),
+    "viewAll": MessageLookupByLibrary.simpleMessage("عرض الكل"),
+    "visitNow": MessageLookupByLibrary.simpleMessage("زُر الآن"),
+    "voiceSearchTooltip": MessageLookupByLibrary.simpleMessage("بحث صوتي"),
     "welcomeGetStarted": MessageLookupByLibrary.simpleMessage("ابدأ الآن"),
     "welcomeHeadline": MessageLookupByLibrary.simpleMessage(
       "تبحث عن الأصالة؟ مكانك هنا!",

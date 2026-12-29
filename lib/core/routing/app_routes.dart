@@ -6,4 +6,9 @@ abstract final class AppRoutes {
   static const String signUp = '/sign-up';
   static const String welcome = '/welcome';
   static const String main = '/main';
+  static const String wishlist = '/wishlist';
+  static const String cart = '/cart';
+  static const String search = '/search';
+  static const String settings = '/settings';
+  static const String details = '/details';
 }

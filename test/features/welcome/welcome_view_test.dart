@@ -4,8 +4,9 @@ import 'package:material_ui/material_ui.dart';
 
 import 'package:design_with_ai/core/routing/app_router.dart';
 import 'package:design_with_ai/core/routing/app_routes.dart';
-import 'package:design_with_ai/core/routing/placeholder_details_view.dart';
 import 'package:design_with_ai/core/widgets/app_primary_button.dart';
+import 'package:design_with_ai/features/home/presentation/views/home_view.dart';
+import 'package:design_with_ai/features/home/presentation/views/main_shell_view.dart';
 import 'package:design_with_ai/features/welcome/presentation/views/welcome_view.dart';
 import 'package:design_with_ai/features/welcome/presentation/widgets/welcome_background_image.dart';
 import 'package:design_with_ai/main.dart';
@@ -45,11 +46,12 @@ void main() {
           );
       expect(annotatedRegion.value, SystemUiOverlayStyle.light);
 
-      // Tap Get Started -> navigates to Home placeholder
+      // Tap Get Started -> navigates to MainShellView / HomeView
       await tester.tap(find.byType(AppPrimaryButton));
       await tester.pumpAndSettle();
 
-      expect(find.byType(PlaceholderDetailsView), findsOneWidget);
+      expect(find.byType(MainShellView), findsOneWidget);
+      expect(find.byType(HomeView), findsOneWidget);
       expect(find.text('Home'), findsOneWidget);
     },
   );

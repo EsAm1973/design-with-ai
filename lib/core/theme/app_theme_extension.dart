@@ -40,6 +40,14 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     required this.heroOverlayScrim,
     required this.onHeroTitle,
     required this.onHeroSubtitle,
+    required this.iconCharcoal,
+    required this.categoryLabel,
+    required this.promoIndicatorActive,
+    required this.promoIndicatorInactive,
+    required this.promoNeutralSurface,
+    required this.promoGoldStart,
+    required this.promoGoldEnd,
+    required this.carouselNavSurface,
   });
 
   final Color scaffoldBackground;
@@ -76,6 +84,14 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
   final Color heroOverlayScrim;
   final Color onHeroTitle;
   final Color onHeroSubtitle;
+  final Color iconCharcoal;
+  final Color categoryLabel;
+  final Color promoIndicatorActive;
+  final Color promoIndicatorInactive;
+  final Color promoNeutralSurface;
+  final Color promoGoldStart;
+  final Color promoGoldEnd;
+  final Color carouselNavSurface;
 
   static const AppThemeExtension light = AppThemeExtension(
     scaffoldBackground: AppColors.scaffoldLight,
@@ -112,6 +128,14 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     heroOverlayScrim: AppColors.heroOverlayScrim,
     onHeroTitle: AppColors.onHeroTitle,
     onHeroSubtitle: AppColors.onHeroSubtitle,
+    iconCharcoal: AppColors.iconCharcoalLight,
+    categoryLabel: AppColors.categoryLabelLight,
+    promoIndicatorActive: AppColors.promoIndicatorActiveLight,
+    promoIndicatorInactive: AppColors.promoIndicatorInactiveLight,
+    promoNeutralSurface: AppColors.promoNeutralSurfaceLight,
+    promoGoldStart: AppColors.promoGoldStart,
+    promoGoldEnd: AppColors.promoGoldEnd,
+    carouselNavSurface: AppColors.carouselNavSurfaceLight,
   );
 
   static const AppThemeExtension dark = AppThemeExtension(
@@ -149,6 +173,14 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     heroOverlayScrim: AppColors.heroOverlayScrim,
     onHeroTitle: AppColors.onHeroTitle,
     onHeroSubtitle: AppColors.onHeroSubtitle,
+    iconCharcoal: AppColors.iconCharcoalDark,
+    categoryLabel: AppColors.categoryLabelDark,
+    promoIndicatorActive: AppColors.promoIndicatorActiveDark,
+    promoIndicatorInactive: AppColors.promoIndicatorInactiveDark,
+    promoNeutralSurface: AppColors.promoNeutralSurfaceDark,
+    promoGoldStart: AppColors.promoGoldStart,
+    promoGoldEnd: AppColors.promoGoldEnd,
+    carouselNavSurface: AppColors.carouselNavSurfaceDark,
   );
 
   @override
@@ -187,6 +219,14 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     Color? heroOverlayScrim,
     Color? onHeroTitle,
     Color? onHeroSubtitle,
+    Color? iconCharcoal,
+    Color? categoryLabel,
+    Color? promoIndicatorActive,
+    Color? promoIndicatorInactive,
+    Color? promoNeutralSurface,
+    Color? promoGoldStart,
+    Color? promoGoldEnd,
+    Color? carouselNavSurface,
   }) {
     return AppThemeExtension(
       scaffoldBackground: scaffoldBackground ?? this.scaffoldBackground,
@@ -224,6 +264,15 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
       heroOverlayScrim: heroOverlayScrim ?? this.heroOverlayScrim,
       onHeroTitle: onHeroTitle ?? this.onHeroTitle,
       onHeroSubtitle: onHeroSubtitle ?? this.onHeroSubtitle,
+      iconCharcoal: iconCharcoal ?? this.iconCharcoal,
+      categoryLabel: categoryLabel ?? this.categoryLabel,
+      promoIndicatorActive: promoIndicatorActive ?? this.promoIndicatorActive,
+      promoIndicatorInactive:
+          promoIndicatorInactive ?? this.promoIndicatorInactive,
+      promoNeutralSurface: promoNeutralSurface ?? this.promoNeutralSurface,
+      promoGoldStart: promoGoldStart ?? this.promoGoldStart,
+      promoGoldEnd: promoGoldEnd ?? this.promoGoldEnd,
+      carouselNavSurface: carouselNavSurface ?? this.carouselNavSurface,
     );
   }
 
@@ -300,6 +349,30 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
       )!,
       onHeroTitle: Color.lerp(onHeroTitle, other.onHeroTitle, t)!,
       onHeroSubtitle: Color.lerp(onHeroSubtitle, other.onHeroSubtitle, t)!,
+      iconCharcoal: Color.lerp(iconCharcoal, other.iconCharcoal, t)!,
+      categoryLabel: Color.lerp(categoryLabel, other.categoryLabel, t)!,
+      promoIndicatorActive: Color.lerp(
+        promoIndicatorActive,
+        other.promoIndicatorActive,
+        t,
+      )!,
+      promoIndicatorInactive: Color.lerp(
+        promoIndicatorInactive,
+        other.promoIndicatorInactive,
+        t,
+      )!,
+      promoNeutralSurface: Color.lerp(
+        promoNeutralSurface,
+        other.promoNeutralSurface,
+        t,
+      )!,
+      promoGoldStart: Color.lerp(promoGoldStart, other.promoGoldStart, t)!,
+      promoGoldEnd: Color.lerp(promoGoldEnd, other.promoGoldEnd, t)!,
+      carouselNavSurface: Color.lerp(
+        carouselNavSurface,
+        other.carouselNavSurface,
+        t,
+      )!,
     );
   }
 }

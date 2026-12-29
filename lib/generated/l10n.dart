@@ -1,6 +1,7 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
+
 import 'intl/messages_all.dart';
 
 // **************************************************************************
@@ -562,6 +563,506 @@ class S {
   /// `Home`
   String get homeTitle {
     return Intl.message('Home', name: 'homeTitle', desc: '', args: []);
+  }
+
+  /// `Home`
+  String get navHome {
+    return Intl.message('Home', name: 'navHome', desc: '', args: []);
+  }
+
+  /// `Wishlist`
+  String get navWishlist {
+    return Intl.message('Wishlist', name: 'navWishlist', desc: '', args: []);
+  }
+
+  /// `Cart`
+  String get navCart {
+    return Intl.message('Cart', name: 'navCart', desc: '', args: []);
+  }
+
+  /// `Search`
+  String get navSearch {
+    return Intl.message('Search', name: 'navSearch', desc: '', args: []);
+  }
+
+  /// `Setting`
+  String get navSetting {
+    return Intl.message('Setting', name: 'navSetting', desc: '', args: []);
+  }
+
+  /// `Menu`
+  String get menuTitle {
+    return Intl.message('Menu', name: 'menuTitle', desc: '', args: []);
+  }
+
+  /// `Profile`
+  String get profileTitle {
+    return Intl.message('Profile', name: 'profileTitle', desc: '', args: []);
+  }
+
+  /// `Search any Product..`
+  String get searchAnyProductHint {
+    return Intl.message(
+      'Search any Product..',
+      name: 'searchAnyProductHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Clear search`
+  String get clearSearchTooltip {
+    return Intl.message(
+      'Clear search',
+      name: 'clearSearchTooltip',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Voice search`
+  String get voiceSearchTooltip {
+    return Intl.message(
+      'Voice search',
+      name: 'voiceSearchTooltip',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `All Featured`
+  String get allFeatured {
+    return Intl.message(
+      'All Featured',
+      name: 'allFeatured',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Sort`
+  String get sortLabel {
+    return Intl.message('Sort', name: 'sortLabel', desc: '', args: []);
+  }
+
+  /// `Filter`
+  String get filterLabel {
+    return Intl.message('Filter', name: 'filterLabel', desc: '', args: []);
+  }
+
+  /// `Beauty`
+  String get categoryBeauty {
+    return Intl.message('Beauty', name: 'categoryBeauty', desc: '', args: []);
+  }
+
+  /// `Fashion`
+  String get categoryFashion {
+    return Intl.message('Fashion', name: 'categoryFashion', desc: '', args: []);
+  }
+
+  /// `Kids`
+  String get categoryKids {
+    return Intl.message('Kids', name: 'categoryKids', desc: '', args: []);
+  }
+
+  /// `Mens`
+  String get categoryMens {
+    return Intl.message('Mens', name: 'categoryMens', desc: '', args: []);
+  }
+
+  /// `Womens`
+  String get categoryWomens {
+    return Intl.message('Womens', name: 'categoryWomens', desc: '', args: []);
+  }
+
+  /// `Gifts`
+  String get categoryGifts {
+    return Intl.message('Gifts', name: 'categoryGifts', desc: '', args: []);
+  }
+
+  /// `50-40% OFF`
+  String get promoOfferTitle {
+    return Intl.message(
+      '50-40% OFF',
+      name: 'promoOfferTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Now in (product)`
+  String get promoOfferLine1 {
+    return Intl.message(
+      'Now in (product)',
+      name: 'promoOfferLine1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `All colours`
+  String get promoOfferLine2 {
+    return Intl.message(
+      'All colours',
+      name: 'promoOfferLine2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Shop Now`
+  String get shopNow {
+    return Intl.message('Shop Now', name: 'shopNow', desc: '', args: []);
+  }
+
+  /// `Deal of the Day`
+  String get dealOfTheDay {
+    return Intl.message(
+      'Deal of the Day',
+      name: 'dealOfTheDay',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `22h 55m 20s remaining`
+  String get dealRemainingTime {
+    return Intl.message(
+      '22h 55m 20s remaining',
+      name: 'dealRemainingTime',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Trending Products`
+  String get trendingProducts {
+    return Intl.message(
+      'Trending Products',
+      name: 'trendingProducts',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Last Date 29/02/22`
+  String get trendingLastDate {
+    return Intl.message(
+      'Last Date 29/02/22',
+      name: 'trendingLastDate',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `View all`
+  String get viewAll {
+    return Intl.message('View all', name: 'viewAll', desc: '', args: []);
+  }
+
+  /// `Show more products`
+  String get scrollNextTooltip {
+    return Intl.message(
+      'Show more products',
+      name: 'scrollNextTooltip',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Special Offers`
+  String get specialOffersTitle {
+    return Intl.message(
+      'Special Offers',
+      name: 'specialOffersTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `We make sure you get the offer you need at best prices`
+  String get specialOffersSubtitle {
+    return Intl.message(
+      'We make sure you get the offer you need at best prices',
+      name: 'specialOffersSubtitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Flat and Heels`
+  String get flatAndHeelsTitle {
+    return Intl.message(
+      'Flat and Heels',
+      name: 'flatAndHeelsTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Stand a chance to get rewarded`
+  String get flatAndHeelsSubtitle {
+    return Intl.message(
+      'Stand a chance to get rewarded',
+      name: 'flatAndHeelsSubtitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Visit now`
+  String get visitNow {
+    return Intl.message('Visit now', name: 'visitNow', desc: '', args: []);
+  }
+
+  /// `New Arrivals`
+  String get newArrivalsTitle {
+    return Intl.message(
+      'New Arrivals',
+      name: 'newArrivalsTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Summer’ 25 Collections`
+  String get summerCollectionsSubtitle {
+    return Intl.message(
+      'Summer’ 25 Collections',
+      name: 'summerCollectionsSubtitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Sponsored`
+  String get sponsoredTitle {
+    return Intl.message(
+      'Sponsored',
+      name: 'sponsoredTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `up to 50% Off`
+  String get upTo50Off {
+    return Intl.message('up to 50% Off', name: 'upTo50Off', desc: '', args: []);
+  }
+
+  /// `{percent}%Off`
+  String discountOffLabel(int percent) {
+    return Intl.message(
+      '$percent%Off',
+      name: 'discountOffLabel',
+      desc: '',
+      args: [percent],
+    );
+  }
+
+  /// `{percent}% off`
+  String discountOffSpacedLabel(int percent) {
+    return Intl.message(
+      '$percent% off',
+      name: 'discountOffSpacedLabel',
+      desc: '',
+      args: [percent],
+    );
+  }
+
+  /// `{rating} out of 5 stars, {count} reviews`
+  String productRatingSemantic(String rating, int count) {
+    return Intl.message(
+      '$rating out of 5 stars, $count reviews',
+      name: 'productRatingSemantic',
+      desc: '',
+      args: [rating, count],
+    );
+  }
+
+  /// `Women Printed Kurta`
+  String get dealProduct1Title {
+    return Intl.message(
+      'Women Printed Kurta',
+      name: 'dealProduct1Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Breathable floral cotton kurta designed for everyday comfort.`
+  String get dealProduct1Desc {
+    return Intl.message(
+      'Breathable floral cotton kurta designed for everyday comfort.',
+      name: 'dealProduct1Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `HRX by Hrithik Roshan`
+  String get dealProduct2Title {
+    return Intl.message(
+      'HRX by Hrithik Roshan',
+      name: 'dealProduct2Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Lightweight cushioned sneakers built for active daily wear.`
+  String get dealProduct2Desc {
+    return Intl.message(
+      'Lightweight cushioned sneakers built for active daily wear.',
+      name: 'dealProduct2Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Philips BHH880/10`
+  String get dealProduct3Title {
+    return Intl.message(
+      'Philips BHH880/10',
+      name: 'dealProduct3Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Hair straightening brush with keratin-infused bristles in black.`
+  String get dealProduct3Desc {
+    return Intl.message(
+      'Hair straightening brush with keratin-infused bristles in black.',
+      name: 'dealProduct3Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `TITAN Men Watch- 1806N`
+  String get dealProduct4Title {
+    return Intl.message(
+      'TITAN Men Watch- 1806N',
+      name: 'dealProduct4Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Classic matte black analog watch crafted for everyday style.`
+  String get dealProduct4Desc {
+    return Intl.message(
+      'Classic matte black analog watch crafted for everyday style.',
+      name: 'dealProduct4Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `IWC Schaffhausen 2021 Pilot's Watch "SIHH 2019" 44mm`
+  String get trendingProduct1Title {
+    return Intl.message(
+      'IWC Schaffhausen 2021 Pilot\'s Watch "SIHH 2019" 44mm',
+      name: 'trendingProduct1Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Labbin White Sneakers For Men and Female`
+  String get trendingProduct2Title {
+    return Intl.message(
+      'Labbin White Sneakers For Men and Female',
+      name: 'trendingProduct2Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Mammon Women's Handbag (Set of 3, Beige)`
+  String get trendingProduct3Title {
+    return Intl.message(
+      'Mammon Women\'s Handbag (Set of 3, Beige)',
+      name: 'trendingProduct3Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Do Bhai Women Wedges Sandal (Butterfly)`
+  String get trendingProduct4Title {
+    return Intl.message(
+      'Do Bhai Women Wedges Sandal (Butterfly)',
+      name: 'trendingProduct4Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Lakme Enrich Matte Lipstick - Shade RM1(4.7gm)`
+  String get trendingProduct5Title {
+    return Intl.message(
+      'Lakme Enrich Matte Lipstick - Shade RM1(4.7gm)',
+      name: 'trendingProduct5Title',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Loading products...`
+  String get homeLoadingLabel {
+    return Intl.message(
+      'Loading products...',
+      name: 'homeLoadingLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Could not load home products. Please try again.`
+  String get homeErrorMessage {
+    return Intl.message(
+      'Could not load home products. Please try again.',
+      name: 'homeErrorMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Retry`
+  String get homeRetryButton {
+    return Intl.message('Retry', name: 'homeRetryButton', desc: '', args: []);
+  }
+
+  /// `No products available right now.`
+  String get homeEmptyMessage {
+    return Intl.message(
+      'No products available right now.',
+      name: 'homeEmptyMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `No products match "{query}"`
+  String homeSearchNoResults(String query) {
+    return Intl.message(
+      'No products match "$query"',
+      name: 'homeSearchNoResults',
+      desc: '',
+      args: [query],
+    );
+  }
+
+  /// `Clear search`
+  String get homeClearSearchAction {
+    return Intl.message(
+      'Clear search',
+      name: 'homeClearSearchAction',
+      desc: '',
+      args: [],
+    );
   }
 }
 

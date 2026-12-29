@@ -5,6 +5,10 @@ import '../../features/authentication/data/repos/auth_repo_fake.dart';
 import '../../features/authentication/presentation/views/forgot_password_view.dart';
 import '../../features/authentication/presentation/views/login_view.dart';
 import '../../features/authentication/presentation/views/sign_up_view.dart';
+import '../../features/home/data/repos/home_repo.dart';
+import '../../features/home/data/repos/home_repo_fake.dart';
+import '../../features/home/presentation/views/home_view.dart';
+import '../../features/home/presentation/views/main_shell_view.dart';
 import '../../features/onboarding/data/repos/onboarding_repo.dart';
 import '../../features/onboarding/data/repos/onboarding_repo_fake.dart';
 import '../../features/onboarding/presentation/views/onboarding_view.dart';
@@ -20,6 +24,7 @@ abstract final class AppRouter {
     String initialLocation = AppRoutes.splash,
     OnboardingRepo onboardingRepo = const OnboardingRepoFake(),
     AuthRepo authRepo = const AuthRepoFake(),
+    HomeRepo homeRepo = const HomeRepoFake(),
     Duration splashDuration = const Duration(seconds: 2),
   }) {
     return GoRouter(
@@ -71,12 +76,91 @@ abstract final class AppRouter {
             child: WelcomeView(onGetStarted: () => context.go(AppRoutes.main)),
           ),
         ),
+        StatefulShellRoute.indexedStack(
+          builder: (context, state, navigationShell) =>
+              MainShellView(navigationShell: navigationShell),
+          branches: [
+            StatefulShellBranch(
+              routes: [
+                GoRoute(
+                  path: AppRoutes.main,
+                  pageBuilder: (context, state) => buildFadeSlidePage(
+                    state: state,
+                    child: HomeView(homeRepo: homeRepo),
+                  ),
+                ),
+              ],
+            ),
+            StatefulShellBranch(
+              routes: [
+                GoRoute(
+                  path: AppRoutes.wishlist,
+                  pageBuilder: (context, state) => buildFadeSlidePage(
+                    state: state,
+                    child: PlaceholderDetailsView(
+                      title: S.of(context).navWishlist,
+                      showBackButton: false,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+            StatefulShellBranch(
+              routes: [
+                GoRoute(
+                  path: AppRoutes.cart,
+                  pageBuilder: (context, state) => buildFadeSlidePage(
+                    state: state,
+                    child: PlaceholderDetailsView(
+                      title: S.of(context).navCart,
+                      showBackButton: false,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+            StatefulShellBranch(
+              routes: [
+                GoRoute(
+                  path: AppRoutes.search,
+                  pageBuilder: (context, state) => buildFadeSlidePage(
+                    state: state,
+                    child: PlaceholderDetailsView(
+                      title: S.of(context).navSearch,
+                      showBackButton: false,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+            StatefulShellBranch(
+              routes: [
+                GoRoute(
+                  path: AppRoutes.settings,
+                  pageBuilder: (context, state) => buildFadeSlidePage(
+                    state: state,
+                    child: PlaceholderDetailsView(
+                      title: S.of(context).navSetting,
+                      showBackButton: false,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
         GoRoute(
-          path: AppRoutes.main,
-          pageBuilder: (context, state) => buildFadeSlidePage(
-            state: state,
-            child: PlaceholderDetailsView(title: S.of(context).homeTitle),
-          ),
+          path: AppRoutes.details,
+          pageBuilder: (context, state) {
+            final title =
+                state.uri.queryParameters['title'] ??
+                S.of(context).comingSoonTitle;
+            final entityId = state.uri.queryParameters['id'];
+            return buildSlidePage(
+              state: state,
+              child: PlaceholderDetailsView(title: title, entityId: entityId),
+            );
+          },
         ),
       ],
     );

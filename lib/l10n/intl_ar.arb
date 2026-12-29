@@ -73,5 +73,96 @@
   "welcomeHeadline": "تبحث عن الأصالة؟ مكانك هنا!",
   "welcomeSubtitle": "اعثر عليه هنا، واشترِه الآن!",
   "welcomeGetStarted": "ابدأ الآن",
-  "homeTitle": "الرئيسية"
+  "homeTitle": "الرئيسية",
+  "navHome": "الرئيسية",
+  "navWishlist": "المفضلة",
+  "navCart": "السلة",
+  "navSearch": "البحث",
+  "navSetting": "الإعدادات",
+  "menuTitle": "القائمة",
+  "profileTitle": "الملف الشخصي",
+  "searchAnyProductHint": "ابحث عن أي منتج..",
+  "clearSearchTooltip": "مسح البحث",
+  "voiceSearchTooltip": "بحث صوتي",
+  "allFeatured": "جميع المميزة",
+  "sortLabel": "ترتيب",
+  "filterLabel": "تصفية",
+  "categoryBeauty": "تجميل",
+  "categoryFashion": "أزياء",
+  "categoryKids": "أطفال",
+  "categoryMens": "رجالي",
+  "categoryWomens": "نسائي",
+  "categoryGifts": "هدايا",
+  "promoOfferTitle": "خصم 40-50%",
+  "promoOfferLine1": "الآن على المنتجات",
+  "promoOfferLine2": "جميع الألوان",
+  "shopNow": "تسوّق الآن",
+  "dealOfTheDay": "عرض اليوم",
+  "dealRemainingTime": "متبقي 22 س 55 د 20 ث",
+  "trendingProducts": "المنتجات الرائجة",
+  "trendingLastDate": "آخر موعد 29/02/22",
+  "viewAll": "عرض الكل",
+  "scrollNextTooltip": "عرض المزيد من المنتجات",
+  "specialOffersTitle": "عروض خاصة",
+  "specialOffersSubtitle": "نحرص على أن تحصل على العرض الذي تحتاجه بأفضل الأسعار",
+  "flatAndHeelsTitle": "أحذية مسطحة وكعب",
+  "flatAndHeelsSubtitle": "اغتنم الفرصة للحصول على مكافآت",
+  "visitNow": "زُر الآن",
+  "newArrivalsTitle": "وصل حديثاً",
+  "summerCollectionsSubtitle": "تشكيلات صيف 25",
+  "sponsoredTitle": "مُموَّل",
+  "upTo50Off": "خصم حتى 50%",
+  "discountOffLabel": "خصم {percent}%",
+  "@discountOffLabel": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "discountOffSpacedLabel": "خصم {percent}%",
+  "@discountOffSpacedLabel": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "productRatingSemantic": "{rating} من 5 نجوم، {count} تقييم",
+  "@productRatingSemantic": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dealProduct1Title": "كورتا نسائي مطبوع",
+  "dealProduct1Desc": "كورتا قطني مريح بنقشة زهور أنيقة للاستخدام اليومي.",
+  "dealProduct2Title": "حذاء رياضي HRX",
+  "dealProduct2Desc": "حذاء رياضي خفيف بوسادة مريحة للمشي والنشاط اليومي.",
+  "dealProduct3Title": "فرشاة فرد الشعر فيليبس",
+  "dealProduct3Desc": "فرشاة فرد الشعر بشعيرات غنية بالكيراتين باللون الأسود.",
+  "dealProduct4Title": "ساعة رجالي تيتان 1806N",
+  "dealProduct4Desc": "ساعة كلاسيكية باللون الأسود المطفي لإطلالة أنيقة يومياً.",
+  "trendingProduct1Title": "ساعة طيّار IWC شافهاوزن 44 مم",
+  "trendingProduct2Title": "حذاء لابين أبيض للجنسين",
+  "trendingProduct3Title": "حقيبة يد نسائية مامون (طقم 3 قطع، بيج)",
+  "trendingProduct4Title": "صندل نسائي بكعب عريض بتصميم فراشة",
+  "trendingProduct5Title": "أحمر شفاه لاكمي مطفي - درجة RM1",
+  "homeLoadingLabel": "جاري تحميل المنتجات...",
+  "homeErrorMessage": "تعذّر تحميل المنتجات. يرجى المحاولة مرة أخرى.",
+  "homeRetryButton": "إعادة المحاولة",
+  "homeEmptyMessage": "لا توجد منتجات متاحة حالياً.",
+  "homeSearchNoResults": "لا توجد منتجات تطابق \"{query}\"",
+  "@homeSearchNoResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "homeClearSearchAction": "مسح البحث"
 }

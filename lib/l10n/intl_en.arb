@@ -73,5 +73,96 @@
   "welcomeHeadline": "You want Authentic, here you go!",
   "welcomeSubtitle": "Find it here, buy it now!",
   "welcomeGetStarted": "Get Started",
-  "homeTitle": "Home"
+  "homeTitle": "Home",
+  "navHome": "Home",
+  "navWishlist": "Wishlist",
+  "navCart": "Cart",
+  "navSearch": "Search",
+  "navSetting": "Setting",
+  "menuTitle": "Menu",
+  "profileTitle": "Profile",
+  "searchAnyProductHint": "Search any Product..",
+  "clearSearchTooltip": "Clear search",
+  "voiceSearchTooltip": "Voice search",
+  "allFeatured": "All Featured",
+  "sortLabel": "Sort",
+  "filterLabel": "Filter",
+  "categoryBeauty": "Beauty",
+  "categoryFashion": "Fashion",
+  "categoryKids": "Kids",
+  "categoryMens": "Mens",
+  "categoryWomens": "Womens",
+  "categoryGifts": "Gifts",
+  "promoOfferTitle": "50-40% OFF",
+  "promoOfferLine1": "Now in (product)",
+  "promoOfferLine2": "All colours",
+  "shopNow": "Shop Now",
+  "dealOfTheDay": "Deal of the Day",
+  "dealRemainingTime": "22h 55m 20s remaining",
+  "trendingProducts": "Trending Products",
+  "trendingLastDate": "Last Date 29/02/22",
+  "viewAll": "View all",
+  "scrollNextTooltip": "Show more products",
+  "specialOffersTitle": "Special Offers",
+  "specialOffersSubtitle": "We make sure you get the offer you need at best prices",
+  "flatAndHeelsTitle": "Flat and Heels",
+  "flatAndHeelsSubtitle": "Stand a chance to get rewarded",
+  "visitNow": "Visit now",
+  "newArrivalsTitle": "New Arrivals",
+  "summerCollectionsSubtitle": "Summer’ 25 Collections",
+  "sponsoredTitle": "Sponsored",
+  "upTo50Off": "up to 50% Off",
+  "discountOffLabel": "{percent}%Off",
+  "@discountOffLabel": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "discountOffSpacedLabel": "{percent}% off",
+  "@discountOffSpacedLabel": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "productRatingSemantic": "{rating} out of 5 stars, {count} reviews",
+  "@productRatingSemantic": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dealProduct1Title": "Women Printed Kurta",
+  "dealProduct1Desc": "Breathable floral cotton kurta designed for everyday comfort.",
+  "dealProduct2Title": "HRX by Hrithik Roshan",
+  "dealProduct2Desc": "Lightweight cushioned sneakers built for active daily wear.",
+  "dealProduct3Title": "Philips BHH880/10",
+  "dealProduct3Desc": "Hair straightening brush with keratin-infused bristles in black.",
+  "dealProduct4Title": "TITAN Men Watch- 1806N",
+  "dealProduct4Desc": "Classic matte black analog watch crafted for everyday style.",
+  "trendingProduct1Title": "IWC Schaffhausen 2021 Pilot's Watch \"SIHH 2019\" 44mm",
+  "trendingProduct2Title": "Labbin White Sneakers For Men and Female",
+  "trendingProduct3Title": "Mammon Women's Handbag (Set of 3, Beige)",
+  "trendingProduct4Title": "Do Bhai Women Wedges Sandal (Butterfly)",
+  "trendingProduct5Title": "Lakme Enrich Matte Lipstick - Shade RM1(4.7gm)",
+  "homeLoadingLabel": "Loading products...",
+  "homeErrorMessage": "Could not load home products. Please try again.",
+  "homeRetryButton": "Retry",
+  "homeEmptyMessage": "No products available right now.",
+  "homeSearchNoResults": "No products match \"{query}\"",
+  "@homeSearchNoResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "homeClearSearchAction": "Clear search"
 }

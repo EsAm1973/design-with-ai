@@ -5,11 +5,12 @@ import 'package:material_ui/material_ui.dart';
 
 import 'package:design_with_ai/core/routing/app_router.dart';
 import 'package:design_with_ai/core/routing/app_routes.dart';
-import 'package:design_with_ai/core/routing/placeholder_details_view.dart';
 import 'package:design_with_ai/core/widgets/app_primary_button.dart';
 import 'package:design_with_ai/core/widgets/app_text_field.dart';
 import 'package:design_with_ai/core/widgets/auth_error_banner.dart';
 import 'package:design_with_ai/core/widgets/social_auth_button.dart';
+import 'package:design_with_ai/features/home/presentation/views/home_view.dart';
+import 'package:design_with_ai/features/home/presentation/views/main_shell_view.dart';
 import 'package:design_with_ai/features/authentication/data/models/auth_user_model.dart';
 import 'package:design_with_ai/features/authentication/data/models/forgot_password_request_model.dart';
 import 'package:design_with_ai/features/authentication/data/models/login_request_model.dart';
@@ -190,7 +191,8 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      expect(find.byType(PlaceholderDetailsView), findsOneWidget);
+      expect(find.byType(MainShellView), findsOneWidget);
+      expect(find.byType(HomeView), findsOneWidget);
       expect(find.text('Home'), findsOneWidget);
     },
   );

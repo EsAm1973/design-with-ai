@@ -21,6 +21,12 @@ abstract final class AppColors {
   static const Color brandNavActive = Color(0xFFEB3030);
   static const Color brandIndicatorActive = Color(0xFF17223B);
   static const Color brandIndicatorInactive = Color(0x3317223B);
+  static const Color promoIndicatorActiveLight = Color(0xFFFFA3B3);
+  static const Color promoIndicatorInactiveLight = Color(0xFFDEDBDB);
+  static const Color promoGoldStart = Color(0xFFEFAD18);
+  static const Color promoGoldEnd = Color(0xFFF8D7B4);
+  static const Color promoNeutralSurfaceLight = Color(0x4CE7E7EB);
+  static const Color carouselNavSurfaceLight = Color(0xD9DEDBDB);
 
   // Gradients (from Figma Shop page CTAs)
   static const Color cartGradientStart = Color(0xFF3F92FF);
@@ -45,6 +51,8 @@ abstract final class AppColors {
 
   static const Color onSurfaceLight = Color(0xFF000000);
   static const Color textPrimarySoftLight = Color(0xFF232327);
+  static const Color iconCharcoalLight = Color(0xFF323232);
+  static const Color categoryLabelLight = Color(0xFF21003D);
   static const Color onSurfaceVariantLight = Color(0xFF575757);
   static const Color textSecondaryLight = Color(0xFF676767);
   static const Color inputIconLight = Color(0xFF626262);
@@ -87,6 +95,8 @@ abstract final class AppColors {
 
   static const Color onSurfaceDark = Color(0xFFF5F5F7);
   static const Color textPrimarySoftDark = Color(0xFFE6E6EB);
+  static const Color iconCharcoalDark = Color(0xFFD6D6DE);
+  static const Color categoryLabelDark = Color(0xFFE6D9F5);
   static const Color onSurfaceVariantDark = Color(0xFFB3B3BC);
   static const Color textSecondaryDark = Color(0xFF9898A3);
   static const Color inputIconDark = Color(0xFFA8A8B3);
@@ -125,5 +135,9 @@ abstract final class AppColors {
   static const Color buyGradientEndDark = Color(0xFF249A55);
   static const Color indicatorActiveDark = Color(0xFFF5F5F7);
   static const Color indicatorInactiveDark = Color(0x4DF5F5F7);
+  static const Color promoIndicatorActiveDark = Color(0xFFFF7F95);
+  static const Color promoIndicatorInactiveDark = Color(0xFF3D3D4A);
+  static const Color promoNeutralSurfaceDark = Color(0xFF24242C);
+  static const Color carouselNavSurfaceDark = Color(0xD932323D);
   static const Color navActiveDark = Color(0xFFF83758);
 }

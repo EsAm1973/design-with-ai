@@ -7,10 +7,16 @@ import '../theme/app_text_styles.dart';
 import 'app_routes.dart';
 
 class PlaceholderDetailsView extends StatelessWidget {
-  const PlaceholderDetailsView({super.key, required this.title, this.entityId});
+  const PlaceholderDetailsView({
+    super.key,
+    required this.title,
+    this.entityId,
+    this.showBackButton = true,
+  });
 
   final String title;
   final String? entityId;
+  final bool showBackButton;
 
   void _handleBack(BuildContext context) {
     if (context.canPop()) {
@@ -29,11 +35,14 @@ class PlaceholderDetailsView extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(title),
-        leading: IconButton(
-          tooltip: s.backTooltip,
-          icon: const Icon(Icons.arrow_back),
-          onPressed: () => _handleBack(context),
-        ),
+        automaticallyImplyLeading: showBackButton,
+        leading: showBackButton
+            ? IconButton(
+                tooltip: s.backTooltip,
+                icon: const Icon(Icons.arrow_back),
+                onPressed: () => _handleBack(context),
+              )
+            : null,
       ),
       body: SafeArea(
         child: Center(
