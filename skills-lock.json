@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "flutter-add-widget-preview": {
+      "commit": "4525385100af3536abbe04230bcf2fea265ae56d",
+      "computedHash": "48d14c5358f31e5c1f6a89b474e1e91cafafc9d50f622472cc310786f6f078ea",
+      "skillPath": "skills/flutter-add-widget-preview/SKILL.md",
+      "source": "flutter/agent-plugins",
+      "sourceType": "github"
+    },
+    "flutter-add-widget-test": {
+      "commit": "4525385100af3536abbe04230bcf2fea265ae56d",
+      "computedHash": "df34823a43c0cc527aa460db1fe3dbf4f7591a58f7833d54da2c88588c740a59",
+      "skillPath": "skills/flutter-add-widget-test/SKILL.md",
+      "source": "flutter/agent-plugins",
+      "sourceType": "github"
+    },
+    "flutter-build-responsive-layout": {
+      "commit": "4525385100af3536abbe04230bcf2fea265ae56d",
+      "computedHash": "a4608026ed8a5140e228cf9c1381495c648d9ada8d23444e97ecbb9352044def",
+      "skillPath": "skills/flutter-build-responsive-layout/SKILL.md",
+      "source": "flutter/agent-plugins",
+      "sourceType": "github"
+    },
+    "flutter-fix-layout-issues": {
+      "commit": "4525385100af3536abbe04230bcf2fea265ae56d",
+      "computedHash": "66c9d468f894704bfd760c9c6f60651e634fadb099f1977ab9d4e2bf73eb5fc1",
+      "skillPath": "skills/flutter-fix-layout-issues/SKILL.md",
+      "source": "flutter/agent-plugins",
+      "sourceType": "github"
+    },
+    "flutter-setup-localization": {
+      "commit": "4525385100af3536abbe04230bcf2fea265ae56d",
+      "computedHash": "4eb63297bda6dea43b73906c70f67d28fd7c8774d53de991f2206386638223ce",
+      "skillPath": "skills/flutter-setup-localization/SKILL.md",
+      "source": "flutter/agent-plugins",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
