@@ -59,8 +59,27 @@ class MessageLookup extends MessageLookupByLibrary {
     "createAnAccount": MessageLookupByLibrary.simpleMessage(
       "Create An Account",
     ),
+    "emailRequiredError": MessageLookupByLibrary.simpleMessage(
+      "Email address is required",
+    ),
+    "enterEmailHint": MessageLookupByLibrary.simpleMessage(
+      "Enter your email address",
+    ),
     "entityIdLabel": m0,
     "forgotPassword": MessageLookupByLibrary.simpleMessage("Forgot Password?"),
+    "forgotPasswordGenericError": MessageLookupByLibrary.simpleMessage(
+      "Unable to send reset instructions. Please try again.",
+    ),
+    "forgotPasswordHeading": MessageLookupByLibrary.simpleMessage(
+      "Forgot\npassword?",
+    ),
+    "forgotPasswordNoticeMessage": MessageLookupByLibrary.simpleMessage(
+      " We will send you a message to set or reset your new password",
+    ),
+    "forgotPasswordNoticeStar": MessageLookupByLibrary.simpleMessage("*"),
+    "forgotPasswordSuccessMessage": MessageLookupByLibrary.simpleMessage(
+      "If this email is registered, you will receive a reset link.",
+    ),
     "forgotPasswordTitle": MessageLookupByLibrary.simpleMessage(
       "Forgot Password",
     ),
@@ -122,6 +141,7 @@ class MessageLookup extends MessageLookupByLibrary {
       " button, you agree to the public offer",
     ),
     "signUpTitle": MessageLookupByLibrary.simpleMessage("Sign Up"),
+    "submitButton": MessageLookupByLibrary.simpleMessage("Submit"),
     "usernameOrEmailHint": MessageLookupByLibrary.simpleMessage(
       "Username or Email",
     ),

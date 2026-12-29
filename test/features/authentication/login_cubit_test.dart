@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'package:design_with_ai/core/errors/auth_failure.dart';
 import 'package:design_with_ai/features/authentication/data/models/auth_user_model.dart';
+import 'package:design_with_ai/features/authentication/data/models/forgot_password_request_model.dart';
 import 'package:design_with_ai/features/authentication/data/models/login_request_model.dart';
 import 'package:design_with_ai/features/authentication/data/models/sign_up_request_model.dart';
 import 'package:design_with_ai/features/authentication/data/repos/auth_repo.dart';
@@ -26,6 +27,11 @@ class _ControlledAuthRepo implements AuthRepo {
 
   @override
   Future<AuthUserModel> signUp(SignUpRequestModel request) {
+    throw UnimplementedError();
+  }
+
+  @override
+  Future<void> requestPasswordReset(ForgotPasswordRequestModel request) {
     throw UnimplementedError();
   }
 }

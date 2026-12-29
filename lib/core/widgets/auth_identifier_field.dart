@@ -14,6 +14,8 @@ class AuthIdentifierField extends StatelessWidget {
     this.focusNode,
     this.enabled = true,
     this.textInputAction = TextInputAction.next,
+    this.prefixIconAsset = 'assets/icons/ic_user.svg',
+    this.autofillHints = const [AutofillHints.username, AutofillHints.email],
     this.validator,
     this.onChanged,
     this.onFieldSubmitted,
@@ -25,6 +27,8 @@ class AuthIdentifierField extends StatelessWidget {
   final FocusNode? focusNode;
   final bool enabled;
   final TextInputAction textInputAction;
+  final String prefixIconAsset;
+  final Iterable<String> autofillHints;
   final FormFieldValidator<String>? validator;
   final ValueChanged<String>? onChanged;
   final ValueChanged<String>? onFieldSubmitted;
@@ -47,10 +51,10 @@ class AuthIdentifierField extends StatelessWidget {
           enableSuggestions: false,
           keyboardType: TextInputType.emailAddress,
           textInputAction: textInputAction,
-          autofillHints: const [AutofillHints.username, AutofillHints.email],
+          autofillHints: autofillHints,
           textDirection: hasText ? TextDirection.ltr : null,
           prefixIcon: SvgPicture.asset(
-            'assets/icons/ic_user.svg',
+            prefixIconAsset,
             width: 24.r,
             height: 24.r,
             colorFilter: ColorFilter.mode(iconColor, BlendMode.srcIn),

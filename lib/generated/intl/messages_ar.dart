@@ -55,8 +55,27 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "createAccountButton": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
     "createAnAccount": MessageLookupByLibrary.simpleMessage("ليس لديك حساب؟"),
+    "emailRequiredError": MessageLookupByLibrary.simpleMessage(
+      "البريد الإلكتروني مطلوب",
+    ),
+    "enterEmailHint": MessageLookupByLibrary.simpleMessage(
+      "أدخل بريدك الإلكتروني",
+    ),
     "entityIdLabel": m0,
     "forgotPassword": MessageLookupByLibrary.simpleMessage("نسيت كلمة المرور؟"),
+    "forgotPasswordGenericError": MessageLookupByLibrary.simpleMessage(
+      "تعذّر إرسال تعليمات إعادة التعيين. يرجى المحاولة مرة أخرى.",
+    ),
+    "forgotPasswordHeading": MessageLookupByLibrary.simpleMessage(
+      "نسيت\nكلمة المرور؟",
+    ),
+    "forgotPasswordNoticeMessage": MessageLookupByLibrary.simpleMessage(
+      " سنرسل لك رسالة لتعيين أو إعادة تعيين كلمة المرور الجديدة",
+    ),
+    "forgotPasswordNoticeStar": MessageLookupByLibrary.simpleMessage("*"),
+    "forgotPasswordSuccessMessage": MessageLookupByLibrary.simpleMessage(
+      "إذا كان هذا البريد الإلكتروني مسجلاً، فستصلك رسالة تحتوي على رابط إعادة التعيين.",
+    ),
     "forgotPasswordTitle": MessageLookupByLibrary.simpleMessage(
       "نسيت كلمة المرور",
     ),
@@ -116,6 +135,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "، فإنك توافق على العرض العام",
     ),
     "signUpTitle": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
+    "submitButton": MessageLookupByLibrary.simpleMessage("إرسال"),
     "usernameOrEmailHint": MessageLookupByLibrary.simpleMessage(
       "اسم المستخدم أو البريد الإلكتروني",
     ),

@@ -2,6 +2,7 @@ enum AuthErrorCode {
   genericLoginFailed,
   accountAlreadyExists,
   genericSignUpFailed,
+  genericForgotPasswordFailed,
 }
 
 class AuthFailure implements Exception {

@@ -70,6 +70,7 @@ class _LoginFormState extends State<LoginForm> {
       AuthErrorCode.genericLoginFailed => s.loginGenericError,
       AuthErrorCode.accountAlreadyExists => s.accountAlreadyExistsError,
       AuthErrorCode.genericSignUpFailed => s.signUpGenericError,
+      AuthErrorCode.genericForgotPasswordFailed => s.forgotPasswordGenericError,
     };
   }
 

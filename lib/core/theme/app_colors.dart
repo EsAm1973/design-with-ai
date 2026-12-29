@@ -61,6 +61,10 @@ abstract final class AppColors {
   static const Color errorContainerLight = Color(0xFFFDECEC);
   static const Color onErrorContainerLight = Color(0xFF8C1414);
 
+  static const Color successLight = Color(0xFF1E7E45);
+  static const Color successContainerLight = Color(0xFFEAF7EF);
+  static const Color onSuccessContainerLight = Color(0xFF134E2B);
+
   // Dark palette (derived; Figma has no dark screens — WCAG AA verified)
   static const Color primaryDark = Color(0xFFF83758);
   static const Color onPrimaryDark = Color(0xFFFFFFFF);
@@ -98,6 +102,10 @@ abstract final class AppColors {
   static const Color onErrorDark = Color(0xFF1F0505);
   static const Color errorContainerDark = Color(0xFF3D1418);
   static const Color onErrorContainerDark = Color(0xFFFFB4B4);
+
+  static const Color successDark = Color(0xFF4ADE80);
+  static const Color successContainerDark = Color(0xFF132D1E);
+  static const Color onSuccessContainerDark = Color(0xFFB6F2CA);
 
   static const Color accentPinkDark = Color(0xFFFF7F95);
   static const Color bannerPinkDark = Color(0xFFD94D68);

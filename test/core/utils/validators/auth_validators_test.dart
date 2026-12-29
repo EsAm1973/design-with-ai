@@ -172,5 +172,112 @@ void main() {
         }
       },
     );
+
+    test(
+      'validateEmail handles required, plain text, invalid, and valid emails in EN and AR',
+      () async {
+        for (final locale in const [Locale('en'), Locale('ar')]) {
+          final s = await S.load(locale);
+
+          expect(
+            AuthValidators.validateEmail(
+              null,
+              emptyMessage: s.emailRequiredError,
+              invalidEmailMessage: s.invalidEmailError,
+            ),
+            s.emailRequiredError,
+          );
+          expect(
+            AuthValidators.validateEmail(
+              '   ',
+              emptyMessage: s.emailRequiredError,
+              invalidEmailMessage: s.invalidEmailError,
+            ),
+            s.emailRequiredError,
+          );
+
+          for (final invalid in [
+            'plainusername',
+            'user@',
+            '@domain.com',
+            'user@domain',
+            'user@domain.c',
+            'user name@domain.com',
+            'a@@b.com',
+          ]) {
+            expect(
+              AuthValidators.validateEmail(
+                invalid,
+                emptyMessage: s.emailRequiredError,
+                invalidEmailMessage: s.invalidEmailError,
+              ),
+              s.invalidEmailError,
+              reason: 'Expected "$invalid" to fail validateEmail',
+            );
+          }
+
+          expect(
+            AuthValidators.validateEmail(
+              '  user.name+tag@example.co  ',
+              emptyMessage: s.emailRequiredError,
+              invalidEmailMessage: s.invalidEmailError,
+            ),
+            isNull,
+          );
+        }
+      },
+    );
+
+    test('validateEmail handles required, plain text, invalid, and valid emails in EN and AR', () async {
+      for (final locale in const [Locale('en'), Locale('ar')]) {
+        final s = await S.load(locale);
+
+        expect(
+          AuthValidators.validateEmail(
+            null,
+            emptyMessage: s.emailRequiredError,
+            invalidEmailMessage: s.invalidEmailError,
+          ),
+          s.emailRequiredError,
+        );
+        expect(
+          AuthValidators.validateEmail(
+            '   ',
+            emptyMessage: s.emailRequiredError,
+            invalidEmailMessage: s.invalidEmailError,
+          ),
+          s.emailRequiredError,
+        );
+
+        for (final invalid in [
+          'plainusername',
+          'user@',
+          '@domain.com',
+          'user@domain',
+          'user@domain.c',
+          'user name@domain.com',
+          'a@@b.com',
+        ]) {
+          expect(
+            AuthValidators.validateEmail(
+              invalid,
+              emptyMessage: s.emailRequiredError,
+              invalidEmailMessage: s.invalidEmailError,
+            ),
+            s.invalidEmailError,
+            reason: 'Expected "$invalid" to fail validateEmail',
+          );
+        }
+
+        expect(
+          AuthValidators.validateEmail(
+            '  user.name+tag@example.co  ',
+            emptyMessage: s.emailRequiredError,
+            invalidEmailMessage: s.invalidEmailError,
+          ),
+          isNull,
+        );
+      }
+    });
   });
 }

@@ -1,5 +1,6 @@
 import '../../../../core/errors/auth_failure.dart';
 import '../models/auth_user_model.dart';
+import '../models/forgot_password_request_model.dart';
 import '../models/login_request_model.dart';
 import '../models/sign_up_request_model.dart';
 import 'auth_repo.dart';
@@ -45,6 +46,18 @@ class AuthRepoFake implements AuthRepo {
     }
 
     return _buildUser(normalized, id: 'demo-user-2');
+  }
+
+  @override
+  Future<void> requestPasswordReset(ForgotPasswordRequestModel request) async {
+    if (simulatedDelay > Duration.zero) {
+      await Future<void>.delayed(simulatedDelay);
+    }
+
+    final normalized = request.email.trim().toLowerCase();
+    if (shouldFail || normalized == failingTestIdentifier) {
+      throw const AuthFailure(AuthErrorCode.genericForgotPasswordFailed);
+    }
   }
 
   AuthUserModel _buildUser(String normalized, {required String id}) {

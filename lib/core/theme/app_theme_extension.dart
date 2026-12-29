@@ -34,6 +34,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     required this.indicatorActive,
     required this.indicatorInactive,
     required this.navActive,
+    required this.success,
+    required this.successContainer,
+    required this.onSuccessContainer,
   });
 
   final Color scaffoldBackground;
@@ -64,6 +67,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
   final Color indicatorActive;
   final Color indicatorInactive;
   final Color navActive;
+  final Color success;
+  final Color successContainer;
+  final Color onSuccessContainer;
 
   static const AppThemeExtension light = AppThemeExtension(
     scaffoldBackground: AppColors.scaffoldLight,
@@ -94,6 +100,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     indicatorActive: AppColors.brandIndicatorActive,
     indicatorInactive: AppColors.brandIndicatorInactive,
     navActive: AppColors.brandNavActive,
+    success: AppColors.successLight,
+    successContainer: AppColors.successContainerLight,
+    onSuccessContainer: AppColors.onSuccessContainerLight,
   );
 
   static const AppThemeExtension dark = AppThemeExtension(
@@ -125,6 +134,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     indicatorActive: AppColors.indicatorActiveDark,
     indicatorInactive: AppColors.indicatorInactiveDark,
     navActive: AppColors.navActiveDark,
+    success: AppColors.successDark,
+    successContainer: AppColors.successContainerDark,
+    onSuccessContainer: AppColors.onSuccessContainerDark,
   );
 
   @override
@@ -157,6 +169,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     Color? indicatorActive,
     Color? indicatorInactive,
     Color? navActive,
+    Color? success,
+    Color? successContainer,
+    Color? onSuccessContainer,
   }) {
     return AppThemeExtension(
       scaffoldBackground: scaffoldBackground ?? this.scaffoldBackground,
@@ -188,6 +203,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
       indicatorActive: indicatorActive ?? this.indicatorActive,
       indicatorInactive: indicatorInactive ?? this.indicatorInactive,
       navActive: navActive ?? this.navActive,
+      success: success ?? this.success,
+      successContainer: successContainer ?? this.successContainer,
+      onSuccessContainer: onSuccessContainer ?? this.onSuccessContainer,
     );
   }
 
@@ -246,6 +264,17 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
         t,
       )!,
       navActive: Color.lerp(navActive, other.navActive, t)!,
+      success: Color.lerp(success, other.success, t)!,
+      successContainer: Color.lerp(
+        successContainer,
+        other.successContainer,
+        t,
+      )!,
+      onSuccessContainer: Color.lerp(
+        onSuccessContainer,
+        other.onSuccessContainer,
+        t,
+      )!,
     );
   }
 }

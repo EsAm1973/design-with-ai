@@ -27,6 +27,24 @@ abstract final class AuthValidators {
     return null;
   }
 
+  /// Validates an email address field.
+  ///
+  /// Trims input; requires a non-empty value matching [_emailRegex].
+  static String? validateEmail(
+    String? value, {
+    required String emptyMessage,
+    required String invalidEmailMessage,
+  }) {
+    final trimmed = value?.trim() ?? '';
+    if (!_nonEmptyRegex.hasMatch(trimmed)) {
+      return emptyMessage;
+    }
+    if (!_emailRegex.hasMatch(trimmed)) {
+      return invalidEmailMessage;
+    }
+    return null;
+  }
+
   /// Validates a password field.
   ///
   /// Requires a non-empty value and at least 8 characters.

@@ -340,6 +340,81 @@ class S {
     );
   }
 
+  /// `Forgot\npassword?`
+  String get forgotPasswordHeading {
+    return Intl.message(
+      'Forgot\npassword?',
+      name: 'forgotPasswordHeading',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter your email address`
+  String get enterEmailHint {
+    return Intl.message(
+      'Enter your email address',
+      name: 'enterEmailHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `*`
+  String get forgotPasswordNoticeStar {
+    return Intl.message(
+      '*',
+      name: 'forgotPasswordNoticeStar',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// ` We will send you a message to set or reset your new password`
+  String get forgotPasswordNoticeMessage {
+    return Intl.message(
+      ' We will send you a message to set or reset your new password',
+      name: 'forgotPasswordNoticeMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Submit`
+  String get submitButton {
+    return Intl.message('Submit', name: 'submitButton', desc: '', args: []);
+  }
+
+  /// `Email address is required`
+  String get emailRequiredError {
+    return Intl.message(
+      'Email address is required',
+      name: 'emailRequiredError',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Unable to send reset instructions. Please try again.`
+  String get forgotPasswordGenericError {
+    return Intl.message(
+      'Unable to send reset instructions. Please try again.',
+      name: 'forgotPasswordGenericError',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `If this email is registered, you will receive a reset link.`
+  String get forgotPasswordSuccessMessage {
+    return Intl.message(
+      'If this email is registered, you will receive a reset link.',
+      name: 'forgotPasswordSuccessMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Sign Up`
   String get signUpTitle {
     return Intl.message('Sign Up', name: 'signUpTitle', desc: '', args: []);

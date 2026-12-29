@@ -11,10 +11,12 @@ import 'package:design_with_ai/core/widgets/app_text_field.dart';
 import 'package:design_with_ai/core/widgets/auth_error_banner.dart';
 import 'package:design_with_ai/core/widgets/social_auth_button.dart';
 import 'package:design_with_ai/features/authentication/data/models/auth_user_model.dart';
+import 'package:design_with_ai/features/authentication/data/models/forgot_password_request_model.dart';
 import 'package:design_with_ai/features/authentication/data/models/login_request_model.dart';
 import 'package:design_with_ai/features/authentication/data/models/sign_up_request_model.dart';
 import 'package:design_with_ai/features/authentication/data/repos/auth_repo.dart';
 import 'package:design_with_ai/features/authentication/data/repos/auth_repo_fake.dart';
+import 'package:design_with_ai/features/authentication/presentation/views/forgot_password_view.dart';
 import 'package:design_with_ai/features/authentication/presentation/views/login_view.dart';
 import 'package:design_with_ai/features/authentication/presentation/views/sign_up_view.dart';
 import 'package:design_with_ai/main.dart';
@@ -31,6 +33,11 @@ class _DelayedControllableAuthRepo implements AuthRepo {
 
   @override
   Future<AuthUserModel> signUp(SignUpRequestModel request) {
+    throw UnimplementedError();
+  }
+
+  @override
+  Future<void> requestPasswordReset(ForgotPasswordRequestModel request) {
     throw UnimplementedError();
   }
 }
@@ -164,7 +171,7 @@ void main() {
   );
 
   testWidgets(
-    'Forgot Password navigates to placeholder and Sign Up links to SignUpView without stacking',
+    'Forgot Password navigates to ForgotPasswordView and Back returns to LoginView, and Sign Up links without stacking',
     (WidgetTester tester) async {
       tester.view.physicalSize = const Size(375, 812);
       tester.view.devicePixelRatio = 1.0;
@@ -178,11 +185,11 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      // Forgot Password -> Placeholder -> Back
+      // Forgot Password -> ForgotPasswordView -> Back returns to LoginView
       await tester.tap(find.text('Forgot Password?'));
       await tester.pumpAndSettle();
-      expect(find.byType(PlaceholderDetailsView), findsOneWidget);
-      expect(find.text('Forgot Password'), findsOneWidget);
+      expect(find.byType(ForgotPasswordView), findsOneWidget);
+      expect(find.text('Forgot\npassword?'), findsOneWidget);
 
       await tester.tap(find.byIcon(Icons.arrow_back));
       await tester.pumpAndSettle();

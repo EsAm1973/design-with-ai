@@ -83,6 +83,7 @@ class _SignUpFormState extends State<SignUpForm> {
       AuthErrorCode.accountAlreadyExists => s.accountAlreadyExistsError,
       AuthErrorCode.genericSignUpFailed => s.signUpGenericError,
       AuthErrorCode.genericLoginFailed => s.loginGenericError,
+      AuthErrorCode.genericForgotPasswordFailed => s.forgotPasswordGenericError,
     };
   }
 
