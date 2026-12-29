@@ -11,5 +11,24 @@
       }
     }
   },
-  "backTooltip": "رجوع"
+  "backTooltip": "رجوع",
+  "onboardingSkip": "تخطي",
+  "onboardingPrev": "السابق",
+  "onboardingNext": "التالي",
+  "onboardingGetStarted": "ابدأ الآن",
+  "onboardingChooseProductsTitle": "اختر منتجاتك",
+  "onboardingMakePaymentTitle": "أتمم الدفع",
+  "onboardingGetYourOrderTitle": "استلم طلبك",
+  "onboardingDescription": "تصفح أحدث المنتجات والعروض الحصرية بكل سهولة، واختر ما يناسب ذوقك واستمتع بتجربة تسوق سلسة وآمنة.",
+  "onboardingStepSemantic": "الخطوة {current} من {total}",
+  "@onboardingStepSemantic": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
 }

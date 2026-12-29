@@ -22,6 +22,8 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m0(id) => "ID: ${id}";
 
+  static String m1(current, total) => "Step ${current} of ${total}";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "appName": MessageLookupByLibrary.simpleMessage("Stylish"),
@@ -31,5 +33,22 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "comingSoonTitle": MessageLookupByLibrary.simpleMessage("Coming Soon"),
     "entityIdLabel": m0,
+    "onboardingChooseProductsTitle": MessageLookupByLibrary.simpleMessage(
+      "Choose Products",
+    ),
+    "onboardingDescription": MessageLookupByLibrary.simpleMessage(
+      "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.",
+    ),
+    "onboardingGetStarted": MessageLookupByLibrary.simpleMessage("Get Started"),
+    "onboardingGetYourOrderTitle": MessageLookupByLibrary.simpleMessage(
+      "Get Your Order",
+    ),
+    "onboardingMakePaymentTitle": MessageLookupByLibrary.simpleMessage(
+      "Make Payment",
+    ),
+    "onboardingNext": MessageLookupByLibrary.simpleMessage("Next"),
+    "onboardingPrev": MessageLookupByLibrary.simpleMessage("Prev"),
+    "onboardingSkip": MessageLookupByLibrary.simpleMessage("Skip"),
+    "onboardingStepSemantic": m1,
   };
 }

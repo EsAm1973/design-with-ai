@@ -173,6 +173,15 @@ abstract final class AppTextStyles {
     letterSpacing: 0,
   );
 
+  static TextStyle get semiBold14Relaxed => TextStyle(
+    fontFamily: fontFamily,
+    fontFamilyFallback: fontFamilyFallback,
+    fontSize: 14.sp,
+    fontWeight: FontWeight.w600,
+    height: 24 / 14,
+    letterSpacing: 0,
+  );
+
   static TextStyle get medium14 => TextStyle(
     fontFamily: fontFamily,
     fontFamilyFallback: fontFamilyFallback,

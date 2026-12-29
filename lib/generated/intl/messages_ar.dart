@@ -22,6 +22,8 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m0(id) => "المعرّف: ${id}";
 
+  static String m1(current, total) => "الخطوة ${current} من ${total}";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "appName": MessageLookupByLibrary.simpleMessage("Stylish"),
@@ -31,5 +33,22 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "comingSoonTitle": MessageLookupByLibrary.simpleMessage("قريباً"),
     "entityIdLabel": m0,
+    "onboardingChooseProductsTitle": MessageLookupByLibrary.simpleMessage(
+      "اختر منتجاتك",
+    ),
+    "onboardingDescription": MessageLookupByLibrary.simpleMessage(
+      "تصفح أحدث المنتجات والعروض الحصرية بكل سهولة، واختر ما يناسب ذوقك واستمتع بتجربة تسوق سلسة وآمنة.",
+    ),
+    "onboardingGetStarted": MessageLookupByLibrary.simpleMessage("ابدأ الآن"),
+    "onboardingGetYourOrderTitle": MessageLookupByLibrary.simpleMessage(
+      "استلم طلبك",
+    ),
+    "onboardingMakePaymentTitle": MessageLookupByLibrary.simpleMessage(
+      "أتمم الدفع",
+    ),
+    "onboardingNext": MessageLookupByLibrary.simpleMessage("التالي"),
+    "onboardingPrev": MessageLookupByLibrary.simpleMessage("السابق"),
+    "onboardingSkip": MessageLookupByLibrary.simpleMessage("تخطي"),
+    "onboardingStepSemantic": m1,
   };
 }

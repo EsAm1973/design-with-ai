@@ -8,32 +8,45 @@ import 'package:design_with_ai/core/routing/page_transitions.dart';
 import 'package:design_with_ai/core/routing/placeholder_details_view.dart';
 import 'package:design_with_ai/core/theme/app_colors.dart';
 import 'package:design_with_ai/core/theme/app_text_styles.dart';
+import 'package:design_with_ai/features/onboarding/presentation/views/onboarding_view.dart';
 import 'package:design_with_ai/features/splash/presentation/views/splash_view.dart';
 import 'package:design_with_ai/features/splash/presentation/widgets/splash_view_body.dart';
 import 'package:design_with_ai/main.dart';
 
 void main() {
-  testWidgets('AppRouter starts at splash route and renders SplashView', (
-    WidgetTester tester,
-  ) async {
-    tester.view.physicalSize = const Size(375, 812);
-    tester.view.devicePixelRatio = 1.0;
-    addTearDown(tester.view.reset);
+  testWidgets(
+    'AppRouter starts at splash and navigates to onboarding after 2 seconds',
+    (WidgetTester tester) async {
+      tester.view.physicalSize = const Size(375, 812);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.reset);
 
-    final router = AppRouter.createRouter();
-    addTearDown(router.dispose);
+      final router = AppRouter.createRouter();
+      addTearDown(router.dispose);
 
-    await tester.pumpWidget(StylishApp(router: router));
-    await tester.pumpAndSettle();
+      await tester.pumpWidget(StylishApp(router: router));
+      await tester.pump();
 
-    expect(find.byType(SplashView), findsOneWidget);
-    expect(find.byType(SplashViewBody), findsOneWidget);
-    expect(find.text('Stylish'), findsOneWidget);
+      expect(find.byType(SplashView), findsOneWidget);
+      expect(find.byType(SplashViewBody), findsOneWidget);
+      expect(find.text('Stylish'), findsOneWidget);
 
-    final textWidget = tester.widget<Text>(find.text('Stylish'));
-    expect(textWidget.style?.fontFamily, AppTextStyles.logoFontFamily);
-    expect(textWidget.style?.color, AppColors.brandPrimary);
-  });
+      final textWidget = tester.widget<Text>(find.text('Stylish'));
+      expect(textWidget.style?.fontFamily, AppTextStyles.logoFontFamily);
+      expect(textWidget.style?.color, AppColors.brandPrimary);
+
+      // Still on splash before 2 seconds elapse
+      await tester.pump(const Duration(milliseconds: 1900));
+      expect(find.byType(SplashView), findsOneWidget);
+      expect(find.byType(OnboardingView), findsNothing);
+
+      // Navigates to onboarding at 2 seconds
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pumpAndSettle();
+      expect(find.byType(OnboardingView), findsOneWidget);
+      expect(find.byType(SplashView), findsNothing);
+    },
+  );
 
   testWidgets(
     'SplashView renders without overflow across sizes, locales, themes, and text scales',
@@ -55,11 +68,12 @@ void main() {
             tester.platformDispatcher.textScaleFactorTestValue = scale;
             await tester.pumpWidget(
               StylishApp(
+                key: ValueKey('$size-$locale-$scale'),
                 locale: locale,
                 themeMode: scale == 1.0 ? ThemeMode.light : ThemeMode.dark,
               ),
             );
-            await tester.pumpAndSettle();
+            await tester.pump();
 
             expect(find.byType(SplashView), findsOneWidget);
             expect(tester.takeException(), isNull);

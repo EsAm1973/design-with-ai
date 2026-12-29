@@ -44,6 +44,8 @@ abstract final class AppColors {
   static const Color inputIconLight = Color(0xFF626262);
   static const Color textMutedLight = Color(0xFFA8A8A9);
   static const Color textSubtleLight = Color(0xFFBBBBBB);
+  static const Color onboardingPrevLight = Color(0xFFC4C4C4);
+  static const Color onboardingCounterMutedLight = Color(0xFFA0A0A1);
   static const Color textPriceOldLight = Color(0xFF808488);
   static const Color textSummaryLight = Color(0xFF4C5059);
 
@@ -78,6 +80,8 @@ abstract final class AppColors {
   static const Color inputIconDark = Color(0xFFA8A8B3);
   static const Color textMutedDark = Color(0xFF8E8E98);
   static const Color textSubtleDark = Color(0xFF7A7A85);
+  static const Color onboardingPrevDark = Color(0xFF9A9AA6);
+  static const Color onboardingCounterMutedDark = Color(0xFF8C8C96);
   static const Color textPriceOldDark = Color(0xFF9A9FA6);
   static const Color textSummaryDark = Color(0xFFC7CBD4);
 

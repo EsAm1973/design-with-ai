@@ -88,6 +88,81 @@ class S {
   String get backTooltip {
     return Intl.message('Back', name: 'backTooltip', desc: '', args: []);
   }
+
+  /// `Skip`
+  String get onboardingSkip {
+    return Intl.message('Skip', name: 'onboardingSkip', desc: '', args: []);
+  }
+
+  /// `Prev`
+  String get onboardingPrev {
+    return Intl.message('Prev', name: 'onboardingPrev', desc: '', args: []);
+  }
+
+  /// `Next`
+  String get onboardingNext {
+    return Intl.message('Next', name: 'onboardingNext', desc: '', args: []);
+  }
+
+  /// `Get Started`
+  String get onboardingGetStarted {
+    return Intl.message(
+      'Get Started',
+      name: 'onboardingGetStarted',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Choose Products`
+  String get onboardingChooseProductsTitle {
+    return Intl.message(
+      'Choose Products',
+      name: 'onboardingChooseProductsTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Make Payment`
+  String get onboardingMakePaymentTitle {
+    return Intl.message(
+      'Make Payment',
+      name: 'onboardingMakePaymentTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Get Your Order`
+  String get onboardingGetYourOrderTitle {
+    return Intl.message(
+      'Get Your Order',
+      name: 'onboardingGetYourOrderTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.`
+  String get onboardingDescription {
+    return Intl.message(
+      'Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.',
+      name: 'onboardingDescription',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Step {current} of {total}`
+  String onboardingStepSemantic(int current, int total) {
+    return Intl.message(
+      'Step $current of $total',
+      name: 'onboardingStepSemantic',
+      desc: '',
+      args: [current, total],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

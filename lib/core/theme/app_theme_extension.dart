@@ -13,6 +13,8 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     required this.textSecondary,
     required this.textMuted,
     required this.textSubtle,
+    required this.onboardingPrev,
+    required this.onboardingCounterMuted,
     required this.textPriceOld,
     required this.textSummary,
     required this.divider,
@@ -40,6 +42,8 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
   final Color textSecondary;
   final Color textMuted;
   final Color textSubtle;
+  final Color onboardingPrev;
+  final Color onboardingCounterMuted;
   final Color textPriceOld;
   final Color textSummary;
   final Color divider;
@@ -67,6 +71,8 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     textSecondary: AppColors.textSecondaryLight,
     textMuted: AppColors.textMutedLight,
     textSubtle: AppColors.textSubtleLight,
+    onboardingPrev: AppColors.onboardingPrevLight,
+    onboardingCounterMuted: AppColors.onboardingCounterMutedLight,
     textPriceOld: AppColors.textPriceOldLight,
     textSummary: AppColors.textSummaryLight,
     divider: AppColors.dividerLight,
@@ -95,6 +101,8 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     textSecondary: AppColors.textSecondaryDark,
     textMuted: AppColors.textMutedDark,
     textSubtle: AppColors.textSubtleDark,
+    onboardingPrev: AppColors.onboardingPrevDark,
+    onboardingCounterMuted: AppColors.onboardingCounterMutedDark,
     textPriceOld: AppColors.textPriceOldDark,
     textSummary: AppColors.textSummaryDark,
     divider: AppColors.dividerDark,
@@ -124,6 +132,8 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     Color? textSecondary,
     Color? textMuted,
     Color? textSubtle,
+    Color? onboardingPrev,
+    Color? onboardingCounterMuted,
     Color? textPriceOld,
     Color? textSummary,
     Color? divider,
@@ -151,6 +161,9 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
       textSecondary: textSecondary ?? this.textSecondary,
       textMuted: textMuted ?? this.textMuted,
       textSubtle: textSubtle ?? this.textSubtle,
+      onboardingPrev: onboardingPrev ?? this.onboardingPrev,
+      onboardingCounterMuted:
+          onboardingCounterMuted ?? this.onboardingCounterMuted,
       textPriceOld: textPriceOld ?? this.textPriceOld,
       textSummary: textSummary ?? this.textSummary,
       divider: divider ?? this.divider,
@@ -190,6 +203,12 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
       textSecondary: Color.lerp(textSecondary, other.textSecondary, t)!,
       textMuted: Color.lerp(textMuted, other.textMuted, t)!,
       textSubtle: Color.lerp(textSubtle, other.textSubtle, t)!,
+      onboardingPrev: Color.lerp(onboardingPrev, other.onboardingPrev, t)!,
+      onboardingCounterMuted: Color.lerp(
+        onboardingCounterMuted,
+        other.onboardingCounterMuted,
+        t,
+      )!,
       textPriceOld: Color.lerp(textPriceOld, other.textPriceOld, t)!,
       textSummary: Color.lerp(textSummary, other.textSummary, t)!,
       divider: Color.lerp(divider, other.divider, t)!,

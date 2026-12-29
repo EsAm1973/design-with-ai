@@ -11,5 +11,24 @@
       }
     }
   },
-  "backTooltip": "Back"
+  "backTooltip": "Back",
+  "onboardingSkip": "Skip",
+  "onboardingPrev": "Prev",
+  "onboardingNext": "Next",
+  "onboardingGetStarted": "Get Started",
+  "onboardingChooseProductsTitle": "Choose Products",
+  "onboardingMakePaymentTitle": "Make Payment",
+  "onboardingGetYourOrderTitle": "Get Your Order",
+  "onboardingDescription": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.",
+  "onboardingStepSemantic": "Step {current} of {total}",
+  "@onboardingStepSemantic": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
 }
