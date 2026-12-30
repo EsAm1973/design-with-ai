@@ -32,12 +32,18 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m5(current, total) => "Step ${current} of ${total}";
 
-  static String m6(rating, count) =>
+  static String m6(current, total) => "Product image ${current} of ${total}";
+
+  static String m7(percent) => "${percent}% Off";
+
+  static String m8(rating, count) =>
       "${rating} out of 5 stars, ${count} reviews";
 
-  static String m7(count) => "${count} Items";
+  static String m9(size) => "Size: ${size}";
 
-  static String m8(count) => "${count}+ Items";
+  static String m10(count) => "${count} Items";
+
+  static String m11(count) => "${count}+ Items";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -222,7 +228,61 @@ class MessageLookup extends MessageLookupByLibrary {
     "passwordsDoNotMatchError": MessageLookupByLibrary.simpleMessage(
       "Passwords do not match",
     ),
-    "productRatingSemantic": m6,
+    "productAddToCompare": MessageLookupByLibrary.simpleMessage(
+      "Add to Compare",
+    ),
+    "productBadgeNearestStore": MessageLookupByLibrary.simpleMessage(
+      "Nearest Store",
+    ),
+    "productBadgeReturnPolicy": MessageLookupByLibrary.simpleMessage(
+      "Return policy",
+    ),
+    "productBadgeVip": MessageLookupByLibrary.simpleMessage("VIP"),
+    "productBuyNow": MessageLookupByLibrary.simpleMessage("Buy Now"),
+    "productDeliveryIn": MessageLookupByLibrary.simpleMessage("Delivery in"),
+    "productDeliveryTime": MessageLookupByLibrary.simpleMessage(
+      "within 1 Hour",
+    ),
+    "productDescriptionLess": MessageLookupByLibrary.simpleMessage("Less"),
+    "productDescriptionMore": MessageLookupByLibrary.simpleMessage("More"),
+    "productDetailsCartTooltip": MessageLookupByLibrary.simpleMessage("Cart"),
+    "productDetailsEmptyMessage": MessageLookupByLibrary.simpleMessage(
+      "Product not found.",
+    ),
+    "productDetailsErrorMessage": MessageLookupByLibrary.simpleMessage(
+      "Could not load product details. Please try again.",
+    ),
+    "productDetailsImageSemantic": m6,
+    "productDetailsLoadingLabel": MessageLookupByLibrary.simpleMessage(
+      "Loading product details...",
+    ),
+    "productDetailsNextImageTooltip": MessageLookupByLibrary.simpleMessage(
+      "Next image",
+    ),
+    "productDetailsPreviousImageTooltip": MessageLookupByLibrary.simpleMessage(
+      "Previous image",
+    ),
+    "productDetailsTitle": MessageLookupByLibrary.simpleMessage(
+      "Product Details",
+    ),
+    "productDiscountOffSpaced": m7,
+    "productGoToCart": MessageLookupByLibrary.simpleMessage("Go to cart"),
+    "productNikeSneakersDescription": MessageLookupByLibrary.simpleMessage(
+      "Perhaps the most iconic sneaker of all-time, this original \"Chicago\" colorway is the cornerstone to any sneaker collection. Made famous in 1985 by Michael Jordan, the shoe has stood the test of time, becoming the most famous colorway of the Air Jordan 1. This 2015 release saw the return of the classic silhouette with premium leather craftsmanship and timeless comfort.",
+    ),
+    "productNikeSneakersSubtitle": MessageLookupByLibrary.simpleMessage(
+      "Vision Alta Men’s Shoes Size (All Colours)",
+    ),
+    "productNikeSneakersTitle": MessageLookupByLibrary.simpleMessage(
+      "Nike Sneakers",
+    ),
+    "productRatingSemantic": m8,
+    "productSimilarNoResults": MessageLookupByLibrary.simpleMessage(
+      "No similar products match your current filters.",
+    ),
+    "productSimilarToTitle": MessageLookupByLibrary.simpleMessage("Similar To"),
+    "productSizeLabel": m9,
+    "productViewSimilar": MessageLookupByLibrary.simpleMessage("View Similar"),
     "profileTitle": MessageLookupByLibrary.simpleMessage("Profile"),
     "promoOfferLine1": MessageLookupByLibrary.simpleMessage("Now in (product)"),
     "promoOfferLine2": MessageLookupByLibrary.simpleMessage("All colours"),
@@ -250,6 +310,18 @@ class MessageLookup extends MessageLookupByLibrary {
       " button, you agree to the public offer",
     ),
     "signUpTitle": MessageLookupByLibrary.simpleMessage("Sign Up"),
+    "similarProduct1Desc": MessageLookupByLibrary.simpleMessage(
+      "Nike Air Jordan Retro 1 Low Mystic Black",
+    ),
+    "similarProduct2Desc": MessageLookupByLibrary.simpleMessage(
+      "Mid Peach Mocha Shoes For Men White Black Pink",
+    ),
+    "similarProduct3Desc": MessageLookupByLibrary.simpleMessage(
+      "Nike Air Jordan 1 Low Men’s Basketball Shoes",
+    ),
+    "similarProduct4Desc": MessageLookupByLibrary.simpleMessage(
+      "Jordan 1 Hyper Royal Heavy Quality",
+    ),
     "sortByTitle": MessageLookupByLibrary.simpleMessage("Sort by"),
     "sortLabel": MessageLookupByLibrary.simpleMessage("Sort"),
     "sortOptionFeatured": MessageLookupByLibrary.simpleMessage("Featured"),
@@ -320,8 +392,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "wishlistErrorMessage": MessageLookupByLibrary.simpleMessage(
       "Could not load trending products. Please try again.",
     ),
-    "wishlistFilteredItemsCount": m7,
-    "wishlistItemsCount": m8,
+    "wishlistFilteredItemsCount": m10,
+    "wishlistItemsCount": m11,
     "wishlistLoadingLabel": MessageLookupByLibrary.simpleMessage(
       "Loading trending products...",
     ),

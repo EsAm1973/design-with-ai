@@ -236,5 +236,59 @@
   "wishlistProduct13Title": "مصل بليز بروتين",
   "wishlistProduct13Desc": "مكمل غذائي غني بالبروتين للطاقة والتمارين...",
   "wishlistProduct14Title": "هوت شوكليت أشواغاندا",
-  "wishlistProduct14Desc": "مشروب شوكولاتة ساخنة بالأشواغاندا ونكهة جوز الهند..."
+  "wishlistProduct14Desc": "مشروب شوكولاتة ساخنة بالأشواغاندا ونكهة جوز الهند...",
+  "productDetailsTitle": "تفاصيل المنتج",
+  "productDetailsCartTooltip": "السلة",
+  "productDetailsPreviousImageTooltip": "الصورة السابقة",
+  "productDetailsNextImageTooltip": "الصورة التالية",
+  "productDetailsImageSemantic": "صورة المنتج {current} من {total}",
+  "@productDetailsImageSemantic": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "productSizeLabel": "المقاس: {size}",
+  "@productSizeLabel": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "productDiscountOffSpaced": "خصم {percent}%",
+  "@productDiscountOffSpaced": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "productDescriptionMore": "المزيد",
+  "productDescriptionLess": "أقل",
+  "productBadgeNearestStore": "أقرب متجر",
+  "productBadgeVip": "عضوية VIP",
+  "productBadgeReturnPolicy": "سياسة الإرجاع",
+  "productGoToCart": "اذهب للسلة",
+  "productBuyNow": "اشترِ الآن",
+  "productDeliveryIn": "التوصيل خلال",
+  "productDeliveryTime": "ساعة واحدة",
+  "productViewSimilar": "عرض المشابهة",
+  "productAddToCompare": "أضف للمقارنة",
+  "productSimilarToTitle": "منتجات مشابهة",
+  "productDetailsLoadingLabel": "جاري تحميل تفاصيل المنتج...",
+  "productDetailsErrorMessage": "تعذّر تحميل تفاصيل المنتج. يرجى المحاولة مرة أخرى.",
+  "productDetailsEmptyMessage": "لم يتم العثور على المنتج.",
+  "productSimilarNoResults": "لا توجد منتجات مشابهة تطابق التصفية الحالية.",
+  "productNikeSneakersTitle": "حذاء نايكي رياضي",
+  "productNikeSneakersSubtitle": "أحذية فيجن ألتا للرجال (جميع الألوان)",
+  "productNikeSneakersDescription": "يُعد هذا الحذاء الرياضي من أكثر التصاميم الأيقونية على الإطلاق، حيث يشكّل لون «شيكاغو» الأصلي حجر الأساس في أي مجموعة أحذية. اشتهر لأول مرة عام 1985 مع مايكل جوردان وصمد أمام اختبار الزمن ليصبح أشهر إصدار من Air Jordan 1، مع خامات جلدية فاخرة وراحة تدوم طوال اليوم.",
+  "similarProduct1Desc": "نايكي إير جوردان ريترو 1 لو أسود كلاسيكي",
+  "similarProduct2Desc": "حذاء ميد بيتش موكا للرجال أبيض وأسود ووردي",
+  "similarProduct3Desc": "حذاء كرة سلة نايكي إير جوردان 1 لو للرجال",
+  "similarProduct4Desc": "جوردان 1 هايبر رويال بجودة عالية"
 }

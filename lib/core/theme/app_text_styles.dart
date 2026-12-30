@@ -74,6 +74,15 @@ abstract final class AppTextStyles {
     letterSpacing: 0,
   );
 
+  static TextStyle get semiBold21 => TextStyle(
+    fontFamily: fontFamily,
+    fontFamilyFallback: fontFamilyFallback,
+    fontSize: 21.sp,
+    fontWeight: FontWeight.w600,
+    height: 24 / 21,
+    letterSpacing: 0,
+  );
+
   static TextStyle get bold20 => TextStyle(
     fontFamily: fontFamily,
     fontFamilyFallback: fontFamilyFallback,

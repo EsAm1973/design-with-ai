@@ -40,6 +40,14 @@ class HomeView extends StatelessWidget {
     context.push(uri.toString());
   }
 
+  void _openProductDetails(BuildContext context, String productId) {
+    final uri = Uri(
+      path: AppRoutes.productDetails,
+      queryParameters: {'id': productId},
+    );
+    context.push(uri.toString());
+  }
+
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
@@ -53,6 +61,8 @@ class HomeView extends StatelessWidget {
           child: HomeViewBody(
             onOpenDetails: (title, {entityId}) =>
                 _openPlaceholderDetails(context, title, entityId: entityId),
+            onOpenProductDetails: (productId) =>
+                _openProductDetails(context, productId),
             onOpenTrendingProducts: () => context.go(AppRoutes.wishlist),
             onSortPressed: onSortPressed,
             onFilterPressed: onFilterPressed,

@@ -1,17 +1,11 @@
+import '../../../../../core/utils/product_sort_filter.dart';
 import '../../../data/models/wishlist_data_model.dart';
 import '../../../data/models/wishlist_product_model.dart';
 
 enum WishlistStatus { initial, loading, loaded, empty, error }
 
-enum WishlistSortOption {
-  featured,
-  priceLowToHigh,
-  priceHighToLow,
-  highestRated,
-  mostReviewed,
-}
-
-enum WishlistPriceRange { all, under1000, from1000To3000, over3000 }
+typedef WishlistSortOption = ProductSortOption;
+typedef WishlistPriceRange = ProductPriceRange;
 
 class WishlistState {
   const WishlistState({

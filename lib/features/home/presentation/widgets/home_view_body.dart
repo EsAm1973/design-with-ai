@@ -31,6 +31,7 @@ class HomeViewBody extends StatefulWidget {
   const HomeViewBody({
     super.key,
     required this.onOpenDetails,
+    this.onOpenProductDetails,
     this.onOpenTrendingProducts,
     this.onSortPressed,
     this.onFilterPressed,
@@ -39,6 +40,7 @@ class HomeViewBody extends StatefulWidget {
   });
 
   final HomeDetailsCallback onOpenDetails;
+  final ValueChanged<String>? onOpenProductDetails;
   final VoidCallback? onOpenTrendingProducts;
   final VoidCallback? onSortPressed;
   final VoidCallback? onFilterPressed;
@@ -113,6 +115,7 @@ class _HomeViewBodyState extends State<HomeViewBody> {
               calendarIconAsset: _calendarIconAsset,
               onClearSearch: _handleClearSearch,
               onOpenDetails: widget.onOpenDetails,
+              onOpenProductDetails: widget.onOpenProductDetails,
               onOpenTrendingProducts:
                   widget.onOpenTrendingProducts ??
                   () => widget.onOpenDetails(s.trendingProducts),
@@ -137,6 +140,7 @@ class _HomeContentScrollView extends StatelessWidget {
     required this.calendarIconAsset,
     required this.onClearSearch,
     required this.onOpenDetails,
+    required this.onOpenProductDetails,
     required this.onOpenTrendingProducts,
     required this.onSortPressed,
     required this.onFilterPressed,
@@ -151,6 +155,7 @@ class _HomeContentScrollView extends StatelessWidget {
   final String calendarIconAsset;
   final VoidCallback onClearSearch;
   final HomeDetailsCallback onOpenDetails;
+  final ValueChanged<String>? onOpenProductDetails;
   final VoidCallback onOpenTrendingProducts;
   final VoidCallback onSortPressed;
   final VoidCallback onFilterPressed;
@@ -158,6 +163,11 @@ class _HomeContentScrollView extends StatelessWidget {
   final VoidCallback onVoiceSearchPressed;
 
   void _openProductDetails(S s, HomeProductModel product) {
+    final openProduct = onOpenProductDetails;
+    if (openProduct != null) {
+      openProduct(product.id);
+      return;
+    }
     onOpenDetails(product.key.localizedTitle(s), entityId: product.id);
   }
 

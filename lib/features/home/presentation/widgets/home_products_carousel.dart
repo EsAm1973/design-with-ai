@@ -1,10 +1,10 @@
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../../core/widgets/app_carousel_nav_button.dart';
 import '../../../../core/widgets/app_product_card.dart';
 import '../../../../generated/l10n.dart';
 import '../../data/models/home_product_model.dart';
-import 'home_carousel_next_button.dart';
 import 'home_localization_ext.dart';
 
 class HomeProductsCarousel extends StatefulWidget {
@@ -111,7 +111,10 @@ class _HomeProductsCarouselState extends State<HomeProductsCarousel> {
           if (widget.products.length > 1)
             PositionedDirectional(
               end: 12.w,
-              child: HomeCarouselNextButton(onPressed: _scrollForward),
+              child: AppCarouselNavButton(
+                onPressed: _scrollForward,
+                semanticLabel: s.scrollNextTooltip,
+              ),
             ),
         ],
       ),

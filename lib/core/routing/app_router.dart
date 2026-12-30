@@ -12,6 +12,9 @@ import '../../features/home/presentation/views/main_shell_view.dart';
 import '../../features/onboarding/data/repos/onboarding_repo.dart';
 import '../../features/onboarding/data/repos/onboarding_repo_fake.dart';
 import '../../features/onboarding/presentation/views/onboarding_view.dart';
+import '../../features/product_details/data/repos/product_details_repo.dart';
+import '../../features/product_details/data/repos/product_details_repo_fake.dart';
+import '../../features/product_details/presentation/views/product_details_view.dart';
 import '../../features/splash/presentation/views/splash_view.dart';
 import '../../features/welcome/presentation/views/welcome_view.dart';
 import '../../features/wishlist/data/repos/wishlist_repo.dart';
@@ -29,6 +32,7 @@ abstract final class AppRouter {
     AuthRepo authRepo = const AuthRepoFake(),
     HomeRepo homeRepo = const HomeRepoFake(),
     WishlistRepo wishlistRepo = const WishlistRepoFake(),
+    ProductDetailsRepo productDetailsRepo = const ProductDetailsRepoFake(),
     Duration splashDuration = const Duration(seconds: 2),
   }) {
     return GoRouter(
@@ -149,6 +153,19 @@ abstract final class AppRouter {
               ],
             ),
           ],
+        ),
+        GoRoute(
+          path: AppRoutes.productDetails,
+          pageBuilder: (context, state) {
+            final productId = state.uri.queryParameters['id'];
+            return buildSlidePage(
+              state: state,
+              child: ProductDetailsView(
+                productId: productId,
+                productDetailsRepo: productDetailsRepo,
+              ),
+            );
+          },
         ),
         GoRoute(
           path: AppRoutes.details,

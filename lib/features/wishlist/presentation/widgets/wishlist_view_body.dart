@@ -2,8 +2,10 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../../../core/widgets/app_filter_bottom_sheet.dart';
 import '../../../../core/widgets/app_search_bar.dart';
 import '../../../../core/widgets/app_section_filter_header.dart';
+import '../../../../core/widgets/app_sort_bottom_sheet.dart';
 import '../../../../core/widgets/app_status_views.dart';
 import '../../../../core/widgets/app_top_bar.dart';
 import '../../../../generated/l10n.dart';
@@ -11,10 +13,8 @@ import '../../data/models/wishlist_data_model.dart';
 import '../../data/models/wishlist_product_model.dart';
 import '../manager/wishlist_cubit/wishlist_cubit.dart';
 import '../manager/wishlist_cubit/wishlist_state.dart';
-import 'wishlist_filter_bottom_sheet.dart';
 import 'wishlist_localization_ext.dart';
 import 'wishlist_products_grid.dart';
-import 'wishlist_sort_bottom_sheet.dart';
 
 typedef WishlistDetailsCallback = void Function(
   String title, {
@@ -25,10 +25,12 @@ class WishlistViewBody extends StatefulWidget {
   const WishlistViewBody({
     super.key,
     required this.onOpenDetails,
+    this.onOpenProductDetails,
     this.onVoiceSearchPressed,
   });
 
   final WishlistDetailsCallback onOpenDetails;
+  final ValueChanged<String>? onOpenProductDetails;
   final VoidCallback? onVoiceSearchPressed;
 
   @override
@@ -70,7 +72,7 @@ class _WishlistViewBodyState extends State<WishlistViewBody> {
       useSafeArea: true,
       showDragHandle: true,
       backgroundColor: Theme.of(context).colorScheme.surface,
-      builder: (_) => WishlistSortBottomSheet(
+      builder: (_) => AppSortBottomSheet(
         selectedOption: current,
         onSelected: cubit.setSortOption,
       ),
@@ -89,7 +91,7 @@ class _WishlistViewBodyState extends State<WishlistViewBody> {
       useSafeArea: true,
       showDragHandle: true,
       backgroundColor: Theme.of(context).colorScheme.surface,
-      builder: (_) => WishlistFilterBottomSheet(
+      builder: (_) => AppFilterBottomSheet(
         initialMinRating: minRating,
         initialPriceRange: priceRange,
         onApply: ({required minRating, required priceRange}) =>
@@ -147,6 +149,7 @@ class _WishlistViewBodyState extends State<WishlistViewBody> {
                   onClearSearch: _handleClearSearch,
                   onResetAllFilters: _handleResetAllFilters,
                   onOpenDetails: widget.onOpenDetails,
+                  onOpenProductDetails: widget.onOpenProductDetails,
                   onSortPressed: () =>
                       _openSortSheet(context, state.sortOption),
                   onFilterPressed: () => _openFilterSheet(
@@ -175,6 +178,7 @@ class _WishlistContentScrollView extends StatelessWidget {
     required this.onClearSearch,
     required this.onResetAllFilters,
     required this.onOpenDetails,
+    required this.onOpenProductDetails,
     required this.onSortPressed,
     required this.onFilterPressed,
     required this.onVoiceSearchPressed,
@@ -188,11 +192,17 @@ class _WishlistContentScrollView extends StatelessWidget {
   final VoidCallback onClearSearch;
   final VoidCallback onResetAllFilters;
   final WishlistDetailsCallback onOpenDetails;
+  final ValueChanged<String>? onOpenProductDetails;
   final VoidCallback onSortPressed;
   final VoidCallback onFilterPressed;
   final VoidCallback onVoiceSearchPressed;
 
   void _openProductDetails(S s, WishlistProductModel product) {
+    final openProduct = onOpenProductDetails;
+    if (openProduct != null) {
+      openProduct(product.id);
+      return;
+    }
     onOpenDetails(product.key.localizedTitle(s), entityId: product.id);
   }
 

@@ -1,6 +1,5 @@
 import '../../../../generated/l10n.dart';
 import '../../data/models/wishlist_product_model.dart';
-import '../manager/wishlist_cubit/wishlist_state.dart';
 
 extension WishlistProductLocalization on WishlistProductKey {
   String localizedTitle(S s) => switch (this) {
@@ -35,24 +34,5 @@ extension WishlistProductLocalization on WishlistProductKey {
     WishlistProductKey.mensBoysShoes => s.wishlistProduct12Desc,
     WishlistProductKey.muscleBlaze => s.wishlistProduct13Desc,
     WishlistProductKey.hotChocolate => s.wishlistProduct14Desc,
-  };
-}
-
-extension WishlistSortLocalization on WishlistSortOption {
-  String localizedLabel(S s) => switch (this) {
-    WishlistSortOption.featured => s.sortOptionFeatured,
-    WishlistSortOption.priceLowToHigh => s.sortOptionPriceLowToHigh,
-    WishlistSortOption.priceHighToLow => s.sortOptionPriceHighToLow,
-    WishlistSortOption.highestRated => s.sortOptionHighestRated,
-    WishlistSortOption.mostReviewed => s.sortOptionMostReviewed,
-  };
-}
-
-extension WishlistPriceRangeLocalization on WishlistPriceRange {
-  String localizedLabel(S s) => switch (this) {
-    WishlistPriceRange.all => s.filterAllOption,
-    WishlistPriceRange.under1000 => s.filterPriceUnder1000,
-    WishlistPriceRange.from1000To3000 => s.filterPrice1000To3000,
-    WishlistPriceRange.over3000 => s.filterPriceOver3000,
   };
 }

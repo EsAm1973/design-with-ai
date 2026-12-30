@@ -236,5 +236,59 @@
   "wishlistProduct13Title": "Muscle Blaze",
   "wishlistProduct13Desc": "NUTRITIONAL POWERHOUSE: MuscleBl...",
   "wishlistProduct14Title": "Hot Chocolate",
-  "wishlistProduct14Desc": "Chocolate with ashwagandha and get a coconu..."
+  "wishlistProduct14Desc": "Chocolate with ashwagandha and get a coconu...",
+  "productDetailsTitle": "Product Details",
+  "productDetailsCartTooltip": "Cart",
+  "productDetailsPreviousImageTooltip": "Previous image",
+  "productDetailsNextImageTooltip": "Next image",
+  "productDetailsImageSemantic": "Product image {current} of {total}",
+  "@productDetailsImageSemantic": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "productSizeLabel": "Size: {size}",
+  "@productSizeLabel": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "productDiscountOffSpaced": "{percent}% Off",
+  "@productDiscountOffSpaced": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "productDescriptionMore": "More",
+  "productDescriptionLess": "Less",
+  "productBadgeNearestStore": "Nearest Store",
+  "productBadgeVip": "VIP",
+  "productBadgeReturnPolicy": "Return policy",
+  "productGoToCart": "Go to cart",
+  "productBuyNow": "Buy Now",
+  "productDeliveryIn": "Delivery in",
+  "productDeliveryTime": "within 1 Hour",
+  "productViewSimilar": "View Similar",
+  "productAddToCompare": "Add to Compare",
+  "productSimilarToTitle": "Similar To",
+  "productDetailsLoadingLabel": "Loading product details...",
+  "productDetailsErrorMessage": "Could not load product details. Please try again.",
+  "productDetailsEmptyMessage": "Product not found.",
+  "productSimilarNoResults": "No similar products match your current filters.",
+  "productNikeSneakersTitle": "Nike Sneakers",
+  "productNikeSneakersSubtitle": "Vision Alta Men’s Shoes Size (All Colours)",
+  "productNikeSneakersDescription": "Perhaps the most iconic sneaker of all-time, this original \"Chicago\" colorway is the cornerstone to any sneaker collection. Made famous in 1985 by Michael Jordan, the shoe has stood the test of time, becoming the most famous colorway of the Air Jordan 1. This 2015 release saw the return of the classic silhouette with premium leather craftsmanship and timeless comfort.",
+  "similarProduct1Desc": "Nike Air Jordan Retro 1 Low Mystic Black",
+  "similarProduct2Desc": "Mid Peach Mocha Shoes For Men White Black Pink",
+  "similarProduct3Desc": "Nike Air Jordan 1 Low Men’s Basketball Shoes",
+  "similarProduct4Desc": "Jordan 1 Hyper Royal Heavy Quality"
 }

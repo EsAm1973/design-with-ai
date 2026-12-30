@@ -3,9 +3,9 @@ import 'package:material_ui/material_ui.dart';
 
 import 'package:design_with_ai/core/routing/app_router.dart';
 import 'package:design_with_ai/core/routing/app_routes.dart';
-import 'package:design_with_ai/core/routing/placeholder_details_view.dart';
 import 'package:design_with_ai/core/widgets/app_top_bar.dart';
 import 'package:design_with_ai/features/home/presentation/views/main_shell_view.dart';
+import 'package:design_with_ai/features/product_details/presentation/views/product_details_view.dart';
 import 'package:design_with_ai/features/wishlist/data/repos/wishlist_repo_fake.dart';
 import 'package:design_with_ai/features/wishlist/presentation/views/wishlist_view.dart';
 import 'package:design_with_ai/main.dart';
@@ -123,7 +123,7 @@ void main() {
     },
   );
 
-  testWidgets('WishlistView product tap opens PlaceholderDetailsView', (
+  testWidgets('WishlistView product tap opens ProductDetailsView', (
     WidgetTester tester,
   ) async {
     tester.view.physicalSize = const Size(390, 844);
@@ -141,8 +141,7 @@ void main() {
     await tester.tap(find.text('Black Winter Hoodie'));
     await tester.pumpAndSettle();
 
-    expect(find.byType(PlaceholderDetailsView), findsOneWidget);
-    expect(find.text('ID: wish-1'), findsOneWidget);
+    expect(find.byType(ProductDetailsView), findsOneWidget);
   });
 
   testWidgets('Home Trending Products View all navigates to WishlistView tab', (

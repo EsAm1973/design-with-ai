@@ -1549,6 +1549,296 @@ class S {
       args: [],
     );
   }
+
+  /// `Product Details`
+  String get productDetailsTitle {
+    return Intl.message(
+      'Product Details',
+      name: 'productDetailsTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Cart`
+  String get productDetailsCartTooltip {
+    return Intl.message(
+      'Cart',
+      name: 'productDetailsCartTooltip',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Previous image`
+  String get productDetailsPreviousImageTooltip {
+    return Intl.message(
+      'Previous image',
+      name: 'productDetailsPreviousImageTooltip',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Next image`
+  String get productDetailsNextImageTooltip {
+    return Intl.message(
+      'Next image',
+      name: 'productDetailsNextImageTooltip',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Product image {current} of {total}`
+  String productDetailsImageSemantic(int current, int total) {
+    return Intl.message(
+      'Product image $current of $total',
+      name: 'productDetailsImageSemantic',
+      desc: '',
+      args: [current, total],
+    );
+  }
+
+  /// `Size: {size}`
+  String productSizeLabel(String size) {
+    return Intl.message(
+      'Size: $size',
+      name: 'productSizeLabel',
+      desc: '',
+      args: [size],
+    );
+  }
+
+  /// `{percent}% Off`
+  String productDiscountOffSpaced(int percent) {
+    return Intl.message(
+      '$percent% Off',
+      name: 'productDiscountOffSpaced',
+      desc: '',
+      args: [percent],
+    );
+  }
+
+  /// `More`
+  String get productDescriptionMore {
+    return Intl.message(
+      'More',
+      name: 'productDescriptionMore',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Less`
+  String get productDescriptionLess {
+    return Intl.message(
+      'Less',
+      name: 'productDescriptionLess',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Nearest Store`
+  String get productBadgeNearestStore {
+    return Intl.message(
+      'Nearest Store',
+      name: 'productBadgeNearestStore',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `VIP`
+  String get productBadgeVip {
+    return Intl.message('VIP', name: 'productBadgeVip', desc: '', args: []);
+  }
+
+  /// `Return policy`
+  String get productBadgeReturnPolicy {
+    return Intl.message(
+      'Return policy',
+      name: 'productBadgeReturnPolicy',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Go to cart`
+  String get productGoToCart {
+    return Intl.message(
+      'Go to cart',
+      name: 'productGoToCart',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Buy Now`
+  String get productBuyNow {
+    return Intl.message('Buy Now', name: 'productBuyNow', desc: '', args: []);
+  }
+
+  /// `Delivery in`
+  String get productDeliveryIn {
+    return Intl.message(
+      'Delivery in',
+      name: 'productDeliveryIn',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `within 1 Hour`
+  String get productDeliveryTime {
+    return Intl.message(
+      'within 1 Hour',
+      name: 'productDeliveryTime',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `View Similar`
+  String get productViewSimilar {
+    return Intl.message(
+      'View Similar',
+      name: 'productViewSimilar',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Add to Compare`
+  String get productAddToCompare {
+    return Intl.message(
+      'Add to Compare',
+      name: 'productAddToCompare',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Similar To`
+  String get productSimilarToTitle {
+    return Intl.message(
+      'Similar To',
+      name: 'productSimilarToTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Loading product details...`
+  String get productDetailsLoadingLabel {
+    return Intl.message(
+      'Loading product details...',
+      name: 'productDetailsLoadingLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Could not load product details. Please try again.`
+  String get productDetailsErrorMessage {
+    return Intl.message(
+      'Could not load product details. Please try again.',
+      name: 'productDetailsErrorMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Product not found.`
+  String get productDetailsEmptyMessage {
+    return Intl.message(
+      'Product not found.',
+      name: 'productDetailsEmptyMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `No similar products match your current filters.`
+  String get productSimilarNoResults {
+    return Intl.message(
+      'No similar products match your current filters.',
+      name: 'productSimilarNoResults',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Nike Sneakers`
+  String get productNikeSneakersTitle {
+    return Intl.message(
+      'Nike Sneakers',
+      name: 'productNikeSneakersTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Vision Alta Men’s Shoes Size (All Colours)`
+  String get productNikeSneakersSubtitle {
+    return Intl.message(
+      'Vision Alta Men’s Shoes Size (All Colours)',
+      name: 'productNikeSneakersSubtitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Perhaps the most iconic sneaker of all-time, this original "Chicago" colorway is the cornerstone to any sneaker collection. Made famous in 1985 by Michael Jordan, the shoe has stood the test of time, becoming the most famous colorway of the Air Jordan 1. This 2015 release saw the return of the classic silhouette with premium leather craftsmanship and timeless comfort.`
+  String get productNikeSneakersDescription {
+    return Intl.message(
+      'Perhaps the most iconic sneaker of all-time, this original "Chicago" colorway is the cornerstone to any sneaker collection. Made famous in 1985 by Michael Jordan, the shoe has stood the test of time, becoming the most famous colorway of the Air Jordan 1. This 2015 release saw the return of the classic silhouette with premium leather craftsmanship and timeless comfort.',
+      name: 'productNikeSneakersDescription',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Nike Air Jordan Retro 1 Low Mystic Black`
+  String get similarProduct1Desc {
+    return Intl.message(
+      'Nike Air Jordan Retro 1 Low Mystic Black',
+      name: 'similarProduct1Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Mid Peach Mocha Shoes For Men White Black Pink`
+  String get similarProduct2Desc {
+    return Intl.message(
+      'Mid Peach Mocha Shoes For Men White Black Pink',
+      name: 'similarProduct2Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Nike Air Jordan 1 Low Men’s Basketball Shoes`
+  String get similarProduct3Desc {
+    return Intl.message(
+      'Nike Air Jordan 1 Low Men’s Basketball Shoes',
+      name: 'similarProduct3Desc',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Jordan 1 Hyper Royal Heavy Quality`
+  String get similarProduct4Desc {
+    return Intl.message(
+      'Jordan 1 Hyper Royal Heavy Quality',
+      name: 'similarProduct4Desc',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<S> {

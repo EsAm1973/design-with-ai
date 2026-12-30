@@ -32,11 +32,17 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m5(current, total) => "الخطوة ${current} من ${total}";
 
-  static String m6(rating, count) => "${rating} من 5 نجوم، ${count} تقييم";
+  static String m6(current, total) => "صورة المنتج ${current} من ${total}";
 
-  static String m7(count) => "${count} منتج";
+  static String m7(percent) => "خصم ${percent}%";
 
-  static String m8(count) => "${count}+ منتج";
+  static String m8(rating, count) => "${rating} من 5 نجوم، ${count} تقييم";
+
+  static String m9(size) => "المقاس: ${size}";
+
+  static String m10(count) => "${count} منتج";
+
+  static String m11(count) => "${count}+ منتج";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -215,7 +221,59 @@ class MessageLookup extends MessageLookupByLibrary {
     "passwordsDoNotMatchError": MessageLookupByLibrary.simpleMessage(
       "كلمتا المرور غير متطابقتين",
     ),
-    "productRatingSemantic": m6,
+    "productAddToCompare": MessageLookupByLibrary.simpleMessage("أضف للمقارنة"),
+    "productBadgeNearestStore": MessageLookupByLibrary.simpleMessage(
+      "أقرب متجر",
+    ),
+    "productBadgeReturnPolicy": MessageLookupByLibrary.simpleMessage(
+      "سياسة الإرجاع",
+    ),
+    "productBadgeVip": MessageLookupByLibrary.simpleMessage("عضوية VIP"),
+    "productBuyNow": MessageLookupByLibrary.simpleMessage("اشترِ الآن"),
+    "productDeliveryIn": MessageLookupByLibrary.simpleMessage("التوصيل خلال"),
+    "productDeliveryTime": MessageLookupByLibrary.simpleMessage("ساعة واحدة"),
+    "productDescriptionLess": MessageLookupByLibrary.simpleMessage("أقل"),
+    "productDescriptionMore": MessageLookupByLibrary.simpleMessage("المزيد"),
+    "productDetailsCartTooltip": MessageLookupByLibrary.simpleMessage("السلة"),
+    "productDetailsEmptyMessage": MessageLookupByLibrary.simpleMessage(
+      "لم يتم العثور على المنتج.",
+    ),
+    "productDetailsErrorMessage": MessageLookupByLibrary.simpleMessage(
+      "تعذّر تحميل تفاصيل المنتج. يرجى المحاولة مرة أخرى.",
+    ),
+    "productDetailsImageSemantic": m6,
+    "productDetailsLoadingLabel": MessageLookupByLibrary.simpleMessage(
+      "جاري تحميل تفاصيل المنتج...",
+    ),
+    "productDetailsNextImageTooltip": MessageLookupByLibrary.simpleMessage(
+      "الصورة التالية",
+    ),
+    "productDetailsPreviousImageTooltip": MessageLookupByLibrary.simpleMessage(
+      "الصورة السابقة",
+    ),
+    "productDetailsTitle": MessageLookupByLibrary.simpleMessage(
+      "تفاصيل المنتج",
+    ),
+    "productDiscountOffSpaced": m7,
+    "productGoToCart": MessageLookupByLibrary.simpleMessage("اذهب للسلة"),
+    "productNikeSneakersDescription": MessageLookupByLibrary.simpleMessage(
+      "يُعد هذا الحذاء الرياضي من أكثر التصاميم الأيقونية على الإطلاق، حيث يشكّل لون «شيكاغو» الأصلي حجر الأساس في أي مجموعة أحذية. اشتهر لأول مرة عام 1985 مع مايكل جوردان وصمد أمام اختبار الزمن ليصبح أشهر إصدار من Air Jordan 1، مع خامات جلدية فاخرة وراحة تدوم طوال اليوم.",
+    ),
+    "productNikeSneakersSubtitle": MessageLookupByLibrary.simpleMessage(
+      "أحذية فيجن ألتا للرجال (جميع الألوان)",
+    ),
+    "productNikeSneakersTitle": MessageLookupByLibrary.simpleMessage(
+      "حذاء نايكي رياضي",
+    ),
+    "productRatingSemantic": m8,
+    "productSimilarNoResults": MessageLookupByLibrary.simpleMessage(
+      "لا توجد منتجات مشابهة تطابق التصفية الحالية.",
+    ),
+    "productSimilarToTitle": MessageLookupByLibrary.simpleMessage(
+      "منتجات مشابهة",
+    ),
+    "productSizeLabel": m9,
+    "productViewSimilar": MessageLookupByLibrary.simpleMessage("عرض المشابهة"),
     "profileTitle": MessageLookupByLibrary.simpleMessage("الملف الشخصي"),
     "promoOfferLine1": MessageLookupByLibrary.simpleMessage(
       "الآن على المنتجات",
@@ -243,6 +301,18 @@ class MessageLookup extends MessageLookupByLibrary {
       "، فإنك توافق على العرض العام",
     ),
     "signUpTitle": MessageLookupByLibrary.simpleMessage("إنشاء حساب"),
+    "similarProduct1Desc": MessageLookupByLibrary.simpleMessage(
+      "نايكي إير جوردان ريترو 1 لو أسود كلاسيكي",
+    ),
+    "similarProduct2Desc": MessageLookupByLibrary.simpleMessage(
+      "حذاء ميد بيتش موكا للرجال أبيض وأسود ووردي",
+    ),
+    "similarProduct3Desc": MessageLookupByLibrary.simpleMessage(
+      "حذاء كرة سلة نايكي إير جوردان 1 لو للرجال",
+    ),
+    "similarProduct4Desc": MessageLookupByLibrary.simpleMessage(
+      "جوردان 1 هايبر رويال بجودة عالية",
+    ),
     "sortByTitle": MessageLookupByLibrary.simpleMessage("ترتيب حسب"),
     "sortLabel": MessageLookupByLibrary.simpleMessage("ترتيب"),
     "sortOptionFeatured": MessageLookupByLibrary.simpleMessage("المميزة"),
@@ -311,8 +381,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "wishlistErrorMessage": MessageLookupByLibrary.simpleMessage(
       "تعذّر تحميل المنتجات الرائجة. يرجى المحاولة مرة أخرى.",
     ),
-    "wishlistFilteredItemsCount": m7,
-    "wishlistItemsCount": m8,
+    "wishlistFilteredItemsCount": m10,
+    "wishlistItemsCount": m11,
     "wishlistLoadingLabel": MessageLookupByLibrary.simpleMessage(
       "جاري تحميل المنتجات الرائجة...",
     ),

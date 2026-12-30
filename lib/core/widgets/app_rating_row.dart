@@ -13,6 +13,10 @@ class AppRatingRow extends StatelessWidget {
     this.formattedReviewCount,
     this.semanticLabel,
     this.starCount = 5,
+    this.starSize,
+    this.spacing,
+    this.textStyle,
+    this.textColor,
   });
 
   static const String starFilledAsset = 'assets/icons/ic_star_filled.svg';
@@ -23,11 +27,20 @@ class AppRatingRow extends StatelessWidget {
   final String? formattedReviewCount;
   final String? semanticLabel;
   final int starCount;
+  final double? starSize;
+  final double? spacing;
+  final TextStyle? textStyle;
+  final Color? textColor;
 
   @override
   Widget build(BuildContext context) {
     final ext = context.appColors;
     final filledStars = rating.floor().clamp(0, starCount);
+    final resolvedStarSize = starSize ?? 14.r;
+    final resolvedSpacing = spacing ?? 4.w;
+    final resolvedStyle = (textStyle ?? AppTextStyles.regular10).copyWith(
+      color: textColor ?? ext.ratingCount,
+    );
 
     return Semantics(
       label: semanticLabel,
@@ -38,20 +51,20 @@ class AppRatingRow extends StatelessWidget {
           for (var i = 0; i < starCount; i++)
             SvgPicture.asset(
               i < filledStars ? starFilledAsset : starEmptyAsset,
-              width: 14.r,
-              height: 14.r,
+              width: resolvedStarSize,
+              height: resolvedStarSize,
               colorFilter: ColorFilter.mode(
                 i < filledStars ? ext.ratingStar : ext.textSubtle,
                 BlendMode.srcIn,
               ),
             ),
-          SizedBox(width: 4.w),
+          SizedBox(width: resolvedSpacing),
           Flexible(
             child: Text(
               formattedReviewCount ?? '$reviewCount',
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
-              style: AppTextStyles.regular10.copyWith(color: ext.ratingCount),
+              style: resolvedStyle,
             ),
           ),
         ],

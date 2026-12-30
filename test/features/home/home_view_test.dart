@@ -3,11 +3,11 @@ import 'package:material_ui/material_ui.dart';
 
 import 'package:design_with_ai/core/routing/app_router.dart';
 import 'package:design_with_ai/core/routing/app_routes.dart';
-import 'package:design_with_ai/core/routing/placeholder_details_view.dart';
 import 'package:design_with_ai/core/widgets/app_top_bar.dart';
 import 'package:design_with_ai/features/home/data/repos/home_repo_fake.dart';
 import 'package:design_with_ai/features/home/presentation/views/home_view.dart';
 import 'package:design_with_ai/features/home/presentation/views/main_shell_view.dart';
+import 'package:design_with_ai/features/product_details/presentation/views/product_details_view.dart';
 import 'package:design_with_ai/features/wishlist/presentation/views/wishlist_view.dart';
 import 'package:design_with_ai/main.dart';
 
@@ -101,7 +101,7 @@ void main() {
   });
 
   testWidgets(
-    'HomeView navigation targets open PlaceholderDetailsView and bottom bar switches tabs',
+    'HomeView navigation targets open ProductDetailsView and bottom bar switches tabs',
     (WidgetTester tester) async {
       tester.view.physicalSize = const Size(390, 844);
       tester.view.devicePixelRatio = 1.0;
@@ -115,7 +115,7 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      // Tap product card -> PlaceholderDetailsView with entityId
+      // Tap product card -> ProductDetailsView
       await tester.drag(
         find.byType(CustomScrollView).first,
         const Offset(0, -350),
@@ -124,11 +124,10 @@ void main() {
       await tester.tap(find.text('Women Printed Kurta'));
       await tester.pumpAndSettle();
 
-      expect(find.byType(PlaceholderDetailsView), findsOneWidget);
-      expect(find.text('ID: deal-1'), findsOneWidget);
+      expect(find.byType(ProductDetailsView), findsOneWidget);
 
       // Back returns to Home
-      await tester.tap(find.byIcon(Icons.arrow_back));
+      await tester.tap(find.bySemanticsLabel('Back'));
       await tester.pumpAndSettle();
       expect(find.byType(HomeView), findsOneWidget);
 
