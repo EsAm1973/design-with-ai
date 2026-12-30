@@ -41,9 +41,11 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m9(size) => "Size: ${size}";
 
-  static String m10(count) => "${count} Items";
+  static String m10(field) => "${field} is required";
 
-  static String m11(count) => "${count}+ Items";
+  static String m11(count) => "${count} Items";
+
+  static String m12(count) => "${count}+ Items";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -283,6 +285,74 @@ class MessageLookup extends MessageLookupByLibrary {
     "productSimilarToTitle": MessageLookupByLibrary.simpleMessage("Similar To"),
     "productSizeLabel": m9,
     "productViewSimilar": MessageLookupByLibrary.simpleMessage("View Similar"),
+    "profileAccountHolderNameHint": MessageLookupByLibrary.simpleMessage(
+      "Enter account holder’s name",
+    ),
+    "profileAccountHolderNameLabel": MessageLookupByLibrary.simpleMessage(
+      "Account Holder’s Name",
+    ),
+    "profileAddressHint": MessageLookupByLibrary.simpleMessage(
+      "Enter your address",
+    ),
+    "profileAddressLabel": MessageLookupByLibrary.simpleMessage("Address"),
+    "profileBankAccountDetailsTitle": MessageLookupByLibrary.simpleMessage(
+      "Bank Account Details",
+    ),
+    "profileBankAccountNumberHint": MessageLookupByLibrary.simpleMessage(
+      "Enter bank account number",
+    ),
+    "profileBankAccountNumberLabel": MessageLookupByLibrary.simpleMessage(
+      "Bank Account Number",
+    ),
+    "profileBusinessAddressTitle": MessageLookupByLibrary.simpleMessage(
+      "Business Address Details",
+    ),
+    "profileChangePasswordAction": MessageLookupByLibrary.simpleMessage(
+      "Change Password",
+    ),
+    "profileCityHint": MessageLookupByLibrary.simpleMessage("Enter city"),
+    "profileCityLabel": MessageLookupByLibrary.simpleMessage("City"),
+    "profileCountryHint": MessageLookupByLibrary.simpleMessage("Enter country"),
+    "profileCountryLabel": MessageLookupByLibrary.simpleMessage("Country"),
+    "profileEditPhotoComingSoon": MessageLookupByLibrary.simpleMessage(
+      "Profile photo upload is coming soon.",
+    ),
+    "profileEditPhotoTooltip": MessageLookupByLibrary.simpleMessage(
+      "Edit profile photo",
+    ),
+    "profileEmailHint": MessageLookupByLibrary.simpleMessage(
+      "Enter your email address",
+    ),
+    "profileEmailLabel": MessageLookupByLibrary.simpleMessage("Email Address"),
+    "profileEmptyMessage": MessageLookupByLibrary.simpleMessage(
+      "No profile details available right now.",
+    ),
+    "profileFieldRequiredError": m10,
+    "profileIfscCodeHint": MessageLookupByLibrary.simpleMessage(
+      "Enter IFSC code",
+    ),
+    "profileIfscCodeLabel": MessageLookupByLibrary.simpleMessage("IFSC Code"),
+    "profileLoadErrorMessage": MessageLookupByLibrary.simpleMessage(
+      "Could not load your profile. Please try again.",
+    ),
+    "profileLoadingLabel": MessageLookupByLibrary.simpleMessage(
+      "Loading profile...",
+    ),
+    "profilePasswordLabel": MessageLookupByLibrary.simpleMessage("Password"),
+    "profilePersonalDetailsTitle": MessageLookupByLibrary.simpleMessage(
+      "Personal Details",
+    ),
+    "profilePincodeHint": MessageLookupByLibrary.simpleMessage("Enter pincode"),
+    "profilePincodeLabel": MessageLookupByLibrary.simpleMessage("Pincode"),
+    "profileSaveButton": MessageLookupByLibrary.simpleMessage("Save"),
+    "profileSaveErrorMessage": MessageLookupByLibrary.simpleMessage(
+      "Could not save your profile. Please try again.",
+    ),
+    "profileSaveSuccessMessage": MessageLookupByLibrary.simpleMessage(
+      "Profile saved successfully.",
+    ),
+    "profileStateHint": MessageLookupByLibrary.simpleMessage("Select state"),
+    "profileStateLabel": MessageLookupByLibrary.simpleMessage("State"),
     "profileTitle": MessageLookupByLibrary.simpleMessage("Profile"),
     "promoOfferLine1": MessageLookupByLibrary.simpleMessage("Now in (product)"),
     "promoOfferLine2": MessageLookupByLibrary.simpleMessage("All colours"),
@@ -392,8 +462,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "wishlistErrorMessage": MessageLookupByLibrary.simpleMessage(
       "Could not load trending products. Please try again.",
     ),
-    "wishlistFilteredItemsCount": m10,
-    "wishlistItemsCount": m11,
+    "wishlistFilteredItemsCount": m11,
+    "wishlistItemsCount": m12,
     "wishlistLoadingLabel": MessageLookupByLibrary.simpleMessage(
       "Loading trending products...",
     ),

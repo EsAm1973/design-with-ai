@@ -68,6 +68,7 @@ abstract final class AppColors {
   static const Color dividerLight = Color(0xFFC6C6C6);
   static const Color cardBorderLight = Color(0xFFD9D9D9);
   static const Color chipBorderLight = Color(0xFF828282);
+  static const Color dropdownChevronLight = Color(0xFF9CA4AB);
 
   static const Color errorLight = Color(0xFFEB3030);
   static const Color onErrorLight = Color(0xFFFFFFFF);
@@ -112,6 +113,7 @@ abstract final class AppColors {
   static const Color dividerDark = Color(0xFF2E2E38);
   static const Color cardBorderDark = Color(0xFF2E2E38);
   static const Color chipBorderDark = Color(0xFF6E6E7A);
+  static const Color dropdownChevronDark = Color(0xFF9AA3AE);
 
   static const Color errorDark = Color(0xFFFF6B6B);
   static const Color onErrorDark = Color(0xFF1F0505);

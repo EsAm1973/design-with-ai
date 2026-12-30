@@ -26,11 +26,13 @@ class WishlistViewBody extends StatefulWidget {
     super.key,
     required this.onOpenDetails,
     this.onOpenProductDetails,
+    this.onOpenProfile,
     this.onVoiceSearchPressed,
   });
 
   final WishlistDetailsCallback onOpenDetails;
   final ValueChanged<String>? onOpenProductDetails;
+  final VoidCallback? onOpenProfile;
   final VoidCallback? onVoiceSearchPressed;
 
   @override
@@ -150,6 +152,9 @@ class _WishlistViewBodyState extends State<WishlistViewBody> {
                   onResetAllFilters: _handleResetAllFilters,
                   onOpenDetails: widget.onOpenDetails,
                   onOpenProductDetails: widget.onOpenProductDetails,
+                  onOpenProfile:
+                      widget.onOpenProfile ??
+                      () => widget.onOpenDetails(s.profileTitle),
                   onSortPressed: () =>
                       _openSortSheet(context, state.sortOption),
                   onFilterPressed: () => _openFilterSheet(
@@ -179,6 +184,7 @@ class _WishlistContentScrollView extends StatelessWidget {
     required this.onResetAllFilters,
     required this.onOpenDetails,
     required this.onOpenProductDetails,
+    required this.onOpenProfile,
     required this.onSortPressed,
     required this.onFilterPressed,
     required this.onVoiceSearchPressed,
@@ -193,6 +199,7 @@ class _WishlistContentScrollView extends StatelessWidget {
   final VoidCallback onResetAllFilters;
   final WishlistDetailsCallback onOpenDetails;
   final ValueChanged<String>? onOpenProductDetails;
+  final VoidCallback onOpenProfile;
   final VoidCallback onSortPressed;
   final VoidCallback onFilterPressed;
   final VoidCallback onVoiceSearchPressed;
@@ -224,7 +231,7 @@ class _WishlistContentScrollView extends StatelessWidget {
             menuSemanticLabel: s.menuTitle,
             profileSemanticLabel: s.profileTitle,
             onMenuPressed: () => onOpenDetails(s.menuTitle),
-            onAvatarPressed: () => onOpenDetails(s.profileTitle),
+            onAvatarPressed: onOpenProfile,
           ),
         ),
         SliverPadding(

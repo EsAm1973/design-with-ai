@@ -40,9 +40,11 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m9(size) => "المقاس: ${size}";
 
-  static String m10(count) => "${count} منتج";
+  static String m10(field) => "${field} مطلوب";
 
-  static String m11(count) => "${count}+ منتج";
+  static String m11(count) => "${count} منتج";
+
+  static String m12(count) => "${count}+ منتج";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -274,6 +276,82 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "productSizeLabel": m9,
     "productViewSimilar": MessageLookupByLibrary.simpleMessage("عرض المشابهة"),
+    "profileAccountHolderNameHint": MessageLookupByLibrary.simpleMessage(
+      "أدخل اسم صاحب الحساب",
+    ),
+    "profileAccountHolderNameLabel": MessageLookupByLibrary.simpleMessage(
+      "اسم صاحب الحساب",
+    ),
+    "profileAddressHint": MessageLookupByLibrary.simpleMessage("أدخل العنوان"),
+    "profileAddressLabel": MessageLookupByLibrary.simpleMessage("العنوان"),
+    "profileBankAccountDetailsTitle": MessageLookupByLibrary.simpleMessage(
+      "تفاصيل الحساب البنكي",
+    ),
+    "profileBankAccountNumberHint": MessageLookupByLibrary.simpleMessage(
+      "أدخل رقم الحساب البنكي",
+    ),
+    "profileBankAccountNumberLabel": MessageLookupByLibrary.simpleMessage(
+      "رقم الحساب البنكي",
+    ),
+    "profileBusinessAddressTitle": MessageLookupByLibrary.simpleMessage(
+      "تفاصيل عنوان العمل",
+    ),
+    "profileChangePasswordAction": MessageLookupByLibrary.simpleMessage(
+      "تغيير كلمة المرور",
+    ),
+    "profileCityHint": MessageLookupByLibrary.simpleMessage("أدخل المدينة"),
+    "profileCityLabel": MessageLookupByLibrary.simpleMessage("المدينة"),
+    "profileCountryHint": MessageLookupByLibrary.simpleMessage("أدخل الدولة"),
+    "profileCountryLabel": MessageLookupByLibrary.simpleMessage("الدولة"),
+    "profileEditPhotoComingSoon": MessageLookupByLibrary.simpleMessage(
+      "ميزة تغيير صورة الملف الشخصي قريباً.",
+    ),
+    "profileEditPhotoTooltip": MessageLookupByLibrary.simpleMessage(
+      "تعديل صورة الملف الشخصي",
+    ),
+    "profileEmailHint": MessageLookupByLibrary.simpleMessage(
+      "أدخل بريدك الإلكتروني",
+    ),
+    "profileEmailLabel": MessageLookupByLibrary.simpleMessage(
+      "البريد الإلكتروني",
+    ),
+    "profileEmptyMessage": MessageLookupByLibrary.simpleMessage(
+      "لا توجد بيانات للملف الشخصي حالياً.",
+    ),
+    "profileFieldRequiredError": m10,
+    "profileIfscCodeHint": MessageLookupByLibrary.simpleMessage(
+      "أدخل رمز IFSC",
+    ),
+    "profileIfscCodeLabel": MessageLookupByLibrary.simpleMessage("رمز IFSC"),
+    "profileLoadErrorMessage": MessageLookupByLibrary.simpleMessage(
+      "تعذّر تحميل بيانات الملف الشخصي. يرجى المحاولة مرة أخرى.",
+    ),
+    "profileLoadingLabel": MessageLookupByLibrary.simpleMessage(
+      "جاري تحميل الملف الشخصي...",
+    ),
+    "profilePasswordLabel": MessageLookupByLibrary.simpleMessage("كلمة المرور"),
+    "profilePersonalDetailsTitle": MessageLookupByLibrary.simpleMessage(
+      "البيانات الشخصية",
+    ),
+    "profilePincodeHint": MessageLookupByLibrary.simpleMessage(
+      "أدخل الرمز البريدي",
+    ),
+    "profilePincodeLabel": MessageLookupByLibrary.simpleMessage(
+      "الرمز البريدي",
+    ),
+    "profileSaveButton": MessageLookupByLibrary.simpleMessage("حفظ"),
+    "profileSaveErrorMessage": MessageLookupByLibrary.simpleMessage(
+      "تعذّر حفظ الملف الشخصي. يرجى المحاولة مرة أخرى.",
+    ),
+    "profileSaveSuccessMessage": MessageLookupByLibrary.simpleMessage(
+      "تم حفظ الملف الشخصي بنجاح.",
+    ),
+    "profileStateHint": MessageLookupByLibrary.simpleMessage(
+      "اختر المنطقة / الولاية",
+    ),
+    "profileStateLabel": MessageLookupByLibrary.simpleMessage(
+      "المنطقة / الولاية",
+    ),
     "profileTitle": MessageLookupByLibrary.simpleMessage("الملف الشخصي"),
     "promoOfferLine1": MessageLookupByLibrary.simpleMessage(
       "الآن على المنتجات",
@@ -381,8 +459,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "wishlistErrorMessage": MessageLookupByLibrary.simpleMessage(
       "تعذّر تحميل المنتجات الرائجة. يرجى المحاولة مرة أخرى.",
     ),
-    "wishlistFilteredItemsCount": m10,
-    "wishlistItemsCount": m11,
+    "wishlistFilteredItemsCount": m11,
+    "wishlistItemsCount": m12,
     "wishlistLoadingLabel": MessageLookupByLibrary.simpleMessage(
       "جاري تحميل المنتجات الرائجة...",
     ),

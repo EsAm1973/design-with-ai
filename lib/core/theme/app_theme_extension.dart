@@ -48,6 +48,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     required this.promoGoldStart,
     required this.promoGoldEnd,
     required this.carouselNavSurface,
+    required this.dropdownChevron,
   });
 
   final Color scaffoldBackground;
@@ -92,6 +93,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
   final Color promoGoldStart;
   final Color promoGoldEnd;
   final Color carouselNavSurface;
+  final Color dropdownChevron;
 
   static const AppThemeExtension light = AppThemeExtension(
     scaffoldBackground: AppColors.scaffoldLight,
@@ -136,6 +138,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     promoGoldStart: AppColors.promoGoldStart,
     promoGoldEnd: AppColors.promoGoldEnd,
     carouselNavSurface: AppColors.carouselNavSurfaceLight,
+    dropdownChevron: AppColors.dropdownChevronLight,
   );
 
   static const AppThemeExtension dark = AppThemeExtension(
@@ -181,6 +184,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     promoGoldStart: AppColors.promoGoldStart,
     promoGoldEnd: AppColors.promoGoldEnd,
     carouselNavSurface: AppColors.carouselNavSurfaceDark,
+    dropdownChevron: AppColors.dropdownChevronDark,
   );
 
   @override
@@ -227,6 +231,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
     Color? promoGoldStart,
     Color? promoGoldEnd,
     Color? carouselNavSurface,
+    Color? dropdownChevron,
   }) {
     return AppThemeExtension(
       scaffoldBackground: scaffoldBackground ?? this.scaffoldBackground,
@@ -273,6 +278,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
       promoGoldStart: promoGoldStart ?? this.promoGoldStart,
       promoGoldEnd: promoGoldEnd ?? this.promoGoldEnd,
       carouselNavSurface: carouselNavSurface ?? this.carouselNavSurface,
+      dropdownChevron: dropdownChevron ?? this.dropdownChevron,
     );
   }
 
@@ -373,6 +379,7 @@ class AppThemeExtension extends ThemeExtension<AppThemeExtension> {
         other.carouselNavSurface,
         t,
       )!,
+      dropdownChevron: Color.lerp(dropdownChevron, other.dropdownChevron, t)!,
     );
   }
 }

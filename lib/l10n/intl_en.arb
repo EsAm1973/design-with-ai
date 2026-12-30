@@ -290,5 +290,44 @@
   "similarProduct1Desc": "Nike Air Jordan Retro 1 Low Mystic Black",
   "similarProduct2Desc": "Mid Peach Mocha Shoes For Men White Black Pink",
   "similarProduct3Desc": "Nike Air Jordan 1 Low Men’s Basketball Shoes",
-  "similarProduct4Desc": "Jordan 1 Hyper Royal Heavy Quality"
+  "similarProduct4Desc": "Jordan 1 Hyper Royal Heavy Quality",
+  "profileEditPhotoTooltip": "Edit profile photo",
+  "profileEditPhotoComingSoon": "Profile photo upload is coming soon.",
+  "profilePersonalDetailsTitle": "Personal Details",
+  "profileEmailLabel": "Email Address",
+  "profileEmailHint": "Enter your email address",
+  "profilePasswordLabel": "Password",
+  "profileChangePasswordAction": "Change Password",
+  "profileBusinessAddressTitle": "Business Address Details",
+  "profilePincodeLabel": "Pincode",
+  "profilePincodeHint": "Enter pincode",
+  "profileAddressLabel": "Address",
+  "profileAddressHint": "Enter your address",
+  "profileCityLabel": "City",
+  "profileCityHint": "Enter city",
+  "profileStateLabel": "State",
+  "profileStateHint": "Select state",
+  "profileCountryLabel": "Country",
+  "profileCountryHint": "Enter country",
+  "profileBankAccountDetailsTitle": "Bank Account Details",
+  "profileBankAccountNumberLabel": "Bank Account Number",
+  "profileBankAccountNumberHint": "Enter bank account number",
+  "profileAccountHolderNameLabel": "Account Holder’s Name",
+  "profileAccountHolderNameHint": "Enter account holder’s name",
+  "profileIfscCodeLabel": "IFSC Code",
+  "profileIfscCodeHint": "Enter IFSC code",
+  "profileSaveButton": "Save",
+  "profileLoadingLabel": "Loading profile...",
+  "profileLoadErrorMessage": "Could not load your profile. Please try again.",
+  "profileEmptyMessage": "No profile details available right now.",
+  "profileSaveSuccessMessage": "Profile saved successfully.",
+  "profileSaveErrorMessage": "Could not save your profile. Please try again.",
+  "profileFieldRequiredError": "{field} is required",
+  "@profileFieldRequiredError": {
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  }
 }

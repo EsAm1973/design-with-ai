@@ -1,7 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-
 import 'intl/messages_all.dart';
 
 // **************************************************************************
@@ -1837,6 +1836,311 @@ class S {
       name: 'similarProduct4Desc',
       desc: '',
       args: [],
+    );
+  }
+
+  /// `Edit profile photo`
+  String get profileEditPhotoTooltip {
+    return Intl.message(
+      'Edit profile photo',
+      name: 'profileEditPhotoTooltip',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Profile photo upload is coming soon.`
+  String get profileEditPhotoComingSoon {
+    return Intl.message(
+      'Profile photo upload is coming soon.',
+      name: 'profileEditPhotoComingSoon',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Personal Details`
+  String get profilePersonalDetailsTitle {
+    return Intl.message(
+      'Personal Details',
+      name: 'profilePersonalDetailsTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Email Address`
+  String get profileEmailLabel {
+    return Intl.message(
+      'Email Address',
+      name: 'profileEmailLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter your email address`
+  String get profileEmailHint {
+    return Intl.message(
+      'Enter your email address',
+      name: 'profileEmailHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Password`
+  String get profilePasswordLabel {
+    return Intl.message(
+      'Password',
+      name: 'profilePasswordLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Change Password`
+  String get profileChangePasswordAction {
+    return Intl.message(
+      'Change Password',
+      name: 'profileChangePasswordAction',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Business Address Details`
+  String get profileBusinessAddressTitle {
+    return Intl.message(
+      'Business Address Details',
+      name: 'profileBusinessAddressTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Pincode`
+  String get profilePincodeLabel {
+    return Intl.message(
+      'Pincode',
+      name: 'profilePincodeLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter pincode`
+  String get profilePincodeHint {
+    return Intl.message(
+      'Enter pincode',
+      name: 'profilePincodeHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Address`
+  String get profileAddressLabel {
+    return Intl.message(
+      'Address',
+      name: 'profileAddressLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter your address`
+  String get profileAddressHint {
+    return Intl.message(
+      'Enter your address',
+      name: 'profileAddressHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `City`
+  String get profileCityLabel {
+    return Intl.message('City', name: 'profileCityLabel', desc: '', args: []);
+  }
+
+  /// `Enter city`
+  String get profileCityHint {
+    return Intl.message(
+      'Enter city',
+      name: 'profileCityHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `State`
+  String get profileStateLabel {
+    return Intl.message('State', name: 'profileStateLabel', desc: '', args: []);
+  }
+
+  /// `Select state`
+  String get profileStateHint {
+    return Intl.message(
+      'Select state',
+      name: 'profileStateHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Country`
+  String get profileCountryLabel {
+    return Intl.message(
+      'Country',
+      name: 'profileCountryLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter country`
+  String get profileCountryHint {
+    return Intl.message(
+      'Enter country',
+      name: 'profileCountryHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Bank Account Details`
+  String get profileBankAccountDetailsTitle {
+    return Intl.message(
+      'Bank Account Details',
+      name: 'profileBankAccountDetailsTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Bank Account Number`
+  String get profileBankAccountNumberLabel {
+    return Intl.message(
+      'Bank Account Number',
+      name: 'profileBankAccountNumberLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter bank account number`
+  String get profileBankAccountNumberHint {
+    return Intl.message(
+      'Enter bank account number',
+      name: 'profileBankAccountNumberHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Account Holder’s Name`
+  String get profileAccountHolderNameLabel {
+    return Intl.message(
+      'Account Holder’s Name',
+      name: 'profileAccountHolderNameLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter account holder’s name`
+  String get profileAccountHolderNameHint {
+    return Intl.message(
+      'Enter account holder’s name',
+      name: 'profileAccountHolderNameHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `IFSC Code`
+  String get profileIfscCodeLabel {
+    return Intl.message(
+      'IFSC Code',
+      name: 'profileIfscCodeLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Enter IFSC code`
+  String get profileIfscCodeHint {
+    return Intl.message(
+      'Enter IFSC code',
+      name: 'profileIfscCodeHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Save`
+  String get profileSaveButton {
+    return Intl.message('Save', name: 'profileSaveButton', desc: '', args: []);
+  }
+
+  /// `Loading profile...`
+  String get profileLoadingLabel {
+    return Intl.message(
+      'Loading profile...',
+      name: 'profileLoadingLabel',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Could not load your profile. Please try again.`
+  String get profileLoadErrorMessage {
+    return Intl.message(
+      'Could not load your profile. Please try again.',
+      name: 'profileLoadErrorMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `No profile details available right now.`
+  String get profileEmptyMessage {
+    return Intl.message(
+      'No profile details available right now.',
+      name: 'profileEmptyMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Profile saved successfully.`
+  String get profileSaveSuccessMessage {
+    return Intl.message(
+      'Profile saved successfully.',
+      name: 'profileSaveSuccessMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Could not save your profile. Please try again.`
+  String get profileSaveErrorMessage {
+    return Intl.message(
+      'Could not save your profile. Please try again.',
+      name: 'profileSaveErrorMessage',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `{field} is required`
+  String profileFieldRequiredError(String field) {
+    return Intl.message(
+      '$field is required',
+      name: 'profileFieldRequiredError',
+      desc: '',
+      args: [field],
     );
   }
 }

@@ -56,6 +56,7 @@ class WishlistView extends StatelessWidget {
                 _openPlaceholderDetails(context, title, entityId: entityId),
             onOpenProductDetails: (productId) =>
                 _openProductDetails(context, productId),
+            onOpenProfile: () => context.push(AppRoutes.profile),
             onVoiceSearchPressed: onVoiceSearchPressed,
           ),
         ),

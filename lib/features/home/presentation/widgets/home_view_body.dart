@@ -32,6 +32,7 @@ class HomeViewBody extends StatefulWidget {
     super.key,
     required this.onOpenDetails,
     this.onOpenProductDetails,
+    this.onOpenProfile,
     this.onOpenTrendingProducts,
     this.onSortPressed,
     this.onFilterPressed,
@@ -41,6 +42,7 @@ class HomeViewBody extends StatefulWidget {
 
   final HomeDetailsCallback onOpenDetails;
   final ValueChanged<String>? onOpenProductDetails;
+  final VoidCallback? onOpenProfile;
   final VoidCallback? onOpenTrendingProducts;
   final VoidCallback? onSortPressed;
   final VoidCallback? onFilterPressed;
@@ -116,6 +118,9 @@ class _HomeViewBodyState extends State<HomeViewBody> {
               onClearSearch: _handleClearSearch,
               onOpenDetails: widget.onOpenDetails,
               onOpenProductDetails: widget.onOpenProductDetails,
+              onOpenProfile:
+                  widget.onOpenProfile ??
+                  () => widget.onOpenDetails(s.profileTitle),
               onOpenTrendingProducts:
                   widget.onOpenTrendingProducts ??
                   () => widget.onOpenDetails(s.trendingProducts),
@@ -141,6 +146,7 @@ class _HomeContentScrollView extends StatelessWidget {
     required this.onClearSearch,
     required this.onOpenDetails,
     required this.onOpenProductDetails,
+    required this.onOpenProfile,
     required this.onOpenTrendingProducts,
     required this.onSortPressed,
     required this.onFilterPressed,
@@ -156,6 +162,7 @@ class _HomeContentScrollView extends StatelessWidget {
   final VoidCallback onClearSearch;
   final HomeDetailsCallback onOpenDetails;
   final ValueChanged<String>? onOpenProductDetails;
+  final VoidCallback onOpenProfile;
   final VoidCallback onOpenTrendingProducts;
   final VoidCallback onSortPressed;
   final VoidCallback onFilterPressed;
@@ -194,7 +201,7 @@ class _HomeContentScrollView extends StatelessWidget {
             menuSemanticLabel: s.menuTitle,
             profileSemanticLabel: s.profileTitle,
             onMenuPressed: () => onOpenDetails(s.menuTitle),
-            onAvatarPressed: () => onOpenDetails(s.profileTitle),
+            onAvatarPressed: onOpenProfile,
           ),
         ),
         SliverPadding(

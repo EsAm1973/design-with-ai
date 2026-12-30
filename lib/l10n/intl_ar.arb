@@ -290,5 +290,44 @@
   "similarProduct1Desc": "نايكي إير جوردان ريترو 1 لو أسود كلاسيكي",
   "similarProduct2Desc": "حذاء ميد بيتش موكا للرجال أبيض وأسود ووردي",
   "similarProduct3Desc": "حذاء كرة سلة نايكي إير جوردان 1 لو للرجال",
-  "similarProduct4Desc": "جوردان 1 هايبر رويال بجودة عالية"
+  "similarProduct4Desc": "جوردان 1 هايبر رويال بجودة عالية",
+  "profileEditPhotoTooltip": "تعديل صورة الملف الشخصي",
+  "profileEditPhotoComingSoon": "ميزة تغيير صورة الملف الشخصي قريباً.",
+  "profilePersonalDetailsTitle": "البيانات الشخصية",
+  "profileEmailLabel": "البريد الإلكتروني",
+  "profileEmailHint": "أدخل بريدك الإلكتروني",
+  "profilePasswordLabel": "كلمة المرور",
+  "profileChangePasswordAction": "تغيير كلمة المرور",
+  "profileBusinessAddressTitle": "تفاصيل عنوان العمل",
+  "profilePincodeLabel": "الرمز البريدي",
+  "profilePincodeHint": "أدخل الرمز البريدي",
+  "profileAddressLabel": "العنوان",
+  "profileAddressHint": "أدخل العنوان",
+  "profileCityLabel": "المدينة",
+  "profileCityHint": "أدخل المدينة",
+  "profileStateLabel": "المنطقة / الولاية",
+  "profileStateHint": "اختر المنطقة / الولاية",
+  "profileCountryLabel": "الدولة",
+  "profileCountryHint": "أدخل الدولة",
+  "profileBankAccountDetailsTitle": "تفاصيل الحساب البنكي",
+  "profileBankAccountNumberLabel": "رقم الحساب البنكي",
+  "profileBankAccountNumberHint": "أدخل رقم الحساب البنكي",
+  "profileAccountHolderNameLabel": "اسم صاحب الحساب",
+  "profileAccountHolderNameHint": "أدخل اسم صاحب الحساب",
+  "profileIfscCodeLabel": "رمز IFSC",
+  "profileIfscCodeHint": "أدخل رمز IFSC",
+  "profileSaveButton": "حفظ",
+  "profileLoadingLabel": "جاري تحميل الملف الشخصي...",
+  "profileLoadErrorMessage": "تعذّر تحميل بيانات الملف الشخصي. يرجى المحاولة مرة أخرى.",
+  "profileEmptyMessage": "لا توجد بيانات للملف الشخصي حالياً.",
+  "profileSaveSuccessMessage": "تم حفظ الملف الشخصي بنجاح.",
+  "profileSaveErrorMessage": "تعذّر حفظ الملف الشخصي. يرجى المحاولة مرة أخرى.",
+  "profileFieldRequiredError": "{field} مطلوب",
+  "@profileFieldRequiredError": {
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  }
 }

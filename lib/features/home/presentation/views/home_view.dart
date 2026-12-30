@@ -63,6 +63,7 @@ class HomeView extends StatelessWidget {
                 _openPlaceholderDetails(context, title, entityId: entityId),
             onOpenProductDetails: (productId) =>
                 _openProductDetails(context, productId),
+            onOpenProfile: () => context.push(AppRoutes.profile),
             onOpenTrendingProducts: () => context.go(AppRoutes.wishlist),
             onSortPressed: onSortPressed,
             onFilterPressed: onFilterPressed,
